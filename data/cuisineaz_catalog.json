@@ -1227,6 +1227,45 @@
       "sourceUrl": "https://www.cuisineaz.com/recettes/boulettes-de-viande-hachee-u-bio-aux-lentilles-blondes-epinards-et-sauce-tomate-maison-125817.aspx"
     },
     {
+      "id": "cuisineaz-manicotti-a-la-ricotta-et-aux-epinards-les-crepes-farcies-gratinees-en-famille",
+      "custom": true,
+      "source": "cuisineaz",
+      "category": "repas",
+      "categoryLabel": "Repas chauds",
+      "name": "Manicotti à la ricotta et aux épinards : les crêpes farcies gratinées en famille",
+      "description": "Les manicotti, c’est l’esprit du repas familial : des crêpes fines garnies de ricotta, d’épinards et de parmesan, puis gratinées sous une béchamel onctueuse et une passata de tomate. Les épinards apportent leur belle couleur verte. Sous la sauce, les crêpes restent moelleuses ; dessus, le parmesan dore doucement. De quoi servir un plat généreux, à partager sans chichis !",
+      "prepTime": 0,
+      "cookTime": 0,
+      "servings": 4,
+      "ingredients": [
+        "200 g Farine de blé",
+        "2 pièce(s) Œuf(s)",
+        "90 cl Lait demi-écrémé",
+        "2 c. à soupe Huile d'olive",
+        "Sel",
+        "500 g Épinards cuit(s)",
+        "500 g Ricotta",
+        "80 g Parmesan râpé",
+        "1 Gousse(s) d'ail",
+        "Noix de muscade",
+        "Poivre",
+        "40 cl Passata",
+        "50 g Beurre"
+      ],
+      "steps": [
+        "Préchauffez le four à 180 °C, en chaleur traditionnelle. Versez 150 g de farine dans un saladier avec une pincée de sel. Incorporez progressivement 40 cl de lait en fouettant, puis ajoutez les 2 œufs battus et 1 cuillère à soupe d’huile d’olive. Mélangez jusqu’à obtenir une pâte lisse. Laissez reposer 15 minutes.",
+        "Pendant le repos de la pâte, pressez soigneusement les épinards déjà cuits dans une passoire pour éliminer le maximum d’eau, puis hachez-les. Pelez et hachez la gousse d’ail. Chauffez la cuillère à soupe d’huile d’olive restante dans une poêle. Faites revenir l’ail pendant 30 secondes, puis ajoutez les épinards. Remuez pendant 3 à 5 minutes pour les assécher, puis laissez tiédir.",
+        "Dans un saladier, mélangez la ricotta avec les épinards tiédis et 50 g de parmesan râpé. Ajoutez une pincée de noix de muscade et du poivre. Goûtez avant de saler, car le parmesan apporte déjà du sel. Mélangez soigneusement pour obtenir une farce homogène.",
+        "Faites chauffer une poêle à crêpes antiadhésive de taille moyenne sur feu moyen. Remuez la pâte, puis versez une petite louche en inclinant la poêle pour former une crêpe fine. Laissez cuire environ 1 minute 30, jusqu’à ce que les bords se détachent. Retournez délicatement et poursuivez la cuisson 30 secondes à 1 minute. Réalisez ainsi environ 8 crêpes et empilez-les sur une assiette.",
+        "Faites fondre les 50 g de beurre dans une casserole à feu moyen. Ajoutez les 50 g de farine restants et remuez pendant 1 à 2 minutes, sans laisser colorer. Versez progressivement les 50 cl de lait restants en fouettant pour éviter les grumeaux. Faites épaissir 5 à 8 minutes en remuant. Salez légèrement, poivrez et ajoutez une pincée de muscade. La sauce doit rester souple et nappante.",
+        "Étalez environ un tiers de la béchamel au fond d’un grand plat à gratin, puis répartissez par-dessus la moitié de la passata. Déposez une portion de farce au centre de chaque crêpe, en formant une bande. Roulez les crêpes autour de la garniture, sans trop serrer pour éviter de les déchirer. Disposez-les côte à côte dans le plat, avec leur fermeture contre le fond.",
+        "Répartissez le reste de la béchamel sur les crêpes garnies, en couvrant bien leurs extrémités pour éviter qu’elles sèchent pendant la cuisson. Ajoutez la passata restante en traçant quelques bandes sur la surface. Parsemez avec les 30 g de parmesan réservés. Couvrez le plat avec une feuille de papier aluminium légèrement bombée, afin qu’elle ne touche pas directement le fromage et les sauces.",
+        "Enfournez le plat couvert pendant 20 à 25 minutes à 180 °C. Retirez ensuite délicatement le papier aluminium et prolongez la cuisson de 15 à 20 minutes, jusqu’à ce que la sauce bouillonne sur les bords et que le dessus soit légèrement doré. Sortez le plat du four et laissez reposer 5 minutes. Servez les manicotti bien chauds, en nappant chaque portion de sauce."
+      ],
+      "image": "https://img.cuisineaz.com/1200x1200/2026/11/22/i211840-manicotti-farcis-a-la-ricotta-et-aux-epinards-la-recette-du-plat-familial-rapide-a-preparer.jpg",
+      "sourceUrl": "https://www.cuisineaz.com/recettes/manicotti-a-la-ricotta-et-aux-epinards-les-crepes-farcies-gratinees-en-famille-126541.aspx"
+    },
+    {
       "id": "cuisineaz-sapin-de-noel-en-pate-feuilletee-a-la-ricotta-et-aux-epinards",
       "custom": true,
       "source": "cuisineaz",
@@ -1401,37 +1440,6 @@
       ],
       "image": "https://img.cuisineaz.com/667x667/2017/01/03/i115108-.jpeg",
       "sourceUrl": "https://www.cuisineaz.com/recettes/soupe-de-lentilles-vertes-recette-terroir-125506.aspx"
-    },
-    {
-      "id": "cuisineaz-soupe-lentilles-corail-express-en-20-minutes",
-      "custom": true,
-      "source": "cuisineaz",
-      "category": "repas",
-      "categoryLabel": "Repas chauds",
-      "name": "Soupe lentilles corail express en 20 minutes",
-      "description": "Envie d’un plat réconfortant en un rien de temps ? La soupe de lentilles corail express est un classique qui réchauffe tous les foyers. Les lentilles corail, combinées aux carottes de saison et à la coriandre fraîche, offrent des saveurs douces et équilibrées. Cette recette simple, rapide et généreuse invite à partager un moment convivial autour d’une soupe nourrissante. Parfaite pour les soirs pressés ou pour ajouter un brin de tradition et de chaleur à votre table, toute l’année.",
-      "prepTime": 0,
-      "cookTime": 0,
-      "servings": 4,
-      "ingredients": [
-        "250 g Lentilles corail",
-        "1 pièce(s) Oignon(s)",
-        "2 pièce(s) Carotte(s)",
-        "2 pièce(s) Ail",
-        "2 c. à soupe Huile d'olive",
-        "1 l Bouillon de légumes",
-        "1 c. à café Cumin moulu",
-        "1 botte(s) Coriandre fraîche"
-      ],
-      "steps": [
-        "Rincez rapidement les lentilles corail sous l’eau froide pour retirer les éventuelles impuretés, puis laissez-les s’égoutter. Épluchez l’oignon, les carottes et les gousses d’ail. Émincez l’oignon, coupez les carottes en fines rondelles et hachez l’ail. Lavez la coriandre fraîche, séchez-la délicatement, puis séparez les tiges des feuilles. Gardez les feuilles pour la finition et réservez les tiges pour parfumer la soupe pendant la cuisson.",
-        "Dans une grande casserole, faites chauffer l’huile d’olive sur feu moyen. Ajoutez l’oignon émincé, les carottes et l’ail haché, puis mélangez régulièrement pendant quelques minutes pour bien enrober les légumes. Lorsqu’ils commencent à devenir tendres, ajoutez le cumin moulu et les tiges de coriandre ciselées. Remuez bien afin de diffuser les arômes sans laisser colorer excessivement les légumes, ce qui garderait à la soupe toute sa douceur.",
-        "Versez les lentilles corail égouttées dans la casserole avec les légumes revenus. Mélangez soigneusement pour bien répartir les saveurs. Ajoutez ensuite le bouillon de légumes, puis portez l’ensemble à ébullition. Dès que le liquide frémit franchement, baissez sur feu moyen à doux et laissez cuire environ 15 minutes. Remuez de temps en temps pour éviter que les lentilles n’attachent au fond et pour favoriser une cuisson homogène.",
-        "Quand les lentilles sont bien fondantes et que les carottes sont tendres, retirez la casserole du feu. Mixez la préparation à l’aide d’un mixeur plongeant directement dans la casserole jusqu’à obtenir une soupe lisse et onctueuse. Si vous préférez une texture plus fluide, ajoutez un peu d’eau chaude ou de bouillon. Goûtez ensuite la soupe et ajustez l’assaisonnement selon vos habitudes, en ajoutant éventuellement un peu de sel ou de poivre.",
-        "Versez la soupe bien chaude dans des bols ou des assiettes creuses. Parsemez généreusement de feuilles de coriandre fraîche juste avant de servir pour apporter une note vive et parfumée. Vous pouvez accompagner cette soupe de pain grillé ou de croûtons pour un repas simple et réconfortant. Servez sans attendre afin de profiter de toute son onctuosité et de ses arômes encore bien présents."
-      ],
-      "image": "https://img.cuisineaz.com/667x667/2018/11/03/i143829-soupe-de-lentilles-corail-aux-carottes.jpeg",
-      "sourceUrl": "https://www.cuisineaz.com/recettes/soupe-lentilles-corail-express-en-20-minutes-125492.aspx"
     },
     {
       "id": "cuisineaz-poulet-citron-curry-et-legumes-light",
@@ -2244,7 +2252,7 @@
       "category": "repas",
       "categoryLabel": "Repas chauds",
       "name": "Nage de poissons et petits légumes d'hiver",
-      "description": "",
+      "description": "Réchauffez les cœurs avec cette nage de poissons et petits légumes d’hiver, un plat simple qui fait la part belle aux produits de saison. Le saumon et le cabillaud s’invitent aux côtés des carottes, pommes de terre et poireau pour une recette réconfortante, inspirée des traditions familiales. Facile à préparer, cette nage pleine de douceur promet un vrai moment de partage, à savourer en toute convivialité lors des froides soirées d’hiver.",
       "prepTime": 0,
       "cookTime": 0,
       "servings": 4,
@@ -4261,6 +4269,52 @@
       "sourceUrl": "https://www.cuisineaz.com/recettes/chili-con-carne-vegetarien-101331.aspx"
     },
     {
+      "id": "cuisineaz-plateau-aperitif-de-noel-vegetarien",
+      "custom": true,
+      "source": "cuisineaz",
+      "category": "repas",
+      "categoryLabel": "Repas chauds",
+      "name": "Plateau apéritif de Noël végétarien",
+      "description": "À Noël, l’apéritif se partage autour d’un plateau bien garni ! Les torsades feuilletées au pesto croustillent, le brie chaud fond sous le miel et les noix. Les radis et le concombre apportent de la fraîcheur, tandis que la confiture de figues et les canneberges ajoutent une touche festive. Chacun pioche selon ses envies, entre crudités, crackers et pain de campagne. Voilà de quoi prolonger le plaisir de se retrouver avant le repas !",
+      "prepTime": 0,
+      "cookTime": 0,
+      "servings": 6,
+      "ingredients": [
+        "1 rouleau(x) Pâte feuilletée",
+        "100 g Pesto",
+        "40 g Parmesan râpé",
+        "1 pièce(s) Œuf(s)",
+        "1 pièce(s) Brie",
+        "120 g Confiture de figues",
+        "80 g Noix",
+        "60 g Canneberges séchées",
+        "250 g Raisin blanc(s)",
+        "250 g Grappe de tomates cerises",
+        "3 pièce(s) Carotte(s)",
+        "1 pièce(s) Concombre(s)",
+        "1 botte(s) Radis",
+        "150 g Olives vertes dénoyautée(s)",
+        "200 g Crackers type suédois avec des graines",
+        "1 pièce(s) Pain de campagne",
+        "1 c. à café Herbes de provence",
+        "1 c. à soupe Miel",
+        "Sel",
+        "Poivre"
+      ],
+      "steps": [
+        "Préchauffez le four à 180 °C. Recouvrez une plaque de papier cuisson et préparez un petit plat adapté au four pour le brie. Sortez la pâte feuilletée du réfrigérateur quelques minutes avant de la dérouler. Pour conserver un plateau végétarien, choisissez un pesto, un fromage râpé et un brie sans présure animale.",
+        "Déroulez la pâte feuilletée en conservant son papier cuisson. Étalez 80 g de pesto en couche fine sur une moitié de la pâte, puis répartissez le fromage râpé dessus. Rabattez l’autre moitié et pressez légèrement. Découpez des bandes d’environ 2 cm de large, puis torsadez-les délicatement. Déposez les torsades sur la plaque en les espaçant pour leur permettre de gonfler.",
+        "Cassez l’œuf dans un bol et battez-le à la fourchette. Badigeonnez légèrement les torsades avec un pinceau, sans laisser couler trop d’œuf sur leurs bords. Parsemez-les avec la moitié des herbes de Provence. Enfournez pour 18 à 22 minutes, jusqu’à ce que les feuilletés soient gonflés et dorés. Déposez-les ensuite sur une grille pour préserver leur croustillant.",
+        "Rincez le raisin, les tomates cerises, le concombre et les radis, puis séchez-les soigneusement. Divisez le raisin en petites grappes faciles à partager. Détachez les tomates de leur grappe. Coupez le concombre en bâtonnets, en réservant environ un tiers pour la salade. Retirez les fanes et les petites racines des radis, puis coupez les plus gros en deux.",
+        "Épluchez les 3 carottes, puis râpez-les ou coupez-les en petits dés. Coupez le concombre réservé en petits dés. Mélangez les légumes avec les 20 g de pesto restants et le reste des herbes de Provence. Poivrez et salez seulement après avoir goûté. Répartissez cette salade dans de petites coupelles et réservez au frais.",
+        "Placez le brie dans le petit plat, sans emballage ni boîte en bois. Quadrillez légèrement sa croûte supérieure avec la pointe d’un couteau, puis arrosez-le de miel. Ajoutez environ la moitié des noix grossièrement concassées. Enfournez à 180 °C pendant 12 à 18 minutes selon sa taille, jusqu’à ce que son cœur soit souple et fondant. Surveillez pour éviter qu’il ne s’écoule entièrement.",
+        "Pendant la cuisson du brie, tranchez le pain de campagne et versez la confiture de figues dans une coupelle. Égouttez les olives et disposez-les dans un autre récipient. Installez les coupelles de salade sur un grand plateau, puis répartissez autour les crudités, le raisin, les canneberges séchées et les noix restantes. Alternez les couleurs pour créer une présentation festive et généreuse.",
+        "Ajoutez les crackers, les tranches de pain et les torsades feuilletées au dernier moment pour éviter qu’ils ne ramollissent au contact des légumes. Posez le plat de brie chaud sur un dessous-de-plat résistant à la chaleur, au centre du plateau si sa surface le permet, ou juste à côté. Servez aussitôt avec des petites assiettes, des cuillères et un couteau à fromage."
+      ],
+      "image": "https://img.cuisineaz.com/1023x1023/2026/11/28/i212207-plateau-aperitif-de-noel-vegetarien.jpg",
+      "sourceUrl": "https://www.cuisineaz.com/recettes/plateau-aperitif-de-noel-vegetarien-126366.aspx"
+    },
+    {
       "id": "cuisineaz-toast-de-noel-vegetarien-a-la-creme-de-butternut",
       "custom": true,
       "source": "cuisineaz",
@@ -4442,43 +4496,6 @@
       ],
       "image": "https://img.cuisineaz.com/667x667/2017/11/19/i134294-courge-butternut-vegetarienne-farcie-a-la-semoule-et-aux-champignons.jpeg",
       "sourceUrl": "https://www.cuisineaz.com/recettes/butternut-farcie-vegetarienne-aux-champignons-125431.aspx"
-    },
-    {
-      "id": "cuisineaz-wrap-vegetarien-au-houmous-pour-la-rentree",
-      "custom": true,
-      "source": "cuisineaz",
-      "category": "repas",
-      "categoryLabel": "Repas chauds",
-      "name": "Wrap végétarien au houmous pour la rentrée",
-      "description": "Envie d’un déjeuner frais et vitaminé pour la rentrée ? Ce wrap végétarien au houmous célèbre les légumes de fin d’été : concombre croquant, tomates cerises juteuses et avocat fondant. Mélangés à une touche de feta et une base généreuse de houmous, ces ingrédients apportent couleur et douceur à votre table. Rapide à préparer, ce wrap est parfait pour un repas sain, à partager en famille ou entre amis. Place à la gourmandise et à la simplicité au retour des beaux jours !",
-      "prepTime": 0,
-      "cookTime": 0,
-      "servings": 4,
-      "ingredients": [
-        "4 pièce(s) Galettes de blé",
-        "200 g Houmous",
-        "2 pièce(s) Carottes en rondelles surgelées U",
-        "1 pièce(s) Concombre(s)",
-        "12 pièce(s) Grappe de tomates cerises",
-        "1 pièce(s) Avocat(s)",
-        "80 g Salade mesclun",
-        "100 g Feta",
-        "1 c. à soupe Jus de citron",
-        "1 c. à soupe Thon mariné à l’huile d’olive",
-        "Sel",
-        "Poivre"
-      ],
-      "steps": [
-        "Lavez soigneusement le concombre, les tomates cerises et le mesclun, puis égouttez-les bien pour éviter que les wraps ne rendent trop d’eau au moment du montage. Coupez le concombre en fines demi-rondelles ou en bâtonnets selon votre préférence. Coupez les tomates cerises en deux. Si besoin, séchez légèrement le mesclun avec un torchon propre ou du papier absorbant.",
-        "Coupez l’avocat en deux, retirez le noyau puis prélevez la chair délicatement. Arrosez-la avec le jus de citron pour limiter l’oxydation et conserver une belle couleur verte. Taillez ensuite l’avocat en fines lamelles. Salez et poivrez légèrement si vous le souhaitez, sans trop forcer pour garder l’équilibre des saveurs dans les wraps.",
-        "Émiettez la feta dans un bol pour obtenir une texture facile à répartir dans les galettes. Ouvrez ensuite le thon mariné à l’huile d’olive, puis égouttez-le légèrement s’il vous semble trop huileux. Émiettez-le grossièrement à la fourchette afin de pouvoir le répartir uniformément dans chaque wrap, sans créer de morceaux trop imposants à la dégustation.",
-        "Disposez les galettes de blé bien à plat sur le plan de travail propre et sec. Répartissez le houmous au centre de chaque galette en l’étalant avec le dos d’une cuillère, en laissant un petit bord libre tout autour. Cette précaution vous aidera à rouler les wraps plus facilement et à éviter que la garniture ne déborde.",
-        "Ajoutez sur chaque galette le mesclun, les morceaux de concombre, les tomates cerises, les lamelles d’avocat, la feta émiettée et un peu de thon mariné. Assaisonnez avec une pincée de sel et un tour de poivre selon votre goût. Veillez à bien répartir les ingrédients d’un bout à l’autre pour obtenir des wraps équilibrés et généreux.",
-        "Rabattez d’abord légèrement les côtés des galettes vers l’intérieur, puis roulez-les fermement en partant du bas pour bien emprisonner la garniture. Serrez sans écraser afin de conserver une texture agréable et une belle tenue. Si besoin, enveloppez chaque wrap dans un peu de film alimentaire ou de papier cuisson pour les maintenir bien fermés avant le service.",
-        "Coupez chaque wrap en deux en biais avec un couteau bien tranchant pour une présentation plus appétissante. Disposez-les aussitôt dans les assiettes ou dans une boîte repas pour un déjeuner pratique de rentrée. Servez bien frais, éventuellement accompagnés de quelques feuilles de mesclun supplémentaires ou de tomates cerises pour compléter joliment l’assiette."
-      ],
-      "image": "https://img.cuisineaz.com/1023x1023/2026/07/16/i209600-wrap-apero-vegetarien-au-houmous-et-legumes.jpg",
-      "sourceUrl": "https://www.cuisineaz.com/recettes/wrap-vegetarien-au-houmous-pour-la-rentree-123945.aspx"
     },
     {
       "id": "cuisineaz-plat-estival-ratatouille-provencale-aux-legumes-du-soleil",
@@ -5517,6 +5534,37 @@
       "sourceUrl": "https://www.cuisineaz.com/recettes/salade-de-pates-crusty-recette-croquante-et-facile-en-ete-122717.aspx"
     },
     {
+      "id": "cuisineaz-soupe-lentilles-corail-express-en-20-minutes",
+      "custom": true,
+      "source": "cuisineaz",
+      "category": "repas",
+      "categoryLabel": "Repas chauds",
+      "name": "Soupe lentilles corail express en 20 minutes",
+      "description": "Envie d’un plat réconfortant en un rien de temps ? La soupe de lentilles corail express est un classique qui réchauffe tous les foyers. Les lentilles corail, combinées aux carottes de saison et à la coriandre fraîche, offrent des saveurs douces et équilibrées. Cette recette simple, rapide et généreuse invite à partager un moment convivial autour d’une soupe nourrissante. Parfaite pour les soirs pressés ou pour ajouter un brin de tradition et de chaleur à votre table, toute l’année.",
+      "prepTime": 0,
+      "cookTime": 0,
+      "servings": 4,
+      "ingredients": [
+        "250 g Lentilles corail",
+        "1 pièce(s) Oignon(s)",
+        "2 pièce(s) Carotte(s)",
+        "2 pièce(s) Ail",
+        "2 c. à soupe Huile d'olive",
+        "1 l Bouillon de légumes",
+        "1 c. à café Cumin moulu",
+        "1 botte(s) Coriandre fraîche"
+      ],
+      "steps": [
+        "Rincez rapidement les lentilles corail sous l’eau froide pour retirer les éventuelles impuretés, puis laissez-les s’égoutter. Épluchez l’oignon, les carottes et les gousses d’ail. Émincez l’oignon, coupez les carottes en fines rondelles et hachez l’ail. Lavez la coriandre fraîche, séchez-la délicatement, puis séparez les tiges des feuilles. Gardez les feuilles pour la finition et réservez les tiges pour parfumer la soupe pendant la cuisson.",
+        "Dans une grande casserole, faites chauffer l’huile d’olive sur feu moyen. Ajoutez l’oignon émincé, les carottes et l’ail haché, puis mélangez régulièrement pendant quelques minutes pour bien enrober les légumes. Lorsqu’ils commencent à devenir tendres, ajoutez le cumin moulu et les tiges de coriandre ciselées. Remuez bien afin de diffuser les arômes sans laisser colorer excessivement les légumes, ce qui garderait à la soupe toute sa douceur.",
+        "Versez les lentilles corail égouttées dans la casserole avec les légumes revenus. Mélangez soigneusement pour bien répartir les saveurs. Ajoutez ensuite le bouillon de légumes, puis portez l’ensemble à ébullition. Dès que le liquide frémit franchement, baissez sur feu moyen à doux et laissez cuire environ 15 minutes. Remuez de temps en temps pour éviter que les lentilles n’attachent au fond et pour favoriser une cuisson homogène.",
+        "Quand les lentilles sont bien fondantes et que les carottes sont tendres, retirez la casserole du feu. Mixez la préparation à l’aide d’un mixeur plongeant directement dans la casserole jusqu’à obtenir une soupe lisse et onctueuse. Si vous préférez une texture plus fluide, ajoutez un peu d’eau chaude ou de bouillon. Goûtez ensuite la soupe et ajustez l’assaisonnement selon vos habitudes, en ajoutant éventuellement un peu de sel ou de poivre.",
+        "Versez la soupe bien chaude dans des bols ou des assiettes creuses. Parsemez généreusement de feuilles de coriandre fraîche juste avant de servir pour apporter une note vive et parfumée. Vous pouvez accompagner cette soupe de pain grillé ou de croûtons pour un repas simple et réconfortant. Servez sans attendre afin de profiter de toute son onctuosité et de ses arômes encore bien présents."
+      ],
+      "image": "https://img.cuisineaz.com/667x667/2018/11/03/i143829-soupe-de-lentilles-corail-aux-carottes.jpeg",
+      "sourceUrl": "https://www.cuisineaz.com/recettes/soupe-lentilles-corail-express-en-20-minutes-125492.aspx"
+    },
+    {
       "id": "cuisineaz-soupe-de-lentilles-corail-a-rechauffer-au-micro-ondes",
       "custom": true,
       "source": "cuisineaz",
@@ -5737,39 +5785,6 @@
       "sourceUrl": "https://www.cuisineaz.com/recettes/soupe-de-lentilles-corail-au-lait-de-coco-117701.aspx"
     },
     {
-      "id": "cuisineaz-soupe-de-lentilles-corail-et-carottes-roties",
-      "custom": true,
-      "source": "cuisineaz",
-      "category": "repas",
-      "categoryLabel": "Repas chauds",
-      "name": "Soupe de lentilles corail et carottes rôties",
-      "description": "Et si vous vous offriez un bol de douceur pour le repas ? Avec sa couleur dorée, sa texture onctueuse et ses saveurs subtiles, la soupe de lentilles corail et carottes rôties a de quoi surprendre, mais surtout régaler. Son secret, ce sont ces carottes rôties au four avec de l’huile d’olive, de l’ail et du cumin, mixées dans un bouillon de lentilles lui-même parfumé de gingembre et de coriandre. Le lait de coco ajoute une note d’exotisme pour une soupe ensoleillée à savourer sans se priver !",
-      "prepTime": 0,
-      "cookTime": 0,
-      "servings": 4,
-      "ingredients": [
-        "800 g Carotte(s)",
-        "400 g Lentilles corail",
-        "4 gousse(s) Ail",
-        "40 g Gingembre frais",
-        "1 branche(s) Coriandre",
-        "2 c. à café Cumin",
-        "2 c. à café Paprika",
-        "1.2 l Eau",
-        "40 cl Lait de coco",
-        "4 c. à soupe Huile d'olive",
-        "Sel",
-        "Poivre"
-      ],
-      "steps": [
-        "Préchauffez le four à 180°C. Épluchez les carottes et coupez-les en dés. Placez-les sur une plaque de four avec les gousses d’ail pelées, arrosez d’huile d’olive, parsemez de cumin, salez et poivrez. Mélangez bien et enfournez pour 20 min.",
-        "Pendant ce temps, portez l’eau à ébullition dans une casserole avec le gingembre, la coriandre effeuillée et les lentilles rincées. Baissez à feu doux et laissez mijoter environ 20 min.",
-        "Ajoutez les carottes rôties avec l’ail, le paprika et le lait de coco. Mixez le tout, ajustez l’assaisonnement en sel et en poivre puis servez."
-      ],
-      "image": "https://img.cuisineaz.com/668x668/2024/09/03/i199671-soupe-de-lentilles-corail-et-carottes-roties.jpg",
-      "sourceUrl": "https://www.cuisineaz.com/recettes/soupe-de-lentilles-corail-et-carottes-roties-117692.aspx"
-    },
-    {
       "id": "cuisineaz-houmous-maison-la-meilleure-recette",
       "custom": true,
       "source": "cuisineaz",
@@ -5797,6 +5812,46 @@
       ],
       "image": "https://img.cuisineaz.com/1024x1024/2025/06/24/i205674-houmous-maison-la-meilleure-recette.jpg",
       "sourceUrl": "https://www.cuisineaz.com/recettes/houmous-maison-la-meilleure-recette-120028.aspx"
+    },
+    {
+      "id": "cuisineaz-patatas-bravas-maison-double-sauce-ail-et-tomate-pour-un-apero-comme-en-espagne",
+      "custom": true,
+      "source": "cuisineaz",
+      "category": "tartinade",
+      "categoryLabel": "Tartinades & Dips",
+      "name": "Patatas bravas maison : double sauce ail et tomate pour un apéro comme en Espagne",
+      "description": "En Espagne, les patatas bravas se partagent à l’apéro, une bouchée après l’autre. Ici, les pommes de terre dorées et croustillantes rencontrent deux sauces : l’une à la tomate, à l’ail et au paprika, l’autre crémeuse et citronnée. La pulpe de tomate et les pommes de terre se trouvent toute l’année. Un peu de soleil dans l’assiette, et chacun pioche avec plaisir !",
+      "prepTime": 0,
+      "cookTime": 0,
+      "servings": 4,
+      "ingredients": [
+        "800 g Grandes pommes de terre farineuse",
+        "1 l Huile de friture",
+        "Sel",
+        "1 Œuf(s)",
+        "3 gousse(s) Gousse(s) d'ail",
+        "1.5 cl Jus de citron",
+        "20 cl Huile de tournesol",
+        "1.5 cl Eau",
+        "3 c. à soupe Huile d'olive",
+        "2 Piment rouge séché(s)",
+        "0.5 Feuille(s) Feuille(s) de laurier",
+        "2 c. à café Paprika doux",
+        "400 g Pulpe de tomate",
+        "1 c. à soupe Vinaigre de Xérès",
+        "Poivre noir, poudre"
+      ],
+      "steps": [
+        "Épluchez les pommes de terre, puis coupez-les en morceaux réguliers de 2 à 3 cm pour obtenir une cuisson homogène. Rincez-les à l’eau froide afin de retirer l’amidon présent en surface. Égouttez-les, puis séchez-les très soigneusement dans un torchon propre : elles doivent être parfaitement sèches avant la friture. Épluchez les trois gousses d’ail. Réservez-en une pour la mayonnaise et hachez finement les deux autres.",
+        "Versez les trois cuillères à soupe d’huile d’olive dans une casserole et chauffez à feu doux. Ajoutez les deux gousses d’ail hachées, les deux piments séchés entiers et la demi-feuille de laurier. Faites revenir pendant 2 minutes en remuant, sans laisser colorer l’ail. Retirez brièvement la casserole du feu, ajoutez le paprika doux et mélangez pendant quelques secondes pour révéler ses arômes sans le brûler.",
+        "Ajoutez immédiatement la pulpe de tomate dans la casserole, puis mélangez. Laissez mijoter à feu doux pendant 20 à 25 minutes, en remuant régulièrement, jusqu’à obtenir une sauce épaisse. Retirez le laurier et les piments, puis ajoutez le vinaigre de Xérès. Mixez pour obtenir une texture lisse. Salez, poivrez et goûtez. Pour une sauce plus relevée, réincorporez progressivement un peu de piment avant de mixer à nouveau. Réservez au chaud.",
+        "Dans un récipient haut et étroit adapté au mixeur plongeant, déposez l’œuf entier, la gousse d’ail réservée et finement râpée, le jus de citron et une pincée de sel. Versez les 20 cl d’huile de tournesol. Posez le mixeur au fond, mixez sans bouger jusqu’à ce que la mayonnaise prenne, puis remontez lentement pour incorporer toute l’huile. Ajoutez progressivement les 1,5 cl d’eau en mixant brièvement. Couvrez et placez immédiatement au réfrigérateur.",
+        "Versez le litre d’huile de friture dans une friteuse ou une casserole profonde et stable, sans dépasser le tiers de sa hauteur. Chauffez à 150 °C en contrôlant la température avec un thermomètre adapté. Plongez les pommes de terre parfaitement sèches par petites quantités. Faites-les cuire pendant 8 à 12 minutes : elles doivent devenir tendres à cœur tout en restant pâles. Retirez-les avec une écumoire et égouttez-les sur une grille.",
+        "Laissez reposer les pommes de terre pendant 15 minutes sur la grille, sans les couvrir ni les entasser, afin que la vapeur s’échappe. Portez ensuite l’huile à 180 °C. Replongez les morceaux par petites fournées pendant 3 à 5 minutes, jusqu’à ce qu’ils soient bien dorés et croustillants. Égouttez soigneusement chaque fournée, puis salez aussitôt. Attendez que l’huile retrouve sa température entre deux fournées pour conserver une belle croûte.",
+        "Répartissez immédiatement les pommes de terre chaudes dans un grand plat ou dans quatre assiettes à partager. Nappez-les de quelques cuillerées de sauce tomate chaude, puis ajoutez des touches de mayonnaise à l’ail froide. Servez le reste des sauces à part pour que chacun dose selon ses envies et que les pommes de terre restent croustillantes. Consommez la mayonnaise à l’œuf cru dans les 24 heures, en la conservant au réfrigérateur."
+      ],
+      "image": "https://img.cuisineaz.com/1200x1200/2026/11/22/i211839-patatas-bravas-maison-facon-chef-etoile-double-sauce-ail-et-tomate-pour-un-apero-comme-en-espagne.jpg",
+      "sourceUrl": "https://www.cuisineaz.com/recettes/patatas-bravas-maison-double-sauce-ail-et-tomate-pour-un-apero-comme-en-espagne-126540.aspx"
     },
     {
       "id": "cuisineaz-sauce-au-poivre-maison-au-cognac-la-recette-facile-et-rapide",
@@ -6300,6 +6355,39 @@
       "sourceUrl": "https://www.cuisineaz.com/recettes/boeuf-bourguignon-maison-recette-familiale-126039.aspx"
     },
     {
+      "id": "cuisineaz-guacamole-fait-maison",
+      "custom": true,
+      "source": "cuisineaz",
+      "category": "tartinade",
+      "categoryLabel": "Tartinades & Dips",
+      "name": "Guacamole fait maison",
+      "description": "",
+      "prepTime": 0,
+      "cookTime": 0,
+      "servings": 6,
+      "ingredients": [
+        "3 Tomate(s)",
+        "1 Petit(s) oignon(s)",
+        "2 Avocat(s)",
+        "1 Jus de citron",
+        "3 c. à soupe Crème fraîche",
+        "2 gousse(s) Ail",
+        "Sel",
+        "Poivre",
+        "1 sachet(s) Epices"
+      ],
+      "steps": [
+        "Pelez et dénoyautez les avocats.",
+        "Puis dans un bol, réduisez les en purée.",
+        "Ajoutez le jus de citron, la crème fraîche, les tomates et les oignons préalablement coupés en tout petits dés.",
+        "Mélangez le tout.",
+        "Assaisonnez avec le sel et le poivre.",
+        "Ajoutez la quantité du sachet d'assaisonnement qui vous convient pour un Guacamole plus ou moins épicé."
+      ],
+      "image": "https://img.cuisineaz.com/1200x1200/2013/08/12/i98486-guacamole-fait-maison.jpg",
+      "sourceUrl": "https://www.cuisineaz.com/recettes/guacamole-fait-maison-56414.aspx"
+    },
+    {
       "id": "cuisineaz-blanquette-de-veau-maison-sans-vin",
       "custom": true,
       "source": "cuisineaz",
@@ -6341,39 +6429,6 @@
       ],
       "image": "https://img.cuisineaz.com/1200x1200/2026/10/20/i210895-blanquette-de-veau-maison-la-version-douce-et-sans-vin-qui-change-tout.jpg",
       "sourceUrl": "https://www.cuisineaz.com/recettes/blanquette-de-veau-maison-sans-vin-126042.aspx"
-    },
-    {
-      "id": "cuisineaz-guacamole-fait-maison",
-      "custom": true,
-      "source": "cuisineaz",
-      "category": "tartinade",
-      "categoryLabel": "Tartinades & Dips",
-      "name": "Guacamole fait maison",
-      "description": "",
-      "prepTime": 0,
-      "cookTime": 0,
-      "servings": 6,
-      "ingredients": [
-        "3 Tomate(s)",
-        "1 Petit(s) oignon(s)",
-        "2 Avocat(s)",
-        "1 Jus de citron",
-        "3 c. à soupe Crème fraîche",
-        "2 gousse(s) Ail",
-        "Sel",
-        "Poivre",
-        "1 sachet(s) Epices"
-      ],
-      "steps": [
-        "Pelez et dénoyautez les avocats.",
-        "Puis dans un bol, réduisez les en purée.",
-        "Ajoutez le jus de citron, la crème fraîche, les tomates et les oignons préalablement coupés en tout petits dés.",
-        "Mélangez le tout.",
-        "Assaisonnez avec le sel et le poivre.",
-        "Ajoutez la quantité du sachet d'assaisonnement qui vous convient pour un Guacamole plus ou moins épicé."
-      ],
-      "image": "https://img.cuisineaz.com/1200x1200/2013/08/12/i98486-guacamole-fait-maison.jpg",
-      "sourceUrl": "https://www.cuisineaz.com/recettes/guacamole-fait-maison-56414.aspx"
     },
     {
       "id": "cuisineaz-chaussons-aux-pommes-maison-et-latte-glace-a-la-tarte-aux-pommes-deux-classiques-a-savourer-en-automne",
@@ -6472,38 +6527,6 @@
       ],
       "image": "https://img.cuisineaz.com/1200x1200/2016/11/05/i103682-creme-de-chataignes-de-lolo.jpeg",
       "sourceUrl": "https://www.cuisineaz.com/recettes/creme-de-chataignes-maison-125914.aspx"
-    },
-    {
-      "id": "cuisineaz-confiture-de-coing-maison",
-      "custom": true,
-      "source": "cuisineaz",
-      "category": "tartinade",
-      "categoryLabel": "Tartinades & Dips",
-      "name": "Confiture de coing maison",
-      "description": "Quand l’automne dore les vergers, le coing s’invite en cuisine pour réchauffer vos petits déjeuners. Avec sa chair tendre et parfumée, il devient star d’une confiture maison pleine de douceur. Marié au citron pour une note acidulée, il offre un plaisir simple, entre tradition et partage. Cette recette, facile et gourmande, réveille de jolis souvenirs et met tout le foyer à l’heure du goûter. À préparer en famille pour savourer l’automne à la cuillère !",
-      "prepTime": 0,
-      "cookTime": 0,
-      "servings": 8,
-      "ingredients": [
-        "1 kg Coing",
-        "800 g Sucre",
-        "1 Citron(s)",
-        "200 ml Eau"
-      ],
-      "steps": [
-        "Pelez les coings puis tranchez-les en 4 parties.",
-        "Enlevez les pépins ainsi que toutes les parties dures. Disposez les pépins dans une petite bourse.",
-        "Mettez les coings dans un grand bol.",
-        "Pressez-y le citron.",
-        "Ajoutez du sucre et arrosez avec de l'eau.",
-        "Laissez reposer pendant 1 h.",
-        "Bouillonnez de l'eau dans une casserole avec la bourse qui contient les pépins.",
-        "Déversez le tout dans une bassine à confiture. Mettez sur le dessus la préparation des coings.",
-        "Faites cuire pendant 2 h à feu doux et à découvert.",
-        "Attendez que le sirop soit pâteux et les fruits bien rouges pour ôter la bourse de pépins."
-      ],
-      "image": "https://img.cuisineaz.com/1124x1124/2016/04/28/i1492-confiture-de-coing.jpg",
-      "sourceUrl": "https://www.cuisineaz.com/recettes/confiture-de-coing-maison-125888.aspx"
     },
     {
       "id": "cuisineaz-caviar-d-aubergines-pour-l-aperitif",
@@ -8491,33 +8514,6 @@
       "sourceUrl": "https://www.cuisineaz.com/recettes/chia-pudding-banane-noisette-85867.aspx"
     },
     {
-      "id": "cuisineaz-chia-pudding-au-lait-de-coco-citron-vert-et-ananas",
-      "custom": true,
-      "source": "cuisineaz",
-      "category": "petitdej",
-      "categoryLabel": "Petits-déjeuners",
-      "name": "Chia pudding au lait de coco, citron vert et ananas",
-      "description": "Le chia pudding est un grand classique de la cuisine végétalienne. La graine de chia est issue d'une espèce de sauge originaire de la vallée centrale du Mexique. Elle est considérée comme \"Super aliment\" du fait de sa concentration en nutriments. Les graines de chia, se comportent comme du tapioca, elles gonflent au contact du liquide et deviennent gélatineuses. C'est ce qu'on appelle des graines à mucilage. Je vous propose donc, de découvrir cette graine via un chia pudding au lait de coco, citron vert et ananas. Cette recette est naturellement sans gluten et sans lactose. Retrouvez-moi aussi sur mon blog : http://danslacuisinedegin.blogspot.fr",
-      "prepTime": 0,
-      "cookTime": 0,
-      "servings": 2,
-      "ingredients": [
-        "50 g Graine(s) de chia",
-        "25 cl Lait de coco",
-        "3 c. à soupe Sirop d'agave",
-        "3 c. à soupe Jus de citron(s) vert(s)",
-        "Ananas"
-      ],
-      "steps": [
-        "Versez les graines de chia dans un petit saladier et versez le lait de coco, le sirop d'agave et le jus de citron dessus, et non le contraire (cela évite que les graines s'agglomèrent trop). Mélangez bien le tout.",
-        "Laissez reposer 10 minutes et mélangez de nouveau, afin que les graines de chia ne s’amalgament pas entre elles. Versez dans deux verres ou des petits ramequins, des cubes d'ananas.",
-        "Recouvrez l'ananas de la préparation au chia pudding. Placez au frais pour au moins 1h30 ou plus (ou la nuit pour le lendemain matin).",
-        "Servez vos chia pudding, avec le reste de l'ananas. Décorez à votre convenance."
-      ],
-      "image": "https://img.cuisineaz.com/1200x1200/2017/08/04/i131319-.jpeg",
-      "sourceUrl": "https://www.cuisineaz.com/recettes/chia-pudding-au-lait-de-coco-citron-vert-et-ananas-98508.aspx"
-    },
-    {
       "id": "cuisineaz-black-pudding-de-la-saint-patrick",
       "custom": true,
       "source": "cuisineaz",
@@ -8575,6 +8571,34 @@
       ],
       "image": "https://img.cuisineaz.com/1200x1200/2016/11/29/i113033-creme-chocolatee-aux-graines-de-chia.jpg",
       "sourceUrl": "https://www.cuisineaz.com/recettes/creme-chocolatee-aux-graines-de-chia-122056.aspx"
+    },
+    {
+      "id": "cuisineaz-brocoli-saute-a-l-ail-et-aux-graines-de-sesame-et-de-chia",
+      "custom": true,
+      "source": "cuisineaz",
+      "category": "petitdej",
+      "categoryLabel": "Petits-déjeuners",
+      "name": "Brocoli sauté à l'ail et aux graines de sésame et de chia",
+      "description": "Voici une recette riche en vitamines, minéraux et antioxydants, nous vous proposons du brocoli croquant sauté à l'ail et aux graines. Le brocoli perd de ses propriétés nutritionnelles si vous le cuisez trop longtemps, ici pour vous proposons de le cuire en deux phases. Une pré-cuisson dans de l'eau bouillante salée pendant 2 minutes et une deuxième cuisson juste le temps de le faire sauter avec de l'ail, du piment et le mélange de graines. Moins de 5 minutes de cuisson et votre brocoli sera encore légèrement croquant et parfumé et un petit côté craquant sera apporté grâce à l'ajout de nos graines de sésame et de chia.",
+      "prepTime": 0,
+      "cookTime": 0,
+      "servings": 2,
+      "ingredients": [
+        "1 Tête de brocoli",
+        "1 gousse(s) Ail",
+        "1 morceau(x) Piment d'Espelette",
+        "1 c. à soupe Graine(s) de chia",
+        "1 c. à soupe Graine de sésame doré",
+        "Huile d'olive",
+        "Sel, poivre"
+      ],
+      "steps": [
+        "Mettez de l'eau salée à bouillir dans une grande casserole. Lavez et détachez les bouquets du brocoli. Coupez les plus gros en 2 ou 4 morceaux. Vous pouvez garder la queue du brocoli et les parties plus fermes pour en faire une délicieuse soupe.",
+        "Épluchez, dégermez et coupez l'ail en petits morceaux. Lavez, retirez les graines du piment et coupez-le également en petits morceaux. Plongez vos sommités du brocoli dans la casserole d'eau bouillante et laissez cuire 2 minutes après reprise de l'ébullition. Égouttez-les dans une passoire.",
+        "Passons à la deuxième cuisson avec le reste des ingrédients. Faîtes chauffer sur feu vif, un filet d'huile d'olive dans une poêle ou un wok et ajoutez les brocolis. Ajoutez l'ail, le piment et les graines. Salez et poivrez. Remuez rapidement pour éviter que l'ail ne brûle, juste le temps que les parfums se mêlent. Servez en accompagnement d'une viande grillée, d'un poisson ou simplement avec du riz..."
+      ],
+      "image": "https://img.cuisineaz.com/1200x1200/2018/01/11/i134994-brocoli-saute-a-l-ail-et-aux-graines-de-sesame-et-de-chia.jpeg",
+      "sourceUrl": "https://www.cuisineaz.com/recettes/brocoli-saute-a-l-ail-et-aux-graines-de-sesame-et-de-chia-121982.aspx"
     },
     {
       "id": "cuisineaz-compote-de-pommes-et-chataignes",
@@ -9946,7 +9970,7 @@
       "category": "dessert",
       "categoryLabel": "Desserts",
       "name": "Cookies salés aux flocons d'avoine et aux pistaches",
-      "description": "",
+      "description": "Croquez la gourmandise à l’heure de l’apéritif avec ces cookies salés aux flocons d’avoine et pistaches, twistés de fromage fondant. Faits pour être grignotés, ils marient le croquant des pistaches à la douceur de l’avoine, en petites bouchées faciles à partager pendant les fêtes. Faciles et rapides à préparer, ils rassemblent petits et grands autour de la table, pour un apéritif aussi joyeux que savoureux.",
       "prepTime": 0,
       "cookTime": 0,
       "servings": 8,
@@ -10516,6 +10540,6 @@
       "sourceUrl": "https://www.cuisineaz.com/recettes/pintade-aux-fruits-secs-miel-et-petits-oignons-75123.aspx"
     }
   ],
-  "updated": "2026-11-22",
+  "updated": "2026-11-29",
   "source": "cuisineaz"
 }
