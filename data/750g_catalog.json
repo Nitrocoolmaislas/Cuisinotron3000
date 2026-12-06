@@ -214,39 +214,34 @@
       "sourceUrl": "https://www.750g.com/ma-salade-minceur-r35896.htm"
     },
     {
-      "id": "750g-salade-tout-en-fer",
+      "id": "750g-salade-de-crudites-fraicheur",
       "custom": true,
       "source": "750g",
       "category": "repas",
       "categoryLabel": "Repas chauds",
-      "name": "Salade tout en fer",
-      "description": "Une salade « santé » riche en protéines, minéraux et oligoéléments pour faire le plein d'énergie.",
+      "name": "Salade de crudités fraîcheur",
+      "description": "Une salade facile et rapide à préparer pour un dîner complet et léger.",
       "prepTime": 0,
       "cookTime": 0,
-      "servings": 4,
+      "servings": 2,
       "ingredients": [
-        "2 c à s de vinaigre balsamique",
-        "½ c à c de cumin en poudre",
-        "Coriandre",
-        "Sel",
-        "Poivre",
-        "1 c à s de moutarde de dijon",
-        "6 c à s d'huile d'olive",
-        "1 kg de fèves fraîches à écosser (ou 200g de fèves surgelées)",
-        "18 bâtonnets Saveur Coraya",
-        "6 cives ou 3 oignons nouveaux",
-        "200g de lentilles blondes"
+        "½ courgette",
+        "12 tomates cerise",
+        "1 oignon rouge",
+        "1 échalote",
+        "1 boite de boursin",
+        "1 salade frisée",
+        "Olive noire",
+        "4 c. à s. d'huile",
+        "2 c. à s. de vinaigre blanc ou vinaigre d'alcool",
+        "1 c. à s. de moutarde"
       ],
       "steps": [
-        "Rincer les lentilles. Placer les lentilles dans une casserole avec 3 fois leur volume d'eau froide non salée. Porter à petite ébullition. Maintenir une douce ébullition 30 minutes environ.",
-        "Ecosser les fèves. Cuire les fèves dans une eau bouillante salée 5 min à partir de la reprise de l'ébullition. Egoutter. Rafraîchir à l'eau très froide et ôter immédiatement la pellicule blanche. Réserver.",
-        "Préparer la vinaigrette : Emulsionner l'huile avec la moutarde et le vinaigre. Saler et poivrer.",
-        "Hacher la coriandre. Ajouter le cumin et la coriandre.",
-        "Couper finement les cives. Réserver. Couper les bâtonnets Saveur Coraya. Réserver.",
-        "Egoutter les lentilles. Dans un saladier, mélanger les lentilles encore chaudes, à la vinaigrette. Laisser tiédir puis ajouter les cives, les fèves et les dés de surimi. Rectifier l'assaisonnement et servir tiède ou froid."
+        "Mélanger l'huile et le vinaigre, la moutarde, saler et poivrer. Ajouter les échalotes émincées.",
+        "Couper les tomates cerises en quartiers. Couper les courgettes et l'oignon rouge en rondelles. Découper le fromage en cubes. Ajouter les olives. Mélanger et servir."
       ],
-      "image": "https://static.750g.com/images/1200-675/13dbbba2c6ee4cf6b81de140b6b86d3d/salade-tout-en-fer.jpeg",
-      "sourceUrl": "https://www.750g.com/salade-tout-en-fer-r75314.htm"
+      "image": "https://static.750g.com/images/1200-675/62e4711cfc4857affa4b22c71a06b38e/salade-de-crudites-fraicheur.jpg",
+      "sourceUrl": "https://www.750g.com/salade-de-crudites-fraicheur-r94819.htm"
     },
     {
       "id": "750g-salade-de-crudites-vinaigrette-aux-agrumes",
@@ -284,75 +279,63 @@
       "sourceUrl": "https://www.750g.com/salade-de-crudites-vinaigrette-aux-agrumes-r35600.htm"
     },
     {
-      "id": "750g-salade-aux-lardons-et-croutons-ailes",
+      "id": "750g-salade-de-fruits-sans-sucres-ajoutes",
       "custom": true,
       "source": "750g",
       "category": "repas",
       "categoryLabel": "Repas chauds",
-      "name": "Salade aux lardons et croutons ailés",
-      "description": "Une salade toute simple mais avec de bons croûtons ailés maison !",
-      "prepTime": 0,
-      "cookTime": 0,
-      "servings": 4,
-      "ingredients": [
-        "150g de lardons de bacon",
-        "Vinaigrette",
-        "1 sachet de salades mélangées",
-        "2 grosses tomates",
-        "2 c à s de beurre",
-        "2 gousses d'ail",
-        "4 tranches de pain de mie complet 100% mie Harrys"
-      ],
-      "steps": [
-        "Peler les gousses d'ail, les couper en 2, enlever le germe puis les écraser avec la lame d'un couteau à plat. Faire fondre le beurre avec l'ail dans une petite casserole. Laisser refroidir pour que le mélange infuse.",
-        "A l'aide d'un pinceau, tartiner une face des tranches de pain de mie avec le beurre ailé fondu. Superposer les tranches en intercalant un morceau d'ail. Ceci va permettre de diffuser le beurre et l'ail dans les côtés de tranches non tartinés. Laisser reposer 15 min.",
-        "Étaler les tranches, enlever les morceaux d'ail puis couper les tranches en petits carrés. Répartir les carrés sur une plaque à four recouverte de papier sulfurisé. Enfourner à 150°C pendant 15 min en remuant de temps en temps. Les morceaux vont ainsi sécher et dorer légèrement pour donner des croûtons.",
-        "Couper les tomates en quartiers. Laver si besoin la salade.",
-        "Dans 4 assiettes répartir la salade puis les quartiers de tomates, arroser le tout avec un peu de vinaigrette.",
-        "Faire poêler quelques minutes les lardons de bacon avant de les répartir dans les assiettes. Répartir les croûtons sur les assiettes et servir aussitôt !"
-      ],
-      "image": "https://static.750g.com/images/1200-675/72c09fc1c64dd221e5f2d1247cd0db67/salade-aux-lardons-et-croutons-ailes.jpeg",
-      "sourceUrl": "https://www.750g.com/salade-aux-lardons-et-croutons-ailes-r84559.htm"
-    },
-    {
-      "id": "750g-salade-complete-sauce-vinaigrette-a-l-ail",
-      "custom": true,
-      "source": "750g",
-      "category": "repas",
-      "categoryLabel": "Repas chauds",
-      "name": "Salade complète - sauce vinaigrette à l'ail",
-      "description": "Salade à la fois complète et légère",
+      "name": "Salade de fruits sans sucres ajoutés",
+      "description": "Simple et rafraîchissant. On craque pour cette salade de fruits qui suit nos envies.",
       "prepTime": 0,
       "cookTime": 0,
       "servings": 6,
       "ingredients": [
-        "1 belle laitue",
-        "2 tomates",
-        "1 poivron",
-        "Une dizaine de cornichons Amora",
-        "3 oeufs durs",
-        "6 tranches de jambon fumé",
-        "6 pommes de terre cuites à l'eau",
-        "50g de feta",
-        "1 citron pressé",
-        "6 c à s d'huile d'olive Amora",
-        "2 c à s de vinaigre Amora",
-        "1 gousse d'ail",
-        "1 poignée de menthe fraîche",
-        "1 c à c de moutarde Amora",
+        "2 pêches",
+        "1 pamplemousse",
+        "100 g de fraises",
+        "100 g de raisin blanc",
+        "1 ananas"
+      ],
+      "steps": [
+        "Parer l'ananas et peler le pamplemousse à vif. Coupez l'ananas en petits dés et prélever les suprêmes du pamplemousse. Couper les raisins en deux, équeuter les fraises puis les couper en deux. Coupez les pêches en petits dés.",
+        "Mélanger le tout dans un saladier. Pour relever le goût, vous pouvez ajouter 2 cuillères à soupe de rhum."
+      ],
+      "image": "https://static.750g.com/images/1200-675/6390c74f9ff98cb355387ea6046d6311/salade-de-fruits-sans-sucres-ajoutes.png",
+      "sourceUrl": "https://www.750g.com/salade-de-fruits-r9820.htm"
+    },
+    {
+      "id": "750g-salade-au-bacon-et-sauce-au-fromage-blanc",
+      "custom": true,
+      "source": "750g",
+      "category": "repas",
+      "categoryLabel": "Repas chauds",
+      "name": "Salade au bacon et sauce au fromage blanc",
+      "description": "Une salade d'été légère et fraîche.",
+      "prepTime": 0,
+      "cookTime": 0,
+      "servings": 4,
+      "ingredients": [
+        "4 petites pommes de terre",
+        "4 tomates",
+        "200g de bacon",
+        "8 cornichons Amora",
+        "2 œufs",
+        "1/2 salade verte",
+        "100g de fromage blanc 0 % MG",
+        "2 c à c mayonnaise allégée Amora",
+        "Le jus d'un demi citron",
         "Sel",
         "Poivre"
       ],
       "steps": [
-        "Éplucher la laitue, la laver et la découper de façon à obtenir des petites feuilles. Laver les tomates et les découper en rondelles. Laver le poivron et le découper en cubes. Couper les pommes de terre et la feta en cubes. Rouler les tranches de jambon fumé sur elles-même.",
-        "Disposer tous les ingrédients de la salade comme bon vous semble dans un grand plat.",
-        "Hacher la gousse d'ail.",
-        "Verser le jus de citron dans un ramequin et y ajouter le sel et le poivre, bien mélanger.",
-        "Ajouter le vinaigre, l'ail haché, la moutarde, la menthe fraîche, bien mélanger.",
-        "Ajouter l'huile et mélanger de nouveau avant de pouvoir verser ce mélange sur la salade."
+        "Éplucher et cuire les pommes de terre à l'eau. Laver et couper les tomates en dès.",
+        "Couper le bacon en allumettes. Couper les cornichons en lamelles.",
+        "Mélanger les pommes de terre, les tomates, le bacon et les cornichons. Cuire les oeufs durs.",
+        "Mélanger la mayonnaise, le fromage blanc, le jus de citron, du sel et du poivre. Déposer des feuilles de salade verte, un peu du mélange de légumes, du bacon et un demi-oeuf dur dans chaque assiette.",
+        "Napper avec la sauce au fromage blanc. Servir frais."
       ],
-      "image": "https://static.750g.com/images/1200-675/07b856a0fefef1e00116197c4793d318/salade-complete-sauce-vinaigrette-a-lail.png",
-      "sourceUrl": "https://www.750g.com/salade-complete-sauce-vinaigrette-a-lail-r53263.htm"
+      "image": "https://static.750g.com/images/1200-675/579699122054ec27358e72845dd600c9/salade-au-bacon-et-sauce-au-fromage-blanc.png",
+      "sourceUrl": "https://www.750g.com/salade-au-bacon-et-sauce-au-fromage-blanc-r53021.htm"
     },
     {
       "id": "750g-poulet-dore-au-four-a-la-provencale",
@@ -384,37 +367,6 @@
       ],
       "image": "https://static.750g.com/images/1200-675/4089fa4e6bacbe28ba8827c76a3f2173/poulet-dore-au-four-a-la-provencale.jpeg",
       "sourceUrl": "https://www.750g.com/poulet-dore-au-four-a-la-provencale-r83487.htm"
-    },
-    {
-      "id": "750g-cuisses-de-poulet-a-la-moutarde-et-pommes-de-terre-au-four",
-      "custom": true,
-      "source": "750g",
-      "category": "repas",
-      "categoryLabel": "Repas chauds",
-      "name": "Cuisses de poulet à la moutarde et pommes de terre au four",
-      "description": "De tendres cuisses de poulet à la moutarde juste dorées au four ou au barbecue, accompagnées de pommes de terre fondantes, servies avec une cuillère de crème fraîche et des herbes. Un incontournable, idéal pour un repas de famille.",
-      "prepTime": 0,
-      "cookTime": 0,
-      "servings": 4,
-      "ingredients": [
-        "4 pilons de poulet",
-        "4 hauts de cuisses de poulet",
-        "4 pommes de terre bintje",
-        "4 c. à s. de crème fraîche",
-        "4 c. à s. d'herbes fraîches",
-        "1 pot de moutarde Amora",
-        "Sel ou sel fin",
-        "Poivre du moulin"
-      ],
-      "steps": [
-        "Préchauffez le four à 220°C ou préparez le barbecue.",
-        "Coupez les pommes de terre en 2 dans le sens de la longueur. Incisez légèrement la chair en croisillons avec un petit couteau.",
-        "Salez, poivrez, refermez les pommes de terre et enveloppez-les hermétiquement dans du papier aluminium. Placez-les au four ou dans la braise 1h environ.",
-        "Tartinez généreusement de moutarde les morceaux de poulet. Déposez-les au four ou sur la grille du barbecue et laissez cuire 25 min environ jusqu'à obtention d'une croûte dorée.",
-        "Au moment de servir, ouvrez les papillotes ( attention c'est chaud !) et mélangez à la chair une cuillère de crème fraîche et une cuillère d'herbes ciselées."
-      ],
-      "image": "https://static.750g.com/images/1200-675/0b73883209cdbdb8ba962453b35cc20f/cuisses-de-poulet-a-la-moutarde-et-pommes-de-terre-au-four.png",
-      "sourceUrl": "https://www.750g.com/cuisses-de-poulet-a-la-moutarde-et-pommes-de-terre-au-four-r50040.htm"
     },
     {
       "id": "750g-poulet-au-four-a-la-moutarde",
@@ -488,36 +440,68 @@
       "sourceUrl": "https://www.750g.com/poulet-au-four-aux-herbes-sur-lit-de-pommes-de-terres-r7910.htm"
     },
     {
-      "id": "750g-poulet-au-four-traditionnel-accompagne-de-legumes",
+      "id": "750g-cuisses-de-poulet-a-la-moutarde-et-pommes-de-terre-au-four",
       "custom": true,
       "source": "750g",
       "category": "repas",
       "categoryLabel": "Repas chauds",
-      "name": "Poulet au four traditionnel accompagné de légumes",
-      "description": "Escalopes de poulet à la crème aux oignons et poivrons.",
+      "name": "Cuisses de poulet à la moutarde et pommes de terre au four",
+      "description": "De tendres cuisses de poulet à la moutarde juste dorées au four ou au barbecue, accompagnées de pommes de terre fondantes, servies avec une cuillère de crème fraîche et des herbes. Un incontournable, idéal pour un repas de famille.",
       "prepTime": 0,
       "cookTime": 0,
       "servings": 4,
       "ingredients": [
-        "1 c à s sauce soja",
-        "1 c à c huile d'olive",
-        "3 c à s crème fraîche",
-        "Thym poivre sel",
-        "1 gros oignon",
-        "2 poivrons",
-        "4 tomates",
-        "4 petites escalopes de poulet"
+        "4 pilons de poulet",
+        "4 hauts de cuisses de poulet",
+        "4 pommes de terre bintje",
+        "4 c. à s. de crème fraîche",
+        "4 c. à s. d'herbes fraîches",
+        "1 pot de moutarde Amora",
+        "Sel ou sel fin",
+        "Poivre du moulin"
       ],
       "steps": [
-        "Couper l'oignon, les poivrons en cubes et les tomates en tranches pas trop fines.",
-        "Préparer les escalopes en enlevant les nerfs. Les saler légèrement et les poivrer.",
-        "Huiler le fond du plat avec l'huile d'olive, ajouter le soja. Mettre au fond l'oignon puis les poivrons un peu de thym. Ajouter les escalopes par dessus puis mettre les tranches de tomates en couche. Ajouter quelques brins de thym.",
-        "Recouvrir le plat d'un papier d'aluminium puis enfourner et baisser le four à 180°.",
-        "Ajouter la crème fraîche à la sortie du four.",
-        "Déguster avec du riz."
+        "Préchauffez le four à 220°C ou préparez le barbecue.",
+        "Coupez les pommes de terre en 2 dans le sens de la longueur. Incisez légèrement la chair en croisillons avec un petit couteau.",
+        "Salez, poivrez, refermez les pommes de terre et enveloppez-les hermétiquement dans du papier aluminium. Placez-les au four ou dans la braise 1h environ.",
+        "Tartinez généreusement de moutarde les morceaux de poulet. Déposez-les au four ou sur la grille du barbecue et laissez cuire 25 min environ jusqu'à obtention d'une croûte dorée.",
+        "Au moment de servir, ouvrez les papillotes ( attention c'est chaud !) et mélangez à la chair une cuillère de crème fraîche et une cuillère d'herbes ciselées."
       ],
-      "image": "https://static.750g.com/images/1200-675/fc235dd4d9b40875dc77495f7cc1fcb4/poulet-au-four-traditionnel-accompagne-de-legumes.png",
-      "sourceUrl": "https://www.750g.com/poulet-au-four-r58032.htm"
+      "image": "https://static.750g.com/images/1200-675/0b73883209cdbdb8ba962453b35cc20f/cuisses-de-poulet-a-la-moutarde-et-pommes-de-terre-au-four.png",
+      "sourceUrl": "https://www.750g.com/cuisses-de-poulet-a-la-moutarde-et-pommes-de-terre-au-four-r50040.htm"
+    },
+    {
+      "id": "750g-cuisse-et-ailes-de-poulet-roties",
+      "custom": true,
+      "source": "750g",
+      "category": "repas",
+      "categoryLabel": "Repas chauds",
+      "name": "Cuisse et ailes de poulet rôties",
+      "description": "Quoi de plus réconfortant qu'une délicieuse odeur de poulet rôti qui s'échappe de la cuisine ? Cette recette de cuisses et d'ailes au four est la solution idéale pour un repas savoureux et sans contrainte. L'objectif : obtenir une peau bien dorée et croustillante tout en gardant une chair tendre et juteuse à cœur, avec un minimum de préparation. Il suffit de quelques aromates, d'un filet d'huile d'olive et de laisser la chaleur faire son œuvre.",
+      "prepTime": 0,
+      "cookTime": 0,
+      "servings": 2,
+      "ingredients": [
+        "4 ailes de poulet",
+        "2 cuisses de poulet",
+        "1 gousse d'ail",
+        "½ c. à c. de paprika",
+        "1 c. à s. d'huile d'olive",
+        "1 c. à c. de persil haché",
+        "½ c. à c. de curry",
+        "Sel ou sel fin"
+      ],
+      "steps": [
+        "Mélanger le paprika, le curry, le sel et l'huile d'olive.",
+        "Hacher la gousse d'ail et l'ajouter à la marinade.",
+        "Faire des incisions sur la viande et l'enrober dans la marinade.",
+        "Laisser mariner 5 minutes.",
+        "Une fois toutes les cuisses et les ailes de poulet bien enrobées, les placer sur la grille du four ou sur une plaque de cuisson allant au four.",
+        "Enfourner pour 40 minutes à 200°C.",
+        "Bon appétit !"
+      ],
+      "image": "https://static.750g.com/images/1200-675/5baa487e137e91db82a43774a1d22daf/gemini-generated-image-l9roxal9roxal9ro-1-1-2-.jpg",
+      "sourceUrl": "https://www.750g.com/cuisse-et-ailes-de-poulet-roties-r54423.htm"
     },
     {
       "id": "750g-veloute-de-courgettes-leger-et-gouteux",
@@ -680,34 +664,6 @@
       "sourceUrl": "https://www.750g.com/soupe-pour-maigrir-r12480.htm"
     },
     {
-      "id": "750g-rillettes-vegetariennes-aux-lentilles-et-aux-noix-du-perigord-aop",
-      "custom": true,
-      "source": "750g",
-      "category": "repas",
-      "categoryLabel": "Repas chauds",
-      "name": "Rillettes végétariennes aux lentilles et aux Noix du Périgord AOP",
-      "description": "Une version végétarienne et originale des traditionnelles rillettes.",
-      "prepTime": 0,
-      "cookTime": 0,
-      "servings": 6,
-      "ingredients": [
-        "250g de lentilles vertes cuites",
-        "100g de Noix du Périgord AOP",
-        "1 gros oignon",
-        "3 c à s d'huile d'olive",
-        "2 c à s de sauce soja",
-        "¼ de c à c de piment doux en poudre",
-        "1 c à s de paprika",
-        "2 c à s de jus de citron"
-      ],
-      "steps": [
-        "Torréfiez les Noix du Périgord AOP 5 minutes à la poêle. Émincez finement les oignons puis faites les revenir dans un peu d'huile d’olive.",
-        "Mettez ensuite tous les ingrédients dans le bol d’un mixeur et mixez jusqu’à obtenir une texture crémeuse. Ajoutez un peu d’eau si le mélange est trop épais. Servez la tartinade aussitôt sur des tartines ou des crudités."
-      ],
-      "image": "https://static.750g.com/images/1200-675/56c0b6105cc2ea7865575d3f4142305a/750g-s07-sopexa-01-noix-perigord-rillette-packshot-nu.jpg",
-      "sourceUrl": "https://www.750g.com/rillettes-vegetariennes-aux-lentilles-et-aux-noix-du-perigord-aop-r204628.htm"
-    },
-    {
       "id": "750g-polenta-vegetarienne-aux-lentilles-vertes-champignons-de-paris-et-epinards",
       "custom": true,
       "source": "750g",
@@ -782,73 +738,126 @@
       "sourceUrl": "https://www.750g.com/tajine-de-lentilles-poivrons-et-tomates-r88839.htm"
     },
     {
-      "id": "750g-verrine-de-boudin-blanc-lentilles-et-agrumes",
+      "id": "750g-lentilles-aux-epices",
       "custom": true,
       "source": "750g",
       "category": "repas",
       "categoryLabel": "Repas chauds",
-      "name": "Verrine de boudin blanc, lentilles et agrumes",
-      "description": "Un petit amuse bouche original à base de lentilles et d'endives parfumées d'agrumes et de gingembre et accompagnées de boudin blanc",
+      "name": "Lentilles aux épices",
+      "description": "Lentilles avec épices, plat.",
+      "prepTime": 0,
+      "cookTime": 0,
+      "servings": 5,
+      "ingredients": [
+        "1 bouquet de coriande",
+        "Apices au choix cumin et poivre sont très bien",
+        "3 c à s d'huile d'olive",
+        "3 gousses d'ail",
+        "3 tomates",
+        "2 oignons émincés",
+        "2 petits bols de lentilles"
+      ],
+      "steps": [
+        "Dans une cocotte faire gonfler les lentilles jusqu'à ce qu'elles soient fermes.",
+        "Préparer la sauce faire revenir 10 min dans une autre marmite, peler les tomates ajouter l'ail concassé et le soignons en morceaux, huile d'olive, les épices.",
+        "Incorporer la coriandre émincée et les lentilles et laisser cuire jusqu'à sauce onctueuse.",
+        "Ajouter huile d'olive si nécessaire."
+      ],
+      "image": "https://static.750g.com/images/1200-675/9a05c9194b2625ebee4d58bb66e94c55/lentilles-aux-epices.png",
+      "sourceUrl": "https://www.750g.com/lentilles-aux-epices-r68666.htm"
+    },
+    {
+      "id": "750g-rillettes-vegetariennes-aux-lentilles-et-aux-noix-du-perigord-aop",
+      "custom": true,
+      "source": "750g",
+      "category": "repas",
+      "categoryLabel": "Repas chauds",
+      "name": "Rillettes végétariennes aux lentilles et aux Noix du Périgord AOP",
+      "description": "Une version végétarienne et originale des traditionnelles rillettes.",
       "prepTime": 0,
       "cookTime": 0,
       "servings": 6,
       "ingredients": [
-        "1 cuillère à café de crème fraiche (très facultatif)",
-        "2 boudins blancs",
-        "Sel",
-        "Poivre",
-        "1 petit peu de racine de gingembre",
-        "1 citron vert",
-        "un petit oignon blanc finement émincé",
-        "1 belle endive",
-        "2 oranges",
-        "une boite de lentilles au naturel"
+        "250g de lentilles vertes cuites",
+        "100g de Noix du Périgord AOP",
+        "1 gros oignon",
+        "3 c à s d'huile d'olive",
+        "2 c à s de sauce soja",
+        "¼ de c à c de piment doux en poudre",
+        "1 c à s de paprika",
+        "2 c à s de jus de citron"
       ],
       "steps": [
-        "Emincer l'endive émincés très finement en conservant 3 \"bouts\" de feuille pour la déco mais aussi servir de \"cuillère\". Peler 1 orange à vif, réserver 6 demi-suprèmes, couper le reste en petits cubes, en garder quelques uns. Faire fondre l'oignon et les endives, ajouter les lentilles, le jus d'une orange, les petits cubes, le jus de citron vert, un petit coup de râpe sur la racine de gingembre, du sel, du poivre et on oublie sur feu doux environ 15 minutes.",
-        "Ajouter la crème et mixer au mixer plongeant, jusqu'à l'obtention d'une crème onctueuse Passer au chinois pour supprimer tout risque de petite \"peau\" un peu dure. Jusque là, on peut tout faire à l'avance.",
-        "Juste avant de servir, couper 6 rondelles dans le boudin blanc, détailler le reste en cubes, faire griller dans une petite noisette de beurre. Dresser les verrines pendant ce temps avec les lentilles chaudes, parsemer des petits boudins, des dés d'oranges, décorer avec l'endive, la rondelle de boudin et le demi-suprème."
+        "Torréfiez les Noix du Périgord AOP 5 minutes à la poêle. Émincez finement les oignons puis faites les revenir dans un peu d'huile d’olive.",
+        "Mettez ensuite tous les ingrédients dans le bol d’un mixeur et mixez jusqu’à obtenir une texture crémeuse. Ajoutez un peu d’eau si le mélange est trop épais. Servez la tartinade aussitôt sur des tartines ou des crudités."
       ],
-      "image": "https://static.750g.com/images/1200-675/5384b3ac4937cd387a25354b705b2627/verrine-de-boudin-blanc-lentilles-et-agrumes.png",
-      "sourceUrl": "https://www.750g.com/verrine-de-boudin-blanc-lentilles-et-agrumes-r35230.htm"
+      "image": "https://static.750g.com/images/1200-675/56c0b6105cc2ea7865575d3f4142305a/750g-s07-sopexa-01-noix-perigord-rillette-packshot-nu.jpg",
+      "sourceUrl": "https://www.750g.com/rillettes-vegetariennes-aux-lentilles-et-aux-noix-du-perigord-aop-r204628.htm"
     },
     {
-      "id": "750g-verrine-de-lentilles-vertes-du-puy-emince-de-saumon-grille-mi-cuit-emulsion-d-aneth",
+      "id": "750g-lasagnes-vegetariennes-chevre-epinards",
       "custom": true,
       "source": "750g",
       "category": "repas",
       "categoryLabel": "Repas chauds",
-      "name": "Verrine de lentilles vertes du Puy, émincé de saumon grillé mi-cuit, émulsion d'aneth",
-      "description": "De délicieuses petites verrines qui permettent de déguster les lentilles autrement !",
+      "name": "Lasagnes végétariennes chèvre épinards",
+      "description": "Un plat plat familial facile à préparer, à faire un peu à l'avance et à cuire avant le repas. Idéal pour faire aimer les épinards aux enfants.",
+      "prepTime": 0,
+      "cookTime": 0,
+      "servings": 6,
+      "ingredients": [
+        "530 g d'epinards",
+        "200 g de bûchettes de chèvre",
+        "125 g de ricotta",
+        "100 g de parmesan râpé",
+        "½ l de lait",
+        "9 feuilles de lasagnes sèches",
+        "40 g de farine",
+        "40 g de beurre",
+        "2 gousses d'ail",
+        "Noix de muscade",
+        "Sel ou sel fin",
+        "Poivre"
+      ],
+      "steps": [
+        "Égoutter les épinards. Les mettre dans un robot mixeur avec le fromage de chèvre dont on aura enlevé la croûte, l'ail haché, la ricotta, du sel et du poivre. Mixer jusqu'à obtenir une consistance fine et homogène.",
+        "aire la béchamel : Faire fondre le beurre, ajouter la farine et bien mélanger sur feu doux. Ajouter le lait et fouetter sur feu doux jusqu'à ce que le mélange épaississe. Saler, poivrer, ajouter un peu de muscade râpée.",
+        "Monter les lasagnes : Déposer une peu de béchamel au fond du plat, recouvrir avec 3 feuilles de lasagnes, puis la moitié des épinards. Recouvrir de béchamel, parsemer de parmesan. Poser 3 nouvelles feuilles de lasagnes. Puis épinards, béchamel, parmesan. Finir avec le reste de béchamel généreusement saupoudré de parmesan. Filmer et réserver au frais 1h (ou une nuit).",
+        "Allumer le four th6, 180°C. Enfourner pour 40 minutes."
+      ],
+      "image": "https://static.750g.com/images/1200-675/d4f90d87c5074b31d8fecc58186ad790/lasagnes-vegetariennes-chevre-epinards.png",
+      "sourceUrl": "https://www.750g.com/lasagnes-vegetariennes-chevre-epinards-r49251.htm"
+    },
+    {
+      "id": "750g-curry-vegetarien-aux-epinards-et-ble-tendre-aux-raisins-blonds",
+      "custom": true,
+      "source": "750g",
+      "category": "repas",
+      "categoryLabel": "Repas chauds",
+      "name": "Curry végétarien aux épinards et blé tendre aux raisins blonds",
+      "description": "Un délicieux curry végétarien facile, économique et bien parfumé.",
       "prepTime": 0,
       "cookTime": 0,
       "servings": 4,
       "ingredients": [
-        "huile d'olive",
-        "1 cube d'épices",
-        "sel",
-        "Poivre",
-        "1 petit verre de vin blanc sec",
-        "200g d'épinards frais",
-        "240g de lentilles vertes du Puy",
-        "1 tomate",
-        "1 échalote",
-        "Les lentilles",
-        "fleur de sel",
-        "Poivre",
-        "2 pavés de saumon bien frais sans peau ni arrête",
-        "sel",
-        "Poivre",
-        "4 branches d'aneth",
-        "20cl de crème entière liquide",
-        "1 branche d'aneth",
-        "4 verrines"
+        "3 pommes de terre",
+        "1 oignon",
+        "2 gousses d'ail",
+        "500 g d'epinards frais",
+        "10 cl de lait de coco",
+        "1 c. à c. de pâte de curry vert",
+        "2 c. à s. d'huile de noix de coco",
+        "200 g de blé",
+        "3 c. à s. de raisin sec blond",
+        "Sel ou sel fin",
+        "Poivre"
       ],
       "steps": [
-        "L'émulsion Portez à ébullition la crème dans une casserole avec les feuilles d'aneth lavées et séchées. Stoppez la cuisson, couvrez et laissez infuser 1 heure. Au moment de servir, émulsionnez quelques minutes à l'aide d'un mixer plongeant. Les lentilles Epluchez l'échalote et émincez-la. Faites chauffez une casserole avec un filet d'huile d'olive, ajoutez-y l'échalote ainsi que les lentilles. Laissez cuire 1mn en mélangeant bien, puis versez le vin blanc. Couvrez ensuite d'eau et ajoutez le cube d'épices. Laissez cuire les lentilles 15 à 20 mn après ébullition. Epluchez et lavez les épinards. Séchez-les. Lavez et coupez la tomate en petits morceaux. Incorporez-les dans les lentilles, et laissez encore mijoter 10mn. Rectifiez l'assaisonnement. Le saumon Coupez le saumon en petits morceaux pour former des petites lanières, toutes de la même épaisseur et longueur, attention car elles doivent rentrer dans vos verrines. Faites chauffer un grill, et lorsqu'il est bien chaud, posez les lanières de saumon en les retournant aussitôt, assaisonnez de fleur de sel et d'une pincée de poivre. Retirez-les aussitôt, le temps de cuisson est très court. Dressage Répartissez les lentilles du Puy dans les verrines. Posez sur le dessus, 2 lanières de saumon grillé mi-cuit. Ajoutez délicatement l'émulsion d'aneth, en ne prenant que la mousse. Décorez avec une feuille d'aneth et servez sans attendre !"
+        "Éplucher et ciseler l’oignon. Hacher l’ail. Éplucher les pommes de terre et les couper en gros cubes. Les faire cuire 15 à 20 minutes dans un grand volume d’eau. Nettoyer les épinards, couper les tiges épaisses et filandreuses. Les sécher dans un linge et les hacher grossièrement.",
+        "Faire revenir 2 min l’ail et l’oignon dans un faitout avec 1 c.s d’huile de coco et la pâte de curry vert. Faire sauter les épinards environ 5 minutes. Puis ajouter les pommes de terre cuites et verser le lait de coco. Mélanger et laisser cuire 2 min. Faire dorer 1 min à feu vif les grains de blé dans une casserole avec 1 c.s d’huile de coco. Déposer les raisins secs. Couvrir le blé avec 3 fois son volume en eau. Saler. Laisser cuire 10 minutes."
       ],
-      "image": "https://static.750g.com/images/1200-675/decd287f7f88dc0d63a51b0f64d6f8f1/verrine-de-lentilles-vertes-du-puy-emince-de-saumon-grille-mi-cuit-emulsion-d-aneth.jpg",
-      "sourceUrl": "https://www.750g.com/verrine-de-lentilles-vertes-du-puy-emince-de-saumon-grille-mi-cuit-emulsion-daneth-r12628.htm"
+      "image": "https://static.750g.com/images/1200-675/9b1b80e64594ea0a84bf5473680bf458/curry-vegetarien-recette.jpg",
+      "sourceUrl": "https://www.750g.com/curry-vegetarien-aux-epinards-et-ble-tendre-aux-raisins-blonds-r205505.htm"
     },
     {
       "id": "750g-curry-aux-cereales-lentilles-aux-epinards-et-curcuma",
@@ -884,99 +893,35 @@
       "sourceUrl": "https://www.750g.com/curry-aux-cereale-and-lentilles-aux-epinards-et-curcuma-r203799.htm"
     },
     {
-      "id": "750g-curry-de-tofu-au-lait-de-coco",
+      "id": "750g-curry-de-legumes-aux-pommes-de-terre",
       "custom": true,
       "source": "750g",
       "category": "repas",
       "categoryLabel": "Repas chauds",
-      "name": "Curry de tofu au lait de coco",
-      "description": "Une recette pour les végétariens où pas, toute en douceur et simple à réaliser.",
+      "name": "Curry de légumes aux pommes de terre",
+      "description": "Un curry végétarien à la fois fondant et croquant !",
       "prepTime": 0,
       "cookTime": 0,
-      "servings": 4,
+      "servings": 2,
       "ingredients": [
-        "300 g de tofu",
-        "5 tomates pelées",
-        "2 oignons",
-        "30 cl de lait de coco",
-        "2 c. à c. de curry Madras",
-        "2 c. à s. d'huile",
-        "1 c. à c. de curcuma en poudre",
-        "1 c. à c. de cumin en poudre",
-        "1 pincée de gingembre",
-        "Sel ou sel fin"
+        "1 poignée de noix de cajou",
+        "250 ml de bouillon de légumes",
+        "1 yaourt",
+        "1 c. à s. d'huile d'olive",
+        "1 c. à c. de pâte de curry",
+        "1 gousse d'ail",
+        "2 carottes",
+        "60 g de petit pois surgelés",
+        "4 oignons",
+        "100 g de pommes de terre"
       ],
       "steps": [
-        "Eplucher et émincer les oignons, couper les tomates et le tofu en dés.",
-        "Faire fondre les oignons dans l'huile. Ajouter les épices, les tomates, le tofu et le lait de coco. Bien mélanger. Saler si nécessaire et laisser mijoter à feu doux 15 minutes."
+        "Eplucher les pommes de terre et les carottes. Couper les pommes de terre en cubes et les carottes en rondelles. Éplucher puis émincer l'oignon.",
+        "Faire chauffer l'huile dans une sauteuse. Faire revenir l'oignon l'ail avec la pâte de curry.",
+        "Ajouter les pommes de terre et les carottes. Cuire pendant 5 minutes. Ajouter le bouillon, le yaourt, les petits pois et les noix de cajou. Laisser mijoter à feu moyen pendant 30 minutes."
       ],
-      "image": "https://static.750g.com/images/1200-675/5395901d2e122d3671282fff2fbd7c8a/curry-de-tofu-au-lait-de-coco.jpeg",
-      "sourceUrl": "https://www.750g.com/curry-de-tofu-au-lait-de-coco-r91527.htm"
-    },
-    {
-      "id": "750g-curry-aux-feves-courgettes-et-lait-de-coco",
-      "custom": true,
-      "source": "750g",
-      "category": "repas",
-      "categoryLabel": "Repas chauds",
-      "name": "Curry aux fèves, courgettes et lait de coco",
-      "description": "Une façon agréable et délicieusement parfumée de manger des légumes.",
-      "prepTime": 0,
-      "cookTime": 0,
-      "servings": 6,
-      "ingredients": [
-        "1 c à c de graines de coriandre moulues",
-        "2 c à s de gingembre émincé (frais c\"est mieux, à défaut, gingembre pour sushi)",
-        "1 c à c de graines de cumin moulues",
-        "1 c à c de curcuma",
-        "40 cl de lait de coco",
-        "½ c à c de pâte de curry rouge (ou du sambal œlek)",
-        "1 tomate",
-        "2 c à s d'huile d'arachide",
-        "1 gros oignon",
-        "2 petites courgettes",
-        "1 kg de fèves entières (non écossées)",
-        "8 œufs frais"
-      ],
-      "steps": [
-        "Ecosser les fèves et cuire 10 min dans de l'eau bouillante salée. Ater la seconde peau des fèves et réserver.",
-        "Faire cuire les œufs mollets (5 mn dans de l'eau bouillante) et les réserver.",
-        "Dans un wok ou une sauteuse, faire chauffer l'huile d'arachide et y faire revenir les oignons émincés ainsi que le gingembre. Ajouter ensuite toutes les épices et la pâte de curry rouge et laisser frire quelques minutes. Ajouter les fèves écossées, la tomate et les courgettes coupées en dés. Ajouter le lait de coco. Saler. Porter le curry à ébullition et laisser cuire 5 mn. Mettre les œufs dans le curry pour les réchauffer et servir.",
-        "Vous pouvez manger ce curry avec du riz, des naans ou tout simplement du pain. (C'est avec les naans que je préfère)."
-      ],
-      "image": "https://static.750g.com/images/1200-675/da815d7584bea8c4f608efbb560bced6/curry-aux-feves-courgettes-et-lait-de-coco.png",
-      "sourceUrl": "https://www.750g.com/curry-aux-feves-courgettes-et-lait-de-coco-r76219.htm"
-    },
-    {
-      "id": "750g-curry-vegetarien-aux-epinards-et-ble-tendre-aux-raisins-blonds",
-      "custom": true,
-      "source": "750g",
-      "category": "repas",
-      "categoryLabel": "Repas chauds",
-      "name": "Curry végétarien aux épinards et blé tendre aux raisins blonds",
-      "description": "Un délicieux curry végétarien facile, économique et bien parfumé.",
-      "prepTime": 0,
-      "cookTime": 0,
-      "servings": 4,
-      "ingredients": [
-        "3 pommes de terre",
-        "1 oignon",
-        "2 gousses d'ail",
-        "500 g d'epinards frais",
-        "10 cl de lait de coco",
-        "1 c. à c. de pâte de curry vert",
-        "2 c. à s. d'huile de noix de coco",
-        "200 g de blé",
-        "3 c. à s. de raisin sec blond",
-        "Sel ou sel fin",
-        "Poivre"
-      ],
-      "steps": [
-        "Éplucher et ciseler l’oignon. Hacher l’ail. Éplucher les pommes de terre et les couper en gros cubes. Les faire cuire 15 à 20 minutes dans un grand volume d’eau. Nettoyer les épinards, couper les tiges épaisses et filandreuses. Les sécher dans un linge et les hacher grossièrement.",
-        "Faire revenir 2 min l’ail et l’oignon dans un faitout avec 1 c.s d’huile de coco et la pâte de curry vert. Faire sauter les épinards environ 5 minutes. Puis ajouter les pommes de terre cuites et verser le lait de coco. Mélanger et laisser cuire 2 min. Faire dorer 1 min à feu vif les grains de blé dans une casserole avec 1 c.s d’huile de coco. Déposer les raisins secs. Couvrir le blé avec 3 fois son volume en eau. Saler. Laisser cuire 10 minutes."
-      ],
-      "image": "https://static.750g.com/images/1200-675/9b1b80e64594ea0a84bf5473680bf458/curry-vegetarien-recette.jpg",
-      "sourceUrl": "https://www.750g.com/curry-vegetarien-aux-epinards-et-ble-tendre-aux-raisins-blonds-r205505.htm"
+      "image": "https://static.750g.com/images/1200-675/58bc22fad271e36f461a8a80b18cab3e/curry-de-legumes-aux-pommes-de-terre.jpeg",
+      "sourceUrl": "https://www.750g.com/curry-de-legumes-aux-pommes-de-terre-r82648.htm"
     },
     {
       "id": "750g-curry-de-tofu-epinard-noisette-aux-legumes-et-lait-de-coco",
@@ -1019,6 +964,41 @@
       "sourceUrl": "https://www.750g.com/curry-de-tofu-epinard-noisette-aux-legumes-et-lait-de-coco-r205329.htm"
     },
     {
+      "id": "750g-curry-vegetarien-a-la-butternut-et-aux-pois-chiches",
+      "custom": true,
+      "source": "750g",
+      "category": "repas",
+      "categoryLabel": "Repas chauds",
+      "name": "Curry végétarien à la butternut et aux pois chiches",
+      "description": "Un curry végétarien délicieusement parfumé et qui va plaire à toute la famille.",
+      "prepTime": 0,
+      "cookTime": 0,
+      "servings": 4,
+      "ingredients": [
+        "250 g de riz basmati",
+        "30 g de beurre",
+        "2 gousses de cardamome",
+        "250 g de pois chiches en conserve",
+        "250 g de courges butternut coupée en dés",
+        "80 g d'epinards",
+        "1 oignon haché",
+        "2 gousses d'ail hachées",
+        "40 cl de lait de coco",
+        "1 c. à s. de curry en poudre",
+        "1 c. à c. de curcuma",
+        "1 c. à c. de cumin",
+        "Sel ou sel fin",
+        "Poivre"
+      ],
+      "steps": [
+        "Faites tremper le riz dans de l’eau froide pendant 20 minutes. Lavez-le puis versez-le dans une casserole avec une grosse pincée de sel. Couvrez avec de l’eau jusqu’à 1 cm au-dessus de la surface du riz, portez à ébullition, ajoutez les gousses de cardamome et faites cuire sans couvercle pendant 15 minutes.",
+        "Dans une poêle, faites fondre le beurre. Ajoutez l’oignon, les dés de butternut, les gousses d’ail hachées, et faites revenir le tout 5 minutes. Assaisonnez en ajoutant le curry en poudre, le curcuma, le cumin, le sel et le poivre. Mélangez.",
+        "Ajoutez 5 cl d’eau et laisser mijoter pendant environ une dizaine de minutes. Ajoutez le lait de coco, les pois-chiches égouttés, les épinards puis laissez mijoter pendant 10 minutes. Servez aussitôt avec le riz à la cardamome."
+      ],
+      "image": "https://static.750g.com/images/1200-675/25ed798a34e6ced4d5c00cdcaa929c9d/img-7549.jpg",
+      "sourceUrl": "https://www.750g.com/curry-vegetarien-a-la-butternut-et-aux-pois-chiches-r205957.htm"
+    },
+    {
       "id": "750g-taboule-aux-notes-d-agrumes",
       "custom": true,
       "source": "750g",
@@ -1047,6 +1027,74 @@
       ],
       "image": "https://static.750g.com/images/1200-675/a4870103075461a4ea730dabdba4e602/taboule.jpg",
       "sourceUrl": "https://www.750g.com/taboule-r6892.htm"
+    },
+    {
+      "id": "750g-taboule-fraicheur",
+      "custom": true,
+      "source": "750g",
+      "category": "repas",
+      "categoryLabel": "Repas chauds",
+      "name": "Taboulé fraicheur",
+      "description": "Rapide à préparer, un régal pour les yeux et divinement bon....à essayer",
+      "prepTime": 0,
+      "cookTime": 0,
+      "servings": 4,
+      "ingredients": [
+        "Sel",
+        "Poivre",
+        "Ciboulette",
+        "Basilic",
+        "Persil",
+        "1 échalote",
+        "1/2 concombre",
+        "1/2poivron rouge",
+        "1/2poivron jaune",
+        "1jus de citron",
+        "2cas d'huile d'olive",
+        "220g de semoule de blé, grain moyen"
+      ],
+      "steps": [
+        "Mélanger la semoule et l'huile. Mixer 1/2 concombre et le reste des ingrédients très finement. Mélanger le tout , rectifier l'assaisonnement. Mettre au frais pendant 2 heures, en mélangeant de temps en temps. Servir frais."
+      ],
+      "image": "https://static.750g.com/images/1200-675/ae56a2b91d32feba0fe995d4c3099db6/taboule-fraicheur.png",
+      "sourceUrl": "https://www.750g.com/taboule-fraicheur-r34918.htm"
+    },
+    {
+      "id": "750g-taboule-menteur",
+      "custom": true,
+      "source": "750g",
+      "category": "repas",
+      "categoryLabel": "Repas chauds",
+      "name": "Taboulé menteur",
+      "description": "un taboulé original sans semoule ni boulghour",
+      "prepTime": 0,
+      "cookTime": 0,
+      "servings": 6,
+      "ingredients": [
+        "20 cl d'huile d'olive",
+        "200 g de tomate concassée (2 grosses tomates pelées et épépinées)",
+        "80 g de raisins de Corinthe",
+        "Sel",
+        "Poivre",
+        "50 g de pignons",
+        "1 petit oignon haché (environ 60 g)",
+        "le jus de 2 citrons (15 cl minimum)",
+        "1 bouquet de menthe",
+        "1 bouquet de persil",
+        "1 bouquet de coriandre",
+        "un peu de ciboulette",
+        "1 choufleur blanc, serré et ferme"
+      ],
+      "steps": [
+        "Oter le trognon et les morceaux de tiges du chou-fleur lavé pour ne garder que les fleurs.",
+        "Les râper : on obtient une poudre blanche (à titre indicatif, pour un chou-fleur entier, environ 700 g).",
+        "Effeuiller les herbes, les laver, sécher et ciseler.",
+        "Mélanger tous les ingrédients à l'exception des pignons.",
+        "Mettre à macérer au frais au moins 6 heures.",
+        "Ajouter les pignons 1 heure avant de servir."
+      ],
+      "image": "https://static.750g.com/images/1200-675/58e2f329f465b6b6fdf2564ba52b6002/taboule-menteur.png",
+      "sourceUrl": "https://www.750g.com/taboule-menteur-r37331.htm"
     },
     {
       "id": "750g-taboule-au-thermomix",
@@ -1081,135 +1129,36 @@
       "sourceUrl": "https://www.750g.com/taboule-au-thermomix-r92526.htm"
     },
     {
-      "id": "750g-taboule-maison",
+      "id": "750g-taboule-aux-billes-de-melon",
       "custom": true,
       "source": "750g",
       "category": "repas",
       "categoryLabel": "Repas chauds",
-      "name": "Taboulé maison",
-      "description": "Le taboulé est originaire du Liban et se compose de semoule, de persil plat et de tomate. Notre version est un peu différente. Nous l’apprécions beaucoup l'été avec un bon barbecue et il est encore meilleur lorsqu'il est fait maison.",
+      "name": "Taboulé aux billes de melon",
+      "description": "Taboulé bien frais pour l'été.",
       "prepTime": 0,
       "cookTime": 0,
       "servings": 4,
       "ingredients": [
-        "200 g de graines de couscous moyennes",
-        "150 g de tomates cerise",
-        "1 concombre",
-        "1 jus de citron",
-        "1 petit bouquet de coriandre petit",
-        "1 petit bouquet de menthe",
+        "1 bouquet de coriandre fraiche",
+        "1 bouquet de persil",
+        "Sel ou sel fin",
+        "Poivre",
         "3 c. à s. d'huile d'olive",
-        "Poivre",
-        "Sel ou sel fin"
+        "1 jus de citron",
+        "2 verres d'eau",
+        "1 melon",
+        "2 tomates",
+        "250 g de semoule"
       ],
       "steps": [
-        "Lavez et hachez finement le persil et la coriandre.",
-        "Préparez le couscous comme indiqué sur le paquet. Versez le dans un saladier. Ajoutez le persil et la coriandre ciselés.",
-        "Lavez et coupez les tomates cerise en quatre.",
-        "Epluchez le concombre et coupez-le en dés de 2 cm environ.",
-        "Ajoutez les tomates et les dés de concombre à la semoule.",
-        "Arrosez le taboulé de jus de citron.",
-        "Ajoutez l'huile d'olive.",
-        "Mélangez bien le taboulé et laissez reposer au frigo au minimum 1 heure afin que les saveurs se mélangent."
+        "Mettre la semoule dans un saladier et mettre l'eau à bouillir avec une pincée de sel et versez sur la semoule, laissez refroidir. Pelez et épépinez les tomates et coupez les en dés.",
+        "Ajoutez à la semoule froide, versez le jus de citron puis l'huile d'olive, salez et poivrez.",
+        "Coupez le melon en deux et épépinez le, faites des petites boules avec une cuillère parisienne et ajoutez au reste",
+        "Ciselez la coriandre et le persil et mélangez avec la semoule. Rectifiez l'assaisonnement."
       ],
-      "image": "https://static.750g.com/images/1200-675/0563e0491300018b4eb57d0d7718c6db/taboule-maison.jpg",
-      "sourceUrl": "https://www.750g.com/taboule-maison-r99667.htm"
-    },
-    {
-      "id": "750g-taboule-maison-facile",
-      "custom": true,
-      "source": "750g",
-      "category": "repas",
-      "categoryLabel": "Repas chauds",
-      "name": "Taboulé maison facile",
-      "description": "Une entrée bien fraiche et pleine de couleurs",
-      "prepTime": 0,
-      "cookTime": 0,
-      "servings": 6,
-      "ingredients": [
-        "200 g de semoule ou Boulghour",
-        "½ poivron rouge",
-        "½ poivron jaune",
-        "½ poivron vert",
-        "4 tomates",
-        "2 citrons (jus)",
-        "1 botte de persil",
-        "2 oignons doux",
-        "6 brins de menthe",
-        "5 cl d'huile d'olive",
-        "Sel ou sel fin",
-        "Poivre"
-      ],
-      "steps": [
-        "Couvrez la semoule ou le boulghour d'eau froide salée dans une jatte et laissez-le gonfler 1 heure.",
-        "Lavez le persil et la menthe, équeutez-les, gardez-en quelques feuilles, hachez finement le reste.",
-        "Plongez 20 secondes les tomates dans une casserole d'eau bouillante et retirez la peau. Epépinez-les, coupez-les en dés. Pelez et ciselez les oignons.",
-        "Epluchez avec un économe vos poivrons et découpez-les en petits dés.",
-        "Egouttez votre semoule avec soin entre vos mains, versez le dans un grand saladier avec sel et poivre, les dés de tomates, les oignons, les poivrons, la menthe et le persil hachés.",
-        "Arrosez-le avec le jus des citrons et l'huile d'olive.",
-        "Couvrez et laissez au frais (bien garder le jus des tomates)."
-      ],
-      "image": "https://static.750g.com/images/1200-675/4af52db857c3832f240c299206662a1a/taboule-maison-facile.png",
-      "sourceUrl": "https://www.750g.com/taboule-maison-r38183.htm"
-    },
-    {
-      "id": "750g-taboule-fraicheur",
-      "custom": true,
-      "source": "750g",
-      "category": "repas",
-      "categoryLabel": "Repas chauds",
-      "name": "Taboulé fraicheur",
-      "description": "Rapide à préparer, un régal pour les yeux et divinement bon....à essayer",
-      "prepTime": 0,
-      "cookTime": 0,
-      "servings": 4,
-      "ingredients": [
-        "Sel",
-        "Poivre",
-        "Ciboulette",
-        "Basilic",
-        "Persil",
-        "1 échalote",
-        "1/2 concombre",
-        "1/2poivron rouge",
-        "1/2poivron jaune",
-        "1jus de citron",
-        "2cas d'huile d'olive",
-        "220g de semoule de blé, grain moyen"
-      ],
-      "steps": [
-        "Mélanger la semoule et l'huile. Mixer 1/2 concombre et le reste des ingrédients très finement. Mélanger le tout , rectifier l'assaisonnement. Mettre au frais pendant 2 heures, en mélangeant de temps en temps. Servir frais."
-      ],
-      "image": "https://static.750g.com/images/1200-675/ae56a2b91d32feba0fe995d4c3099db6/taboule-fraicheur.png",
-      "sourceUrl": "https://www.750g.com/taboule-fraicheur-r34918.htm"
-    },
-    {
-      "id": "750g-saumon-vapeur-et-ses-legumes",
-      "custom": true,
-      "source": "750g",
-      "category": "repas",
-      "categoryLabel": "Repas chauds",
-      "name": "Saumon vapeur et ses légumes",
-      "description": "La cuisson vapeur est idéale pour conserver les nutriments au sein des aliments. Les fours dernière génération proposent aujourd'hui ce mode de cuisson, alors profitons-en !",
-      "prepTime": 0,
-      "cookTime": 0,
-      "servings": 4,
-      "ingredients": [
-        "4 pavés de pavés de saumon",
-        "3 carottes",
-        "2 blancs de poireau",
-        "1 branche de céleri",
-        "1 échalote",
-        "Huile d'olive",
-        "Sel ou sel fin",
-        "Poivre"
-      ],
-      "steps": [
-        "Eplucher les carottes, les laver avec les poireaux et le céleri. Couper finement les légumes en biais. Assaisonner des deux côtés les pavés de saumon avec du sel et du piment d'Espelette. Déposer les pavés sur le panier \"vapeur\".",
-        "Arroser le poisson avec un peu d'huile d'olive. Disposer les légumes taillés autour des pavés. Ajouter du thym frais, une pincée de sel et un peu de piment d'Espelette. Faire cuire 10 minutes en fonction vapeur."
-      ],
-      "image": "https://static.750g.com/images/1200-675/41b1ff7f546414269629ff5871d65e3e/saumon-vapeur-et-ses-legumes.jpeg",
-      "sourceUrl": "https://www.750g.com/saumon-vapeur-et-ses-legumes-r89125.htm"
+      "image": "https://static.750g.com/images/1200-675/7e8232547512924470422c556d3cddd6/taboule-aux-billes-de-melon.png",
+      "sourceUrl": "https://www.750g.com/taboule-aux-billes-de-melon-r54133.htm"
     },
     {
       "id": "750g-papillote-de-poisson",
@@ -1241,6 +1190,65 @@
       ],
       "image": "https://static.750g.com/images/1200-675/0d50e7baeab02d94d9c2e6a819b0ef43/papillote-de-poisson.jpg",
       "sourceUrl": "https://www.750g.com/papillote-de-poisson-r12432.htm"
+    },
+    {
+      "id": "750g-papillote-de-poisson-et-poivron",
+      "custom": true,
+      "source": "750g",
+      "category": "repas",
+      "categoryLabel": "Repas chauds",
+      "name": "Papillote de poisson et poivron",
+      "description": "Sur un lit de petits légumes colorés, nage un filet de poisson!",
+      "prepTime": 0,
+      "cookTime": 0,
+      "servings": 4,
+      "ingredients": [
+        "20 cl de vin blanc sec",
+        "Sel",
+        "Poivre",
+        "persil",
+        "4 feuilles de papier sulfurisé",
+        "huile d'olive",
+        "2 échalotes",
+        "4 carottes",
+        "1 poivron vert",
+        "1 poivron rouge",
+        "1 poivron jaune",
+        "4 filets de cabillaud"
+      ],
+      "steps": [
+        "- Préchauffer le four à 180°C - Couper les carottes en petits cubes et les poivrons en petite lamelles - Les faire revenir dans uns peu d'huile d'olive - Couper les échalotes en petits morceaux - Sur chaque feuille de papier sulfurisé, déposer les petits légumes, puis les échalotes, saler et poivrer - Ajouter dessus le filet de poisson, saler et poivrer, et déposer quelques brins de persil haché - Arroser d'un filet d'huile d'olive - Déposer les papillotes dans le plat du four - Verser le vin blanc, juste avant la fermeture définitive des papillotes - Mettre au four à 180 °C pendant 30 min"
+      ],
+      "image": "https://static.750g.com/images/1200-675/7370a1ecb562cc83558b735ae9a70bbe/papillote-de-poisson-et-poivron.jpg",
+      "sourceUrl": "https://www.750g.com/papillote-de-poisson-et-poivron-r29424.htm"
+    },
+    {
+      "id": "750g-saumon-vapeur-et-ses-legumes",
+      "custom": true,
+      "source": "750g",
+      "category": "repas",
+      "categoryLabel": "Repas chauds",
+      "name": "Saumon vapeur et ses légumes",
+      "description": "La cuisson vapeur est idéale pour conserver les nutriments au sein des aliments. Les fours dernière génération proposent aujourd'hui ce mode de cuisson, alors profitons-en !",
+      "prepTime": 0,
+      "cookTime": 0,
+      "servings": 4,
+      "ingredients": [
+        "4 pavés de pavés de saumon",
+        "3 carottes",
+        "2 blancs de poireau",
+        "1 branche de céleri",
+        "1 échalote",
+        "Huile d'olive",
+        "Sel ou sel fin",
+        "Poivre"
+      ],
+      "steps": [
+        "Eplucher les carottes, les laver avec les poireaux et le céleri. Couper finement les légumes en biais. Assaisonner des deux côtés les pavés de saumon avec du sel et du piment d'Espelette. Déposer les pavés sur le panier \"vapeur\".",
+        "Arroser le poisson avec un peu d'huile d'olive. Disposer les légumes taillés autour des pavés. Ajouter du thym frais, une pincée de sel et un peu de piment d'Espelette. Faire cuire 10 minutes en fonction vapeur."
+      ],
+      "image": "https://static.750g.com/images/1200-675/41b1ff7f546414269629ff5871d65e3e/saumon-vapeur-et-ses-legumes.jpeg",
+      "sourceUrl": "https://www.750g.com/saumon-vapeur-et-ses-legumes-r89125.htm"
     },
     {
       "id": "750g-boulgour-aux-petits-legumes-d-hiver-filet-de-poisson-vapeur",
@@ -1302,31 +1310,6 @@
       "sourceUrl": "https://www.750g.com/filets-de-lieu-noir-au-cuit-vapeur-r23189.htm"
     },
     {
-      "id": "750g-pommes-de-terre-vapeur",
-      "custom": true,
-      "source": "750g",
-      "category": "repas",
-      "categoryLabel": "Repas chauds",
-      "name": "Pommes de terre vapeur",
-      "description": "Dégustez des pommes de terre cuites à la vapeur !",
-      "prepTime": 0,
-      "cookTime": 0,
-      "servings": 4,
-      "ingredients": [
-        "passoire métallique",
-        "gros sel",
-        "eau",
-        "12 pommes de terre à chair ferme (comme la charlotte)"
-      ],
-      "steps": [
-        "Epluchez les pommes de terre, retirez les points noirs et passez-les bien à l'eau. Coupez les pommes de terre en dès de 2 cm de côtés. S'il s'agit de pommes de terre primeur, laissez-les entières avec la peau.",
-        "Verser à peu près 5 cm d'eau dans le fond d'une grande casserole et déposer une passoire métallique à trous au dessus (panier perforé). Déposez les pommes de terre dans la passoire, ajoutez une bonne pincée de gros sel et mettez un couvercle. Portez le tout à ébullition pendant 20 à 30 min environ. Au bout de ce temps les pommes de terre doivent être tendres sans se défaire.",
-        "Servir les pommes de terre bien chaudes avec une simple noix de beurre, assaisonnez et parsemez d'herbes fraîches."
-      ],
-      "image": "https://static.750g.com/images/1200-675/ecb4cadae4348761b593232a9b88e2a9/gettyimages-867903974.jpg",
-      "sourceUrl": "https://www.750g.com/pommes-de-terre-vapeur-r38297.htm"
-    },
-    {
       "id": "750g-omelette",
       "custom": true,
       "source": "750g",
@@ -1372,32 +1355,6 @@
       ],
       "image": "https://static.750g.com/images/1200-675/0942f314f323561b08b8f33d00d6e42c/omelette-simple.jpg",
       "sourceUrl": "https://www.750g.com/omelette-simple-r96171.htm"
-    },
-    {
-      "id": "750g-omelette-a-la-courgette",
-      "custom": true,
-      "source": "750g",
-      "category": "repas",
-      "categoryLabel": "Repas chauds",
-      "name": "Omelette à la courgette",
-      "description": "Recette très simple à faire avec simplement des oeufs et une courgette donc gain de temps, économique et délicieux.",
-      "prepTime": 0,
-      "cookTime": 0,
-      "servings": 2,
-      "ingredients": [
-        "4 oeufs",
-        "1 courgette (grosse)",
-        "1 noix de beurre",
-        "1 filet d'huile",
-        "1 cube d'assaisonnement ail persil Knorr",
-        "Poivre"
-      ],
-      "steps": [
-        "Laver et couper la courgette. Faire chauffer une poêle moyenne avec un filet d'huile et une noix de beurre. Mettre dans la poêle la courgette coupée en fines tranches avec le cube d'ail-persil.",
-        "Dans un saladier, battre les oeufs. Ensuite les verser sur les courgettes. Faire cuire à feu doux en les retournant des deux cotés. Une fois cuit, mettre dans un plat et déguster."
-      ],
-      "image": "https://static.750g.com/images/1200-675/35297f8359ddf5f7c6b60b968316ab83/omelette-a-la-courgette.jpeg",
-      "sourceUrl": "https://www.750g.com/omelette-a-la-courgette-r17663.htm"
     },
     {
       "id": "750g-omelette-fermiere",
@@ -1457,6 +1414,31 @@
       ],
       "image": "https://static.750g.com/images/1200-675/3235fdc6626203f193d720983efc1a83/omelette-courgette-oignons.jpeg",
       "sourceUrl": "https://www.750g.com/omelette-aux-oignons-et-aux-courgettes-r86942.htm"
+    },
+    {
+      "id": "750g-omelette-aux-pommes-de-terre-sautees",
+      "custom": true,
+      "source": "750g",
+      "category": "repas",
+      "categoryLabel": "Repas chauds",
+      "name": "Omelette aux pommes de terre sautées",
+      "description": "Une omelette garnie aux pommes de terre sautées",
+      "prepTime": 0,
+      "cookTime": 0,
+      "servings": 4,
+      "ingredients": [
+        "7 oeufs",
+        "150 g de pommes de terre sautées",
+        "Sel ou sel fin",
+        "Poivre"
+      ],
+      "steps": [
+        "Cuire les pommes de terre. Réserver",
+        "Mélanger les oeufs avec le sel et le poivre.",
+        "Mettez à cuire les œufs battus avec les pommes de terre."
+      ],
+      "image": "https://static.750g.com/images/1200-675/94b27b524517069e3cff7ebe5effbb29/omellette-aux-pommes-de-terre-saute.png",
+      "sourceUrl": "https://www.750g.com/omellette-aux-pommes-de-terre-saute-r55607.htm"
     },
     {
       "id": "750g-wok-de-legumes-facon-thailandaise",
@@ -1570,40 +1552,6 @@
       "sourceUrl": "https://www.750g.com/wok-de-legumes-sauce-aigre-douce-au-ketchup-r68555.htm"
     },
     {
-      "id": "750g-wok-de-legumes-d-hiver",
-      "custom": true,
-      "source": "750g",
-      "category": "repas",
-      "categoryLabel": "Repas chauds",
-      "name": "Wok de légumes d'hiver",
-      "description": "J'ai vraiment adoré ce wok de légumes, très parfumé, et préparé en un rien de temps.",
-      "prepTime": 0,
-      "cookTime": 0,
-      "servings": 4,
-      "ingredients": [
-        "1 pincée de coriandre en poudre ou coriandre moulue",
-        "1 pincée de gingembre (en poudre)",
-        "1 pincée de poudre de piment",
-        "1 c. à c. de poivre du Sichuan ou poivre chinois",
-        "1 c. à s. d'huile",
-        "2 c. à s. de sauce soja",
-        "3 carottes",
-        "1 échalote",
-        "3 c. à s. de mirin",
-        "1 botte de blette ou Bette"
-      ],
-      "steps": [
-        "Nettoyer les blettes, enlever les premières feuilles et les émincer (tiges + feuilles).",
-        "Peler les carottes et les couper en petits bâtonnets.",
-        "Peler et émincer l'échalote.",
-        "Dans un wok, faire chauffer l'huile. Y faire revenir les carottes pendant 5 minutes en mélangeant régulièrement.",
-        "Ajouter ensuite les blettes. Les faire revenir 5 minutes puis ajouter le mirin et la sauce soja.",
-        "Ajouter les épices, mélanger et poursuivre la cuisson pendant 5 minutes, le temps que les blettes cuisent et que la sauce réduise. Rectifier l'assaisonnement en sel et poivre, et servir pour accompagner une viande rôtie par exemple."
-      ],
-      "image": "https://static.750g.com/images/1200-675/51994be2d755af6aad36d61c0356a98e/wok-de-legumes-d-hiver.png",
-      "sourceUrl": "https://www.750g.com/wok-de-legumes-dhiver-r44812.htm"
-    },
-    {
       "id": "750g-wok-de-legumes-inratable",
       "custom": true,
       "source": "750g",
@@ -1639,6 +1587,40 @@
       "sourceUrl": "https://www.750g.com/wok-de-legumes-r76740.htm"
     },
     {
+      "id": "750g-wok-de-legumes-d-hiver",
+      "custom": true,
+      "source": "750g",
+      "category": "repas",
+      "categoryLabel": "Repas chauds",
+      "name": "Wok de légumes d'hiver",
+      "description": "J'ai vraiment adoré ce wok de légumes, très parfumé, et préparé en un rien de temps.",
+      "prepTime": 0,
+      "cookTime": 0,
+      "servings": 4,
+      "ingredients": [
+        "1 pincée de coriandre en poudre ou coriandre moulue",
+        "1 pincée de gingembre (en poudre)",
+        "1 pincée de poudre de piment",
+        "1 c. à c. de poivre du Sichuan ou poivre chinois",
+        "1 c. à s. d'huile",
+        "2 c. à s. de sauce soja",
+        "3 carottes",
+        "1 échalote",
+        "3 c. à s. de mirin",
+        "1 botte de blette ou Bette"
+      ],
+      "steps": [
+        "Nettoyer les blettes, enlever les premières feuilles et les émincer (tiges + feuilles).",
+        "Peler les carottes et les couper en petits bâtonnets.",
+        "Peler et émincer l'échalote.",
+        "Dans un wok, faire chauffer l'huile. Y faire revenir les carottes pendant 5 minutes en mélangeant régulièrement.",
+        "Ajouter ensuite les blettes. Les faire revenir 5 minutes puis ajouter le mirin et la sauce soja.",
+        "Ajouter les épices, mélanger et poursuivre la cuisson pendant 5 minutes, le temps que les blettes cuisent et que la sauce réduise. Rectifier l'assaisonnement en sel et poivre, et servir pour accompagner une viande rôtie par exemple."
+      ],
+      "image": "https://static.750g.com/images/1200-675/51994be2d755af6aad36d61c0356a98e/wok-de-legumes-d-hiver.png",
+      "sourceUrl": "https://www.750g.com/wok-de-legumes-dhiver-r44812.htm"
+    },
+    {
       "id": "750g-salade-nicoise-classique",
       "custom": true,
       "source": "750g",
@@ -1671,6 +1653,49 @@
       ],
       "image": "https://static.750g.com/images/1200-675/4f207ee2348e77d107c8a1f7f3da61c7/salade-nicoise.jpeg",
       "sourceUrl": "https://www.750g.com/salade-nicoise-r10927.htm"
+    },
+    {
+      "id": "750g-la-vraie-salade-nicoise",
+      "custom": true,
+      "source": "750g",
+      "category": "repas",
+      "categoryLabel": "Repas chauds",
+      "name": "La vraie salade niçoise",
+      "description": "La salade niçoise est une recette incontournable du Sud de la France. Elle sent bon les vacances et les repas au soleil. Donc, si vous voulez faire une salade niçoise encore meilleure que celle proposée dans les brasseries, vous avez frappé à la bonne porte. Pour la réussir, vous allez mélanger du thon, des œufs durs, des tomates, mais aussi des poivrons ainsi que des févettes. Pour parfumer votre salade niçoise, pas besoin de se creuser la tête très longtemps pour faire la sauce. Tout ce dont vous avez besoin, c'est de mélanger un peu d'huile d'olive avec quelques gouttes de vinaigre, et le tour est joué. À la dernière minute, vous pouvez rajouter dans votre salade niçoise quelques anchois ainsi que des olives. Vos invités vont se régaler !",
+      "prepTime": 0,
+      "cookTime": 0,
+      "servings": 6,
+      "ingredients": [
+        "10 tomates mûres mais fermes",
+        "12 filets d'anchois",
+        "4 oeufs durs",
+        "300 g de thon",
+        "250 g de févettes",
+        "150 g d'olives niçoises",
+        "4 poivrons",
+        "1 botte de radis",
+        "1 paquet d'oignon nouveau ou Cébette",
+        "5 artichauts violets (petits)",
+        "6 c. à s. d'huile d'olive",
+        "2 c. à s. de vinaigre",
+        "Sel ou sel fin",
+        "Poivre"
+      ],
+      "steps": [
+        "Couper les tomates en quartiers.",
+        "Couper les œufs en rondelles.",
+        "Émietter le thon.",
+        "Émincer en anneaux très fins les poivrons verts, les cébettes et les artichauts.",
+        "Plonger les fèves dans de l'eau bouillante salée.",
+        "Ensuite, plonger les fèves dans de l'eau glacée.",
+        "Mélanger le tout dans un grand saladier.",
+        "Égoutter les tomates.",
+        "Les incorporer à la préparation.",
+        "Faire la vinaigrette en fouettant l'huile d'olive, le vinaigre, le poivre et sel.",
+        "Dresser la salade en la décorant avec les anchois et les olives."
+      ],
+      "image": "https://static.750g.com/images/1200-675/ca5f0fb0dbec244b9f9647c53232bb9a/la-vraie-salade-nicoise.jpeg",
+      "sourceUrl": "https://www.750g.com/la-vraie-salade-nicoise-r26332.htm"
     },
     {
       "id": "750g-salade-nicoise",
@@ -1719,49 +1744,6 @@
       ],
       "image": "https://static.750g.com/images/1200-675/30b0061216cf986dbef88a9ce6a76467/comment-faire-une-vraie-salade-nicoise.jpg",
       "sourceUrl": "https://www.750g.com/salade-nicoise-r200233.htm"
-    },
-    {
-      "id": "750g-la-vraie-salade-nicoise",
-      "custom": true,
-      "source": "750g",
-      "category": "repas",
-      "categoryLabel": "Repas chauds",
-      "name": "La vraie salade niçoise",
-      "description": "La salade niçoise est une recette incontournable du Sud de la France. Elle sent bon les vacances et les repas au soleil. Donc, si vous voulez faire une salade niçoise encore meilleure que celle proposée dans les brasseries, vous avez frappé à la bonne porte. Pour la réussir, vous allez mélanger du thon, des œufs durs, des tomates, mais aussi des poivrons ainsi que des févettes. Pour parfumer votre salade niçoise, pas besoin de se creuser la tête très longtemps pour faire la sauce. Tout ce dont vous avez besoin, c'est de mélanger un peu d'huile d'olive avec quelques gouttes de vinaigre, et le tour est joué. À la dernière minute, vous pouvez rajouter dans votre salade niçoise quelques anchois ainsi que des olives. Vos invités vont se régaler !",
-      "prepTime": 0,
-      "cookTime": 0,
-      "servings": 6,
-      "ingredients": [
-        "10 tomates mûres mais fermes",
-        "12 filets d'anchois",
-        "4 oeufs durs",
-        "300 g de thon",
-        "250 g de févettes",
-        "150 g d'olives niçoises",
-        "4 poivrons",
-        "1 botte de radis",
-        "1 paquet d'oignon nouveau ou Cébette",
-        "5 artichauts violets (petits)",
-        "6 c. à s. d'huile d'olive",
-        "2 c. à s. de vinaigre",
-        "Sel ou sel fin",
-        "Poivre"
-      ],
-      "steps": [
-        "Couper les tomates en quartiers.",
-        "Couper les œufs en rondelles.",
-        "Émietter le thon.",
-        "Émincer en anneaux très fins les poivrons verts, les cébettes et les artichauts.",
-        "Plonger les fèves dans de l'eau bouillante salée.",
-        "Ensuite, plonger les fèves dans de l'eau glacée.",
-        "Mélanger le tout dans un grand saladier.",
-        "Égoutter les tomates.",
-        "Les incorporer à la préparation.",
-        "Faire la vinaigrette en fouettant l'huile d'olive, le vinaigre, le poivre et sel.",
-        "Dresser la salade en la décorant avec les anchois et les olives."
-      ],
-      "image": "https://static.750g.com/images/1200-675/ca5f0fb0dbec244b9f9647c53232bb9a/la-vraie-salade-nicoise.jpeg",
-      "sourceUrl": "https://www.750g.com/la-vraie-salade-nicoise-r26332.htm"
     },
     {
       "id": "750g-salade-nicoise-traditionnelle",
@@ -1879,6 +1861,59 @@
       "sourceUrl": "https://www.750g.com/gratin-leger-de-courgettes-r36039.htm"
     },
     {
+      "id": "750g-gratin-de-courgettes-fait-maison",
+      "custom": true,
+      "source": "750g",
+      "category": "repas",
+      "categoryLabel": "Repas chauds",
+      "name": "Gratin de courgettes fait maison",
+      "description": "Tout simple mais tellement savoureux !",
+      "prepTime": 0,
+      "cookTime": 0,
+      "servings": 4,
+      "ingredients": [
+        "2 courgettes (grosses)",
+        "45 cl de lait",
+        "40 g de comté râpé",
+        "30 g de beurre",
+        "30 g de farine",
+        "1 pincée de noix de muscade moulue",
+        "Sel ou sel fin",
+        "Poivre"
+      ],
+      "steps": [
+        "Laver les courgettes, les couper en rondelles et les cuire à la vapeur 7 minutes environ.",
+        "Faire fondre le beurre dans une casserole, ajouter la farine et mélanger. Faire cuire pendant quelques minutes pour réaliser un roux. Hors du feu, ajouter le lait petite à petite tout en fouettant. Remettre la casserole sur feu moyen et fouetter. La sauce va épaissir et commencer à bouillir. Hors du feu, saler, poivrer et ajouter la muscade.",
+        "Dans un plat à gratin, déposer un fond de sauce béchamel. Ajouter une couche de courgettes, une couche de sauce béchamel, encore une couche de courgettes et terminer par la sauce béchamel. Recouvrir de Comté et faire gratiner quelques minutes sous le grill du four."
+      ],
+      "image": "https://static.750g.com/images/1200-675/b9bfd159ea36581724a547e68601e1a6/gratin-de-courgettes-fait-maison.png",
+      "sourceUrl": "https://www.750g.com/gratin-de-courgettes-r40607.htm"
+    },
+    {
+      "id": "750g-gratin-de-courgettes-express-micro-ondes",
+      "custom": true,
+      "source": "750g",
+      "category": "repas",
+      "categoryLabel": "Repas chauds",
+      "name": "Gratin de courgettes express micro ondes",
+      "description": "simple rapide delicieux et pas chére",
+      "prepTime": 0,
+      "cookTime": 0,
+      "servings": 5,
+      "ingredients": [
+        "gruyére rapé",
+        "ail + echalottes en poudre",
+        "1 bouillon de bœuf",
+        "250gr de lardons fumés",
+        "10 courgettes"
+      ],
+      "steps": [
+        "couper les courgettes en fines rondelles mettre la moitiée dans 1 plat +500 gr de lardons fumés. faire chauffer dans une tasse 1 bouillon de boeuf ail + échalotes recouvrir avec le reste de courgettes +gruyere rapé"
+      ],
+      "image": "https://static.750g.com/images/1200-675/8f469f035bed96ee0587e05c326ee76b/gettyimages-505520341.jpg",
+      "sourceUrl": "https://www.750g.com/gratin-de-courgettes-express-micro-ondes-r17414.htm"
+    },
+    {
       "id": "750g-gratin-de-courgettes-leger-simple",
       "custom": true,
       "source": "750g",
@@ -1905,30 +1940,6 @@
       ],
       "image": "https://static.750g.com/images/1200-675/9e9dbbe952deffe31a1e8884592d5924/gratin-de-courgettes-leger-simple.png",
       "sourceUrl": "https://www.750g.com/gratin-de-courgettes-leger-r41930.htm"
-    },
-    {
-      "id": "750g-gratin-de-courgettes-express-micro-ondes",
-      "custom": true,
-      "source": "750g",
-      "category": "repas",
-      "categoryLabel": "Repas chauds",
-      "name": "Gratin de courgettes express micro ondes",
-      "description": "simple rapide delicieux et pas chére",
-      "prepTime": 0,
-      "cookTime": 0,
-      "servings": 5,
-      "ingredients": [
-        "gruyére rapé",
-        "ail + echalottes en poudre",
-        "1 bouillon de bœuf",
-        "250gr de lardons fumés",
-        "10 courgettes"
-      ],
-      "steps": [
-        "couper les courgettes en fines rondelles mettre la moitiée dans 1 plat +500 gr de lardons fumés. faire chauffer dans une tasse 1 bouillon de boeuf ail + échalotes recouvrir avec le reste de courgettes +gruyere rapé"
-      ],
-      "image": "https://static.750g.com/images/1200-675/8f469f035bed96ee0587e05c326ee76b/gettyimages-505520341.jpg",
-      "sourceUrl": "https://www.750g.com/gratin-de-courgettes-express-micro-ondes-r17414.htm"
     },
     {
       "id": "750g-gratin-ultra-leger-courgettes-poivron-du-fermier",
@@ -1970,73 +1981,6 @@
       "sourceUrl": "https://www.750g.com/gratin-ultra-leger-courgettes-poivron-du-fermier-r36002.htm"
     },
     {
-      "id": "750g-gratin-de-courgettes-leger-au-cottage-cheese",
-      "custom": true,
-      "source": "750g",
-      "category": "repas",
-      "categoryLabel": "Repas chauds",
-      "name": "Gratin de courgettes léger au cottage cheese",
-      "description": "Mais oui on peut faire un gratin de légumes léger. La preuve avec cette recette au cottage cheese qui va apporter beaucoup de moelleux et de légèreté.",
-      "prepTime": 0,
-      "cookTime": 0,
-      "servings": 4,
-      "ingredients": [
-        "5 courgettes",
-        "250 g de cottage cheese",
-        "20 g de fécule de maïs",
-        "3 oeufs",
-        "3 oignons nouveaux ou Cébettes",
-        "Noix de muscade",
-        "Sel ou sel fin"
-      ],
-      "steps": [
-        "Retirez les extrémités des courgettes, coupez-les en tranches d’1 cm puis faites-les cuire à la vapeur. Pendant ce temps, ciselez le soignons nouveaux (le blanc et les ¾ du vert). Quand les courgettes sont cuites (elles doivent être encore un peu fermes), versez-les dans une passoire posée sur un bol et laissez-les s’égoutter pendant 10 minutes.. Huilez un plat à gratin et ajoutez-y les courgettes.",
-        "Dans un bol, fouettez légèrement les 3 oeufs, ajoutez le cottage cheese, les ¾ des oignons, la fécule de maïs et fouettez à nouveau. Salez, ajoutez de la noix de muscade, goûtez et rectifiez éventuellement l'assaisonnement.",
-        "Versez l'appareil sur les courgettes, parsemez avec le reste des oignons et enfournez à 180°C pendant une trentaine de minutes. Le gratin doit être bien doré."
-      ],
-      "image": "https://static.750g.com/images/1200-675/7ae92a7ce14807d71e4cadde6dd8085d/adobestock-166817012.jpeg",
-      "sourceUrl": "https://www.750g.com/gratin-de-courgettes-leger-au-cottage-cheese-r207649.htm"
-    },
-    {
-      "id": "750g-quiche-aux-legumes",
-      "custom": true,
-      "source": "750g",
-      "category": "repas",
-      "categoryLabel": "Repas chauds",
-      "name": "Quiche aux légumes",
-      "description": "Amateurs de légumes, vous cherchez une recette originale et délicieuse à déguster au déjeuner ou bien au dîner ? Avec cette recette de quiche, vous allez régaler les petits et les grands gourmands. D'ailleurs, les légumes dont vous avez besoin pour cette quiche, vous les avez forcément à la maison. Il s'agit des tomates, des carottes ainsi que des courgettes. Pour leur donner du goût, pendant une dizaine de minutes, vous allez les faire revenir dans une poêle avec de l'oignon mais aussi avec de l'ail. Enfin, après les avoir mélangé à l'appareil crème fraiche et d'œufs, vous allez verser le tout sur une pâte brisée. N'oubliez pas de parsemer la quiche avec un peu de fromage râpé. C'est parti pour une demi-heure de cuisson à 180°C !",
-      "prepTime": 0,
-      "cookTime": 0,
-      "servings": 8,
-      "ingredients": [
-        "3 courgettes",
-        "3 carottes",
-        "1 pâte brisée",
-        "20 cl de crème fraîche",
-        "1 oignon",
-        "1 tomate",
-        "2 oeufs",
-        "Gruyère râpé",
-        "Ail",
-        "Sel ou sel fin",
-        "Poivre"
-      ],
-      "steps": [
-        "Couper les oignons en petits dés.",
-        "Couper les courgettes en petits dés.",
-        "Couper les carottes en petits dés.",
-        "Les faire revenir dans une poêle.",
-        "Ajouter les tomates.",
-        "Laisse cuire 10 minutes environ.",
-        "Mélanger les oeufs, la crème fraîche et le gruyère râpé.",
-        "Mettre les légumes sur la pâte brisée.",
-        "Verser l'appareil à quiche.",
-        "Laisser cuire au four à 180°C à 30 à 40 minutes."
-      ],
-      "image": "https://static.750g.com/images/1200-675/b3ade28dc143097361abf1b9d1382b7c/quiche-aux-legumes.png",
-      "sourceUrl": "https://www.750g.com/quiche-aux-legumes-r25850.htm"
-    },
-    {
       "id": "750g-quiche-sans-pate-gourmande-aux-legumes",
       "custom": true,
       "source": "750g",
@@ -2074,33 +2018,37 @@
       "sourceUrl": "https://www.750g.com/quiche-sans-pate-gourmande-aux-legumes-r45238.htm"
     },
     {
-      "id": "750g-tarte-salee-facile-aux-legumes-de-printemps",
+      "id": "750g-quiche-sans-pate",
       "custom": true,
       "source": "750g",
       "category": "repas",
       "categoryLabel": "Repas chauds",
-      "name": "Tarte salée facile aux légumes de printemps",
-      "description": "Une tarte pleine de vitamines, parfaite pour débuter un dîner de saison.",
+      "name": "Quiche sans pâte",
+      "description": "Une quiche toute en légèreté et simplissime !",
       "prepTime": 0,
       "cookTime": 0,
       "servings": 4,
       "ingredients": [
-        "90 g de beurre froid",
-        "180 g de farine",
-        "1 c. à s. de graine de sésame grillé",
-        "1 courgette",
-        "100 g de petits pois frais",
-        "½ bouquet de menthe",
-        "250 g de fromage frais",
-        "3 oignons nouveaux ou Cébettes"
+        "100 g de gruyère",
+        "100 g de lardons",
+        "70 g de farine",
+        "25 cl de lait",
+        "25 cl de crème fraîche liquide",
+        "2 oeufs",
+        "2 jaunes d'oeuf",
+        "1 oignon",
+        "Tomate cerise",
+        "Noix de muscade",
+        "Sel ou sel fin",
+        "Poivre du moulin"
       ],
       "steps": [
-        "Pour la pâte brisée sans oeuf : couper le beurre froid en cubes. Verser la farine dans un saladier, ajouter une pincée de fleur de sel et ajouter les cubes de beurre. Malaxer du bout des doigts pour obtenir une pâte sableuse, friable. Ajouter les graines de sésame, mélanger pour répartir et incorporer les graines dans la pâte. Ajouter 3 c.s d’eau glacée, mélanger pour amalgamer la pâte, former une boule, la filmer et la laisser reposer 30 minutes au réfrigérateur pour qu'elle soit plus facile à étaler. Étaler la pâte dans un moule préalablement beurré et fariné, la recouvrir d'une feuille de papier sulfurisé, verser des haricot secs (ou d'autres légumes secs) dessus et enfourner 20 minutes à 180°C. Retirer les légumes secs et le papier sulfurisé et laisser refroidir 10 minutes avant de la démouler.",
-        "Pour la garniture : nettoyer les oignons nouveaux, les couper en 4 en conservant 5 cm de fane. Plonger les petits pois et les oignons dans une casserole d'eau bouillante salée, laisser cuire les oignons 5 minutes et les petits pois 15 minutes (ils doivent être encore fermes). Les égoutter en les passant sous l'eau froide pour stopper la cuisson et fixer la chlorophylle du légume. Nettoyer et couper les courgettes en cubes, les faire revenir 5 minutes dans une poêle avec un filet d'huile d’olive et un peu de sel. Les laisser refroidir.",
-        "Hacher la moitié des feuilles de menthe préalablement lavées. Pour le dressage : étaler le fromage frais sur la pâte, parsemer des feuilles de menthe hachées, parsemer de petits pois, disposer les cubes de courgette et les oignons nouveaux, disposer quelques feuilles de menthe, terminer en arrosant d'un filet d'huile d'olive. Pour plus de gourmandise et de caractère, ajouter quelques copeaux de parmesan à cette tarte printanière."
+        "Commencez par préparer l'appareil à quiche, mettez la farine dans un saladier et faites un puits. Mettez les oeufs dans le puits et commencez à battre le tout. Ajoutez le lait petit à petit pour éviter les grumeaux et assaisonnez la préparation sans oublier la noix de muscade.",
+        "Dans un second temps, taillez l'oignon finement et faites le revenir avec les lardons quelques minutes avec un filet d'huile d'olive. Beurrez et farinez un moule à tarte. Ajoutez les oignons, les lardons, les tomates cerises et le gruyère dans le moule. Versez l'appareil à quiche dans le moule.",
+        "Enfournez la tarte dans un four préchauffé à 180°C pendant 45 à 50 min."
       ],
-      "image": "https://static.750g.com/images/1200-675/9175dd6d63908580d85b44fa9b937869/quiche-la-quotidienne.jpg",
-      "sourceUrl": "https://www.750g.com/tarte-salee-facile-aux-legumes-de-printemps-r206554.htm"
+      "image": "https://static.750g.com/images/1200-675/648aabd9637eb539aac0b7f9ca652e72/quiche-sans-pate.jpeg",
+      "sourceUrl": "https://www.750g.com/quiche-sans-pate-r82029.htm"
     },
     {
       "id": "750g-quiche-a-la-citrouille",
@@ -2131,6 +2079,35 @@
       "sourceUrl": "https://www.750g.com/quiche-a-la-citrouille-r19120.htm"
     },
     {
+      "id": "750g-quiche-au-saumon-very-light",
+      "custom": true,
+      "source": "750g",
+      "category": "repas",
+      "categoryLabel": "Repas chauds",
+      "name": "Quiche au saumon very light",
+      "description": "Quiche au saumon allégée",
+      "prepTime": 0,
+      "cookTime": 0,
+      "servings": 6,
+      "ingredients": [
+        "20 cl crème liquide 4-5%",
+        "150g de saumon fumée (ou chutes de saumon)",
+        "Tomates",
+        "Moutarde",
+        "3 œufs",
+        "1 pâte feuilletée ou brisée"
+      ],
+      "steps": [
+        "Préchauffez le four Etalez la pâte Piquez a l'aide d'une fourchette et mettre au four",
+        "Dans un saladier battre les oeufs. Mélanger la crème une cuillère de moutarde (et si pas de régime mettre du fromage râpé).",
+        "Coupez une ou deux tomates en quartier. Coupez en morceau le saumon dans une assiette a part",
+        "Sortir la pâte précuite du four . Disposez au fond des morceaux de saumons Videz le saladier dessus Déposez les morceaux de tomates sur ma quiche (comme pour une tarte au pommes) Saupoudrez d herbes de provence",
+        "C'est fini ! Au four 40 minutes environs 180°C. A dégustez avec quelques feuilles de salades ou en entrée."
+      ],
+      "image": "https://static.750g.com/images/1200-675/8a4393807ac69c120593f4ff2592b6d0/quiche-au-saumon-very-light.png",
+      "sourceUrl": "https://www.750g.com/quiche-au-saumon-very-light-r57392.htm"
+    },
+    {
       "id": "750g-quiche-sans-pate-de-grand-mere",
       "custom": true,
       "source": "750g",
@@ -2155,6 +2132,31 @@
       ],
       "image": "https://static.750g.com/images/1200-675/fb1540bc4213de6e4a7884ba928b7e76/quiche-sans-pate-de-grand-mere.png",
       "sourceUrl": "https://www.750g.com/quiche-sans-pate-r56998.htm"
+    },
+    {
+      "id": "750g-hommous",
+      "custom": true,
+      "source": "750g",
+      "category": "tartinade",
+      "categoryLabel": "Tartinades & Dips",
+      "name": "Hommous",
+      "description": "Purée de pois chiches.",
+      "prepTime": 0,
+      "cookTime": 0,
+      "servings": 4,
+      "ingredients": [
+        "1 boite de pois chiche (en purée)",
+        "1 gousse d'ail",
+        "60 ml de crème de sésame (tahiné)",
+        "½ jus de citron",
+        "½ c. à c. de sel ou sel fin"
+      ],
+      "steps": [
+        "Dans une jatte mettre 1 boite de purée de pois chiche, 1/2 c a c de sel, le jus d'1/2 citron, 60 ml de crème de sésame (selon votre goût vous pouvez ajouter 1 gousse d'ail écrasée)",
+        "En présentation, déposer le homos dans une assiette creuse et par dessus vous avez le choix de mettre soit de la viande hachée cuite ou de l'huile d'olive."
+      ],
+      "image": "https://static.750g.com/images/1200-675/d1dde4370b4432b28d55df69d642d45f/hommous.png",
+      "sourceUrl": "https://www.750g.com/hommous-r44052.htm"
     },
     {
       "id": "750g-houmous-maison",
@@ -2213,29 +2215,33 @@
       "sourceUrl": "https://www.750g.com/houmous-de-pois-chiches-aux-petits-pois-r207531.htm"
     },
     {
-      "id": "750g-hommous",
+      "id": "750g-homous-hoummous-houmous-ou-puree-de-pois-chiches",
       "custom": true,
       "source": "750g",
       "category": "tartinade",
       "categoryLabel": "Tartinades & Dips",
-      "name": "Hommous",
-      "description": "Purée de pois chiches.",
+      "name": "Homous, hoummous, houmous...ou purée de pois chiches!",
+      "description": "",
       "prepTime": 0,
       "cookTime": 0,
       "servings": 4,
       "ingredients": [
-        "1 boite de pois chiche (en purée)",
-        "1 gousse d'ail",
-        "60 ml de crème de sésame (tahiné)",
-        "½ jus de citron",
-        "½ c. à c. de sel ou sel fin"
+        "1 boite de pois chiche",
+        "2 citrons",
+        "2 gousses d'ail",
+        "4 c. à s. de tahin (crème de sésame à acheter dans les épiceries libanaises ou orientales)",
+        "½ c. à c. de cumin",
+        "Piment",
+        "Huile d'olive",
+        "Cumin",
+        "Sel ou sel fin"
       ],
       "steps": [
-        "Dans une jatte mettre 1 boite de purée de pois chiche, 1/2 c a c de sel, le jus d'1/2 citron, 60 ml de crème de sésame (selon votre goût vous pouvez ajouter 1 gousse d'ail écrasée)",
-        "En présentation, déposer le homos dans une assiette creuse et par dessus vous avez le choix de mettre soit de la viande hachée cuite ou de l'huile d'olive."
+        "Dans le bol du mixeur, mettre tous les ingrédients: les pois chiches égouttés (réserver 1c à s de pois chiches entiers pour le dressage final), la tahiné (attention bien agiter le bocal avant de l'utiliser), le cumin, l'ail dégermé, le jus de citron (commencer par ne mettre que le jus d'1 citron et demi), le sel et mixer, mélanger de temps en temps (mixeur arrêté) en faisant décoller certains ingrédients qui se collent aux parois du mixeur, ajouter un peu d'eau si nécessaire. Il faut avoir une sauce assez épaisse et lisse, de la consistance d'une mayonnaise.",
+        "Goûter et rectifier si nécessaire l'assaisonnement (jus de citron ou sel). Dresser dans des ramequins, saupoudrer de piment doux et de cumin, mettre au milieu en tas quelques pois chiche ou un brin de persil pour le décor, arroser d'un filet d'huile d'olive. Cette sauce fait partie des plats du mezzé libanais, elle peut très bien aussi accompagner des grillades de viande ou de poulet."
       ],
-      "image": "https://static.750g.com/images/1200-675/d1dde4370b4432b28d55df69d642d45f/hommous.png",
-      "sourceUrl": "https://www.750g.com/hommous-r44052.htm"
+      "image": "https://static.750g.com/images/1200-675/ca38cbca4bde9d5ee211a361acc6fc1a/homous-hoummous-houmous...ou-puree-de-pois-chiches.png",
+      "sourceUrl": "https://www.750g.com/homous-hoummous-houmous-ou-puree-de-pois-chiches-r28754.htm"
     },
     {
       "id": "750g-le-vrai-houmous",
@@ -2266,34 +2272,6 @@
       ],
       "image": "https://static.750g.com/images/1200-675/ad588b59100bbcb8ffc589c24d255558/le-vrai-houmous.jpg",
       "sourceUrl": "https://www.750g.com/le-vrai-houmous-r99807.htm"
-    },
-    {
-      "id": "750g-le-hoummous-libanais",
-      "custom": true,
-      "source": "750g",
-      "category": "tartinade",
-      "categoryLabel": "Tartinades & Dips",
-      "name": "Le hoummous libanais",
-      "description": "Voici le hoummous libanais à déguster en apéritif avec du bon pain !",
-      "prepTime": 0,
-      "cookTime": 0,
-      "servings": 6,
-      "ingredients": [
-        "5 cuill à soupe de tahina",
-        "Sel",
-        "Poivre",
-        "3 gousses d'ail",
-        "3 cuill à soupe d'huile d'olive",
-        "citrons",
-        "500 g de pois chiche"
-      ],
-      "steps": [
-        "Prendre une boite de pois chiche de 500 g la verser dans une casserole et laisser chauffer 5 minutes à feu vif !",
-        "Récupérer les pois chiches et réserver l'eau de cuisson, mixer les pois chiche avec le jus des deux citrons et les gousses d'ail hachées, rajouter l'huile d'olive et la tahina que l'on trouve au rayon épicerie du monde.",
-        "Ajouter l'eau de cuisson à la préparation, mixer de nouveau et rajouter le sel et poivre selon vos goûts! laissez reposer deux heures au réfrigérateur, puis dégustez avec du pain libanais et mettre de l'huile d'olive sur le hoummous en présentation"
-      ],
-      "image": "https://static.750g.com/images/1200-675/7f5f366cf94685184571d3c8b8c600b9/le-hoummous-libanais.png",
-      "sourceUrl": "https://www.750g.com/le-hoummous-libanais-r45756.htm"
     },
     {
       "id": "750g-tzatziki-concombre-au-yaourt-a-la-grecque",
@@ -2415,33 +2393,32 @@
       "sourceUrl": "https://www.750g.com/tsatziki-r53289.htm"
     },
     {
-      "id": "750g-raita-au-concombre-et-a-la-menthe",
+      "id": "750g-tzatziki-classique",
       "custom": true,
       "source": "750g",
       "category": "tartinade",
       "categoryLabel": "Tartinades & Dips",
-      "name": "Raïta au concombre et à la menthe",
-      "description": "Le raïta est une variante du tzaziki. Une sauce divinement fraîche et savoureuse ...",
+      "name": "Tzatziki classique",
+      "description": "Servir accompagné de toasts grilles ou de petit légumes",
       "prepTime": 0,
       "cookTime": 0,
       "servings": 6,
       "ingredients": [
-        "1 concombre",
-        "1 yaourt grec",
-        "1 jus de citron vert",
-        "½ gousse d'ail",
-        "1 morceau de gingembre frais",
-        "1 pincée de cumin",
-        "8 feuilles de menthe",
-        "Sel ou sel fin"
+        "1 cuillère à soupe d'huile d'olive",
+        "sel",
+        "poivre",
+        "1 cuillère a soupe de citron",
+        "1/2 bouquet de menthe fraîche",
+        "Ail maggi ou de l'ail frais",
+        "200 gr de fromage blanc",
+        "1 cuillère a soupe de crème épaisse",
+        "1 concombre"
       ],
       "steps": [
-        "Épluchez le concombre, coupez-le en deux et retirez l'intérieur du concombre. Râpez-le et pressez le concombre râpé pour retirer un maximum d'eau.",
-        "Ajoutez le cumin, le gingembre et la gousse d'ail hachée. Ajoutez le citron vert et mélangez.",
-        "Ajoutez le yaourt à la grecque, mélangez, ajoutez de la menthe hachée et laissez reposer au frais une petite heure."
+        "1- Peler et couper le concombre en petit dès. saler-les légèrement et faites-les égoutter 10 min. 2- Dans un saladier, mélanger le fromage blanc, la crème, l'huile, le jus de citron, ajouter l'ail et poivrer. 3- Ajouter les dès de concombre, la menthe préablement.hachée. Mélanger et réserver au frais."
       ],
-      "image": "https://static.750g.com/images/1200-675/18a87b73cdd5f4725cd2d04c76a901a4/raita-au-concombre-et-a-la-menthe.jpg",
-      "sourceUrl": "https://www.750g.com/raita-au-concombre-et-a-la-menthe-r99856.htm"
+      "image": "https://static.750g.com/images/1200-675/f2066718262b99f045552c64abe39302/tzatziki-classique.jpeg",
+      "sourceUrl": "https://www.750g.com/tzatziki-r18480.htm"
     },
     {
       "id": "750g-guacamole-express-fait-maison",
@@ -2499,58 +2476,36 @@
       "sourceUrl": "https://www.750g.com/guacamole-maison-comme-au-mexique-r206617.htm"
     },
     {
-      "id": "750g-guacamole-thon-et-avocat",
+      "id": "750g-guacamole-facile",
       "custom": true,
       "source": "750g",
       "category": "tartinade",
       "categoryLabel": "Tartinades & Dips",
-      "name": "Guacamole thon et avocat",
-      "description": "Un variante du guacamole plus épaisse et plus complête.",
+      "name": "Guacamole facile",
+      "description": "Purée d'avocat originaire du Mexique, présentée en verrine accompagnée de crevettes ou de chips.",
       "prepTime": 0,
       "cookTime": 0,
-      "servings": 4,
+      "servings": 2,
       "ingredients": [
-        "Jus de citron",
-        "Epice mexicaine",
-        "1 boite de thon au naturel",
-        "2 avocats"
+        "4 bonnes pincées de cumin",
+        "15 bonnes pincées de piment moulu du Mexique",
+        "3 bonnes pincées de piment doux",
+        "Sel",
+        "1 cuillère à café bombée de persil gros flocons",
+        "3 brins de coriandre fraiche",
+        "1 oignon [pas trop gros]",
+        "1 tomate moyenne",
+        "1 petit poivron rouge",
+        "1 citron vert [le jus]",
+        "3 avocats mûrs"
       ],
       "steps": [
-        "Pelez les avocats, enlevez le noyau et placez les en cube dans le mixer avec le thon emietté.",
-        "Commencer à mixer et ajouter du jus de citron puis des épices au fur et à mesure.",
-        "Dès que le guacamole à une consistance adéquate, sans morceau, stopper le mixer et gouter pour équilibrer le jus de citron et les épices."
+        "- Écraser la chair des avocats à la fourchette, y incorporer le cumin, le piment doux, le persil, la coriandre ciselée, le piment du Mexique, le sel et le jus du citron vert.",
+        "- Couper l'oignon, la tomate (sans la parure), le poivron rouge en petits dés et mettre dans la préparation.",
+        "- Soit, vous mixer le guacamole si les morceaux vous gène, soit vous le laissez tel quel."
       ],
-      "image": "https://static.750g.com/images/1200-675/6554f8df5a87426ab63cc2664dbf0b37/guacamole-thon-et-avocat.png",
-      "sourceUrl": "https://www.750g.com/guacamole-thon-et-avocat-r74016.htm"
-    },
-    {
-      "id": "750g-guacamole-mexicain",
-      "custom": true,
-      "source": "750g",
-      "category": "tartinade",
-      "categoryLabel": "Tartinades & Dips",
-      "name": "Guacamole Mexicain",
-      "description": "Le guacamole, préparé simplement et au mortier, c'est juste trop bon. Essayez cette version du chef Mexicain, vous allez l'adopter !",
-      "prepTime": 0,
-      "cookTime": 0,
-      "servings": 4,
-      "ingredients": [
-        "1 avocat",
-        "½ oignon blanc",
-        "1 piment",
-        "5 cl de jus de citron vert",
-        "Sel ou sel fin"
-      ],
-      "steps": [
-        "Epluchez l'avocat et mettez la moitié de la pulpe dans un mortier.",
-        "Ajoutez l'ail, le sel et concassez.",
-        "Ajoutez l'oignon et concassez, ajoutez un peu de citron vert.",
-        "Mélangez.",
-        "Ajoutez le reste de l'avocat et mélangez.",
-        "C'est prêt !"
-      ],
-      "image": "https://static.750g.com/images/1200-675/952f449a68fe3ae5cd82517900110d22/guacamole-mexicain.jpg",
-      "sourceUrl": "https://www.750g.com/guacamole-mexicain-r100877.htm"
+      "image": "https://static.750g.com/images/1200-675/f283d1ff644edd1971276393dd5db734/guacamole-facile.png",
+      "sourceUrl": "https://www.750g.com/guacamole-r34255.htm"
     },
     {
       "id": "750g-guacamole-a-l-echalote",
@@ -2580,29 +2535,80 @@
       "sourceUrl": "https://www.750g.com/guacamole-r64043.htm"
     },
     {
-      "id": "750g-m-tabbal-ou-caviar-d-aubergines",
+      "id": "750g-guacamole-thon-et-avocat",
       "custom": true,
       "source": "750g",
       "category": "tartinade",
       "categoryLabel": "Tartinades & Dips",
-      "name": "M'tabbal ou caviar d'aubergines",
-      "description": "Une recette d'aubergines a tester sans attendre.",
+      "name": "Guacamole thon et avocat",
+      "description": "Un variante du guacamole plus épaisse et plus complête.",
       "prepTime": 0,
       "cookTime": 0,
       "servings": 4,
       "ingredients": [
-        "2 aubergines moyennes",
-        "1 citron",
-        "1 gousse d'ail",
-        "4 c. à s. d'huile d'olive",
+        "Jus de citron",
+        "Epice mexicaine",
+        "1 boite de thon au naturel",
+        "2 avocats"
+      ],
+      "steps": [
+        "Pelez les avocats, enlevez le noyau et placez les en cube dans le mixer avec le thon emietté.",
+        "Commencer à mixer et ajouter du jus de citron puis des épices au fur et à mesure.",
+        "Dès que le guacamole à une consistance adéquate, sans morceau, stopper le mixer et gouter pour équilibrer le jus de citron et les épices."
+      ],
+      "image": "https://static.750g.com/images/1200-675/6554f8df5a87426ab63cc2664dbf0b37/guacamole-thon-et-avocat.png",
+      "sourceUrl": "https://www.750g.com/guacamole-thon-et-avocat-r74016.htm"
+    },
+    {
+      "id": "750g-caviar-d-aubergines",
+      "custom": true,
+      "source": "750g",
+      "category": "tartinade",
+      "categoryLabel": "Tartinades & Dips",
+      "name": "Caviar d'aubergines",
+      "description": "Le caviar est un confit d'aubergines épicées, réduit en pulpe et servi froid.",
+      "prepTime": 0,
+      "cookTime": 0,
+      "servings": 8,
+      "ingredients": [
+        "2 aubergines (grosses)",
+        "6 gousses d'ail",
+        "10 cl d'huile d'olive",
+        "Curry (facultatif)",
+        "Poivre du moulin",
         "Sel ou sel fin"
       ],
       "steps": [
-        "Piquer les aubergines (entières et sans les peler) en plantant 2 couteaux métalliques de part en part. Enfourner dans un four préchauffé à 180°C pendant 1h. Sortir les aubergines, retirer les couteaux et fendre les aubergines. A l'aide d'une cuillère, retirer toute la pulpe et la mixer avec le jus de citron, la gousse d'ail dégermée et l'huile d'olive. Saler, goûter et rectifier l'assaisonnement si nécessaire. Laisser refroidir et servir avec un rôti ou un poulet froids (comme une mayonnaise). C'est très bon aussi sur des toasts grillés à l'apéritif ou comme une entrée, en quenelle avec des tranches de tomates.",
-        "Variante: on prépare de la même façon le \"moutabbal\" ou \"baba ghannouge\" libanais. Suivre la même recette mais en ajoutant au moment de mixer, 1 yayourt bulgare, 3 cuillères à soupe de tahiné (crème de sésame que l'on trouve dans les épiceries libanaises ou orientales), le jus de citron, l'ail et 1 pincée de cumin (facultatif). Dresser dans un ramequin, décorer de persil haché et verser dessus un filet d'huile d'olive. Servir avec des grillades en guise de condiment ou de sauce (comme une mayonnaise). Cette sauce fait partie du mezzé libanais."
+        "Laver les aubergines et supprimer les extrémités. Fendre en deux les aubergines et les inciser à l'intérieur. Saler et ajouter du curry si vous aimez.",
+        "Introduire les gousses d'ail coupées en quatre dans les incisions. Arroser les aubergines d'huile d'olive. Envelopper les aubergines de papier aluminium. Mettre dans un four chaud à 170°C pendant 60 minutes.",
+        "Retirer les papillotes du feu et les ouvrir. Extraire la pulpe cuite des aubergines et la malaxer grossièrement. Poivrer au moulin. Laisser refroidir et déguster !"
       ],
-      "image": "https://static.750g.com/images/1200-675/7b6cc1bcc740dc66aa755e9882c7125f/aubergine.jpg",
-      "sourceUrl": "https://www.750g.com/mtabbal-ou-caviar-daubergines-r98067.htm"
+      "image": "https://static.750g.com/images/1200-675/921d1390e98d658627683011734d3570/caviar-d-aubergines.jpeg",
+      "sourceUrl": "https://www.750g.com/caviar-daubergines-r4164.htm"
+    },
+    {
+      "id": "750g-tartine-au-caviar-d-aubergines-et-fromage",
+      "custom": true,
+      "source": "750g",
+      "category": "tartinade",
+      "categoryLabel": "Tartinades & Dips",
+      "name": "Tartine au caviar d'aubergines et fromage",
+      "description": "Une tartine simple et gourmande qui va vous régaler!",
+      "prepTime": 0,
+      "cookTime": 0,
+      "servings": 6,
+      "ingredients": [
+        "6 tranches de pain de campagne",
+        "Du caviar d'aubergines",
+        "6 tomates confites",
+        "Du fromage (j\"ai utilisé du Saint Albray)"
+      ],
+      "steps": [
+        "Etaler sur chaque tranche de pain une cuillère à soupe de caviar d'aubergines. Couper en petits morceaux les tomates confites et parsemer les tranches de pain.",
+        "Déposer par-dessus des tranches de fromage. Faire gratiner 2 minutes. Voilà, vos tartines au caviar d'aubergines sont prêtes."
+      ],
+      "image": "https://static.750g.com/images/1200-675/73a3a5926df4e6cf07e6aa272bd049eb/tartine-au-caviar-d-aubergines-et-fromage.jpg",
+      "sourceUrl": "https://www.750g.com/tartine-au-caviar-daubergines-et-fromage-r100486.htm"
     },
     {
       "id": "750g-recette-traditionnelle-du-caviar-d-aubergine",
@@ -2666,65 +2672,90 @@
       "sourceUrl": "https://www.750g.com/caviar-daubergine-aux-epices-r59845.htm"
     },
     {
-      "id": "750g-caviar-d-aubergines",
+      "id": "750g-caviar-d-aubergines-facile",
       "custom": true,
       "source": "750g",
       "category": "tartinade",
       "categoryLabel": "Tartinades & Dips",
-      "name": "Caviar d'aubergines",
-      "description": "Le caviar est un confit d'aubergines épicées, réduit en pulpe et servi froid.",
+      "name": "Caviar d'aubergines facile",
+      "description": "Une recette Thermomix",
       "prepTime": 0,
       "cookTime": 0,
-      "servings": 8,
+      "servings": 2,
       "ingredients": [
-        "2 aubergines (grosses)",
-        "6 gousses d'ail",
-        "10 cl d'huile d'olive",
-        "Curry (facultatif)",
-        "Poivre du moulin",
-        "Sel ou sel fin"
+        "1 gobelet d'huile d'olive",
+        "1 pointe de piment de cayenne",
+        "Poivre (4 tours de moulin)",
+        "½ c. à café de sel",
+        "2 gousses d'ail",
+        "2 c. à soupe de jus de citron",
+        "2 belles aubergines (700 g)"
       ],
       "steps": [
-        "Laver les aubergines et supprimer les extrémités. Fendre en deux les aubergines et les inciser à l'intérieur. Saler et ajouter du curry si vous aimez.",
-        "Introduire les gousses d'ail coupées en quatre dans les incisions. Arroser les aubergines d'huile d'olive. Envelopper les aubergines de papier aluminium. Mettre dans un four chaud à 170°C pendant 60 minutes.",
-        "Retirer les papillotes du feu et les ouvrir. Extraire la pulpe cuite des aubergines et la malaxer grossièrement. Poivrer au moulin. Laisser refroidir et déguster !"
+        "Couper les aubergines en deux : dans le sens de la longueur. Inciser la chair avec le pointe pointue sans abîmer la peau. Poser les aubergines sur une plaque huilée, peau sur le dessus. Les faire cuire pendant 25 min environ à four chaud à 210° (Th 7).",
+        "Un quart d'heure avant la fin de la cuisson, ajouter les gousses d'ail entières non épluchées. Elle seront ainsi plus faciles à mixer. Retirer l'ail et les aubergines du four et les laisser refroidir.",
+        "Récupérer la chair des aubergines à l'aide d'une petite cuillère et l'introduire dans le bol avec les gousses d'ail épluchées et le reste des ingrédients, sauf l'huile d'olive ainsi que le piment.",
+        "Mixer 10 sec à vitesse 5. Avec la spatule, racler les parois du bol au besoin pour ramener le mélange vers le fond. Mixer 2 min à vitesse 2 tout en incorporant progressivement l'huile d'olive. Tenir le gobelet incliné en veillant à ce que l'orifice reste bien bouché.",
+        "On doit obtenir une purée onctueuse et les aubergines doivent avoir absorbé toute l'huile d'olive. Ajouter ensuite le piment et mixer 5 secondes à vitesse 4. Servir avec du pain de campagne grillé et légèrement aillé."
       ],
-      "image": "https://static.750g.com/images/1200-675/921d1390e98d658627683011734d3570/caviar-d-aubergines.jpeg",
-      "sourceUrl": "https://www.750g.com/caviar-daubergines-r4164.htm"
+      "image": "https://static.750g.com/images/1200-675/9ec20257a5ea7a26b4cd9c3516979253/caviar-d-aubergines-facile.jpg",
+      "sourceUrl": "https://www.750g.com/caviar-daubergines-r12773.htm"
     },
     {
-      "id": "750g-verrines-aperitives-caviar-d-aubergines",
+      "id": "750g-porridge-sans-cuisson-ou-overnight-porridge",
       "custom": true,
       "source": "750g",
-      "category": "tartinade",
-      "categoryLabel": "Tartinades & Dips",
-      "name": "Verrines apéritives caviar d'aubergines",
-      "description": "De délicieuses verrines, composées d'une couche de caviar d'aubergines froide, et par dessus, d'une couche de Saint Morêt fondu, épicé, et servi chaud... Un vrai petit délice, très fin, et qui peut être en partie réalisé à l'avance !",
+      "category": "petitdej",
+      "categoryLabel": "Petits-déjeuners",
+      "name": "Porridge sans cuisson ou Overnight Porridge",
+      "description": "Le petit-déjeuner sain et parfait pour les pressés. Sans cuisson, ce porridge se prépare la veille. C'est le petit-déjeuner parfait pour attaquer la journée du bon pied. Une recette a adapter selon vos goûts et envies.",
       "prepTime": 0,
       "cookTime": 0,
-      "servings": 6,
+      "servings": 1,
       "ingredients": [
-        "Poivre du moulin",
-        "Epices (pour nous, cumin et curcuma)",
-        "150 g de Saint Morêt",
-        "1 peu d'huile d'olive",
-        "1 gousse d'ail",
-        "3 aubergines"
+        "40 g de boisson végétale (anciennement Lait végétal) ou lait",
+        "40 g de flocons d'avoine",
+        "1 c. à c. de sirop d'agave ou miel ou sucre",
+        "Amande",
+        "Graine de chia",
+        "1 pincée de quatre épices",
+        "Banane ou pomme",
+        "Copeau de copeaux de chocolat"
       ],
       "steps": [
-        "Préchauffer le four Th 7.",
-        "Laver les aubergines, les couper en deux dans la longueur, enlever les deux bouts.",
-        "Sur une plaque à pâtisserie, déposer une feuille de cuisson, étaler dessus une fine couche d'huile d'olive, mettre les moitié d'aubergines dessus, chair vers la feuille de cuisson.",
-        "Enfourner pour... 25 mn dans le four à chaleur tournante. A surveiller donc, en sortant de temps en temps les aubergines et en essayant de défaire la chair à la petite cuillère : elle doit être vraiment parfaitement tendre.",
-        "Pendant ce temps, éplucher la gousse d'ail et la couper en tous petits dés.",
-        "Quand les aubergines sont cuites, récupérer la chair à la petite cuillère en enlevant les chaînes de graines. Faire refroidir.",
-        "Verser un filet d'huile d'olive dans une sauteuse, y faire revenir la chair des aubergines avec l'ail, du sel et du poivre.",
-        "Laisser refroidir, réserver.",
-        "Verser le Saint Morêt dans une casserole, le poivrer, surtout ne pas le saler, ajouter des épices (en goûtant pour doser) et mélanger.",
-        "Dresser dans les verrines, caviar d'aubergine froid, et par-dessus, Saint Morêt chaud. Servir de suite."
+        "Dans un pot à confiture ou un bocal, versez les flocons d'avoine.",
+        "Ajoutez 4 ou 5 amandes, le sucre, les épices, 1 cuillère à café de graines de chia et ajoutez le lait. Mélangez bien, couvrez puis réservez au frais jusqu'au lendemain matin.",
+        "Le lendemain, ajoutez 1 yaourt, les fruits coupés en morceaux et des copeaux de chocolat."
       ],
-      "image": "https://static.750g.com/images/1200-675/ebc8dcdfe32712b1ab5215dc871e6e27/verrines-aperitives-caviar-d-aubergines.png",
-      "sourceUrl": "https://www.750g.com/verrines-aperitives-caviar-daubergines-r36479.htm"
+      "image": "https://static.750g.com/images/1200-675/25f38427f2777d386c4454c9c8b85944/porridge-sans-cuisson-ou-overnight-porridge.jpg",
+      "sourceUrl": "https://www.750g.com/porridge-sans-cuisson-ou-overnight-porridge-r100489.htm"
+    },
+    {
+      "id": "750g-porridge-au-chocolat-et-a-la-banane",
+      "custom": true,
+      "source": "750g",
+      "category": "petitdej",
+      "categoryLabel": "Petits-déjeuners",
+      "name": "Porridge au chocolat et à la banane",
+      "description": "Une idée gourmande pour un petit déjeuner sain.",
+      "prepTime": 0,
+      "cookTime": 0,
+      "servings": 1,
+      "ingredients": [
+        "1 banane (bien mûre de préférence)",
+        "40 g de flocons d'avoine",
+        "25 cl de lait (de vache ou végétal)",
+        "1 c. à s. de cacao amer ou poudre de cacao non sucrée",
+        "1 carré de chocolat noir",
+        "Vanille en poudre ou poudre de cannelle"
+      ],
+      "steps": [
+        "Écraser les 3/4 de la banane à la fourchette.",
+        "Dans une casserole, verser les flocons d'avoine, le lait, la banane écrasée, la vanille et le cacao. Faire cuire à feu doux pendant 5 à 7 minutes en remuant de temps en temps.",
+        "Verser dans un bol et laisser refroidir quelques minutes. Parsemer de copeaux de chocolat et de quelques rondelles de banane restantes et déguster."
+      ],
+      "image": "https://static.750g.com/images/1200-675/3a8d3b478e28098026e7e269ef885581/porridge-au-chocolat-et-a-la-banane-r202216..png",
+      "sourceUrl": "https://www.750g.com/porridge-au-chocolat-et-a-la-banane-r202216.htm"
     },
     {
       "id": "750g-porridge",
@@ -2757,33 +2788,6 @@
       ],
       "image": "https://static.750g.com/images/1200-675/989ced4138f3f8877f666767f452d7f8/porridge.jpg",
       "sourceUrl": "https://www.750g.com/porridge-r100122.htm"
-    },
-    {
-      "id": "750g-porridge-au-chocolat-et-a-la-banane",
-      "custom": true,
-      "source": "750g",
-      "category": "petitdej",
-      "categoryLabel": "Petits-déjeuners",
-      "name": "Porridge au chocolat et à la banane",
-      "description": "Une idée gourmande pour un petit déjeuner sain.",
-      "prepTime": 0,
-      "cookTime": 0,
-      "servings": 1,
-      "ingredients": [
-        "1 banane (bien mûre de préférence)",
-        "40 g de flocons d'avoine",
-        "25 cl de lait (de vache ou végétal)",
-        "1 c. à s. de cacao amer ou poudre de cacao non sucrée",
-        "1 carré de chocolat noir",
-        "Vanille en poudre ou poudre de cannelle"
-      ],
-      "steps": [
-        "Écraser les 3/4 de la banane à la fourchette.",
-        "Dans une casserole, verser les flocons d'avoine, le lait, la banane écrasée, la vanille et le cacao. Faire cuire à feu doux pendant 5 à 7 minutes en remuant de temps en temps.",
-        "Verser dans un bol et laisser refroidir quelques minutes. Parsemer de copeaux de chocolat et de quelques rondelles de banane restantes et déguster."
-      ],
-      "image": "https://static.750g.com/images/1200-675/3a8d3b478e28098026e7e269ef885581/porridge-au-chocolat-et-a-la-banane-r202216..png",
-      "sourceUrl": "https://www.750g.com/porridge-au-chocolat-et-a-la-banane-r202216.htm"
     },
     {
       "id": "750g-porridge-au-lait-de-coco",
@@ -2819,66 +2823,34 @@
       "sourceUrl": "https://www.750g.com/porridge-au-lait-de-coco-r205885.htm"
     },
     {
-      "id": "750g-porridge-sans-cuisson-ou-overnight-porridge",
+      "id": "750g-porridge-banane-cannelle-et-fleur-d-oranger",
       "custom": true,
       "source": "750g",
       "category": "petitdej",
       "categoryLabel": "Petits-déjeuners",
-      "name": "Porridge sans cuisson ou Overnight Porridge",
-      "description": "Le petit-déjeuner sain et parfait pour les pressés. Sans cuisson, ce porridge se prépare la veille. C'est le petit-déjeuner parfait pour attaquer la journée du bon pied. Une recette a adapter selon vos goûts et envies.",
+      "name": "Porridge banane, cannelle et fleur d'oranger",
+      "description": "Voici ma version préférée du porridge. Douce, crémeuse et parfumée, elle permet de prendre du plaisir tout en mangeant sainement le matin.",
       "prepTime": 0,
       "cookTime": 0,
       "servings": 1,
       "ingredients": [
-        "40 g de boisson végétale (anciennement Lait végétal) ou lait",
-        "40 g de flocons d'avoine",
-        "1 c. à c. de sirop d'agave ou miel ou sucre",
-        "Amande",
-        "Graine de chia",
-        "1 pincée de quatre épices",
-        "Banane ou pomme",
-        "Copeau de copeaux de chocolat"
+        "6 c. à s. de flocons d'avoine",
+        "300 ml de lait",
+        "200 ml d'eau",
+        "1 bâton de cannelle",
+        "1 goutte de fleur d'oranger",
+        "1,5 banane",
+        "1 c. à c. de miel",
+        "Amande ou noix de pécan"
       ],
       "steps": [
-        "Dans un pot à confiture ou un bocal, versez les flocons d'avoine.",
-        "Ajoutez 4 ou 5 amandes, le sucre, les épices, 1 cuillère à café de graines de chia et ajoutez le lait. Mélangez bien, couvrez puis réservez au frais jusqu'au lendemain matin.",
-        "Le lendemain, ajoutez 1 yaourt, les fruits coupés en morceaux et des copeaux de chocolat."
+        "Dans une casserole, mettre les flocons d'avoine avec l'eau, le lait et le bâtonnet de cannelle. Porter à ébullition puis baisser le feu et laisser mijoter.",
+        "Lorsque les flocons d'avoine sont presque cuits (cela dépend de la taille de vos flocons) et qu'il reste encore du liquide dans la préparation, rajouter 1 banane écrasée et laisser mijoter encore 2 à 3 min.",
+        "Couper le feu et rajouter la fleur d'oranger. Mélanger et gouter pour ajuster la quantité de fleur d'oranger si besoin. Personnellement, j'aime que le goût soit assez discret. Je n'en mets donc pas beaucoup.",
+        "Servir dans un bol et décorer avec les cerneaux de noix et la moitié de banane tranchée. Rajouter un filet de miel et enjoy your breakfast!!!"
       ],
-      "image": "https://static.750g.com/images/1200-675/25f38427f2777d386c4454c9c8b85944/porridge-sans-cuisson-ou-overnight-porridge.jpg",
-      "sourceUrl": "https://www.750g.com/porridge-sans-cuisson-ou-overnight-porridge-r100489.htm"
-    },
-    {
-      "id": "750g-porridge-au-four-a-la-banane-et-noix-de-pecan",
-      "custom": true,
-      "source": "750g",
-      "category": "petitdej",
-      "categoryLabel": "Petits-déjeuners",
-      "name": "Porridge au four à la banane et noix de pécan",
-      "description": "Un porridge à la banane super facile à préparer, pour un petit déjeuner fait maison sain et rassasiant. Idéal aussi comme en cas pour le goûter.",
-      "prepTime": 0,
-      "cookTime": 0,
-      "servings": 6,
-      "ingredients": [
-        "1 banane mûre",
-        "100 g de flocons d'avoine",
-        "15 cl de lait d'amande",
-        "30 g de purée d'amandes",
-        "25 g de miel liquide",
-        "20 g de noix de pécan",
-        "12 g de graines de courges",
-        "2 g de levure chimique",
-        "½ citron bio (pour en prélever le zeste)",
-        "½ banane mûre",
-        "6 noix de pécan"
-      ],
-      "steps": [
-        "Préchauffez le four à 180°C. Dans un saladier, mélangez les flocons d'avoine, la levure chimique, les graines de courge, les noix de pécan grossièrement concassées et le zeste de citron râpé.",
-        "Ecrasez la banane dans un autre saladier, à l'aide d'une fourchette. Ajoutez la purée d'amandes, le miel et le lait d'amandes, mélangez le tout. Versez les éléments secs sur les éléments liquides, mélangez.",
-        "Huilez un plat à gratin de 22*15 cm, versez-y la préparation. Déposez des rondelles de banane et des noix de pécan entières sur la surface de porridge, en les espaçants un peu.",
-        "Enfournez pendant 30 à 40 minutes, jusqu'à ce que le porridge soit doré. Laissez tiédir avant de déguster."
-      ],
-      "image": "https://static.750g.com/images/1200-675/3fec7198f1db4e2d52dcf8b0705fa4bf/porridge-four-banane-img-8338.jpg",
-      "sourceUrl": "https://www.750g.com/porridge-au-four-a-la-banane-et-noix-de-pecan-r207522.htm"
+      "image": "https://static.750g.com/images/1200-675/629bf70fc33dbf703f39e4346c7ae3c0/img-7887.jpg",
+      "sourceUrl": "https://www.750g.com/porridge-banane-cannelle-et-fleur-d-oranger-r205976.htm"
     },
     {
       "id": "750g-smoothie-bowl-aux-fruits-rouges-et-banane",
@@ -2905,6 +2877,30 @@
       ],
       "image": "https://static.750g.com/images/1200-675/d425da4d35e703e9fdd7c0644562bec0/adobestock-238175440.jpeg",
       "sourceUrl": "https://www.750g.com/smoothie-bowl-aux-fruits-rouges-et-banane-r206896.htm"
+    },
+    {
+      "id": "750g-smoothie-banane-et-fraises",
+      "custom": true,
+      "source": "750g",
+      "category": "petitdej",
+      "categoryLabel": "Petits-déjeuners",
+      "name": "Smoothie banane et fraises",
+      "description": "Un smoothie plein de vitamines à déguster au petite déjeuner ou au goûter. !",
+      "prepTime": 0,
+      "cookTime": 0,
+      "servings": 2,
+      "ingredients": [
+        "6 fraises",
+        "1 banane",
+        "½ verre d'eau",
+        "1 c. à s. de sucre"
+      ],
+      "steps": [
+        "Dans un blender, mettre la banane pelée et coupée en tronçons, les fraises lavées et équeutées. Ajouter l'eau, le sucre puis mixer.",
+        "Servez avec éventuellement quelques glaçons et une paille."
+      ],
+      "image": "https://static.750g.com/images/1200-675/e2eafb5672e594fabc7f6118040d37b8/smoothie-banane-et-fraise.png",
+      "sourceUrl": "https://www.750g.com/smoothie-banane-et-fraise-r51282.htm"
     },
     {
       "id": "750g-smoothie-healthy-cacao-et-banane",
@@ -2934,30 +2930,6 @@
       "sourceUrl": "https://www.750g.com/smoothie-healthy-cacao-et-banane-r205197.htm"
     },
     {
-      "id": "750g-smoothie-banane-et-fraises",
-      "custom": true,
-      "source": "750g",
-      "category": "petitdej",
-      "categoryLabel": "Petits-déjeuners",
-      "name": "Smoothie banane et fraises",
-      "description": "Un smoothie plein de vitamines à déguster au petite déjeuner ou au goûter. !",
-      "prepTime": 0,
-      "cookTime": 0,
-      "servings": 2,
-      "ingredients": [
-        "6 fraises",
-        "1 banane",
-        "½ verre d'eau",
-        "1 c. à s. de sucre"
-      ],
-      "steps": [
-        "Dans un blender, mettre la banane pelée et coupée en tronçons, les fraises lavées et équeutées. Ajouter l'eau, le sucre puis mixer.",
-        "Servez avec éventuellement quelques glaçons et une paille."
-      ],
-      "image": "https://static.750g.com/images/1200-675/e2eafb5672e594fabc7f6118040d37b8/smoothie-banane-et-fraise.png",
-      "sourceUrl": "https://www.750g.com/smoothie-banane-et-fraise-r51282.htm"
-    },
-    {
       "id": "750g-smoothie-au-chocolat-banane-et-graines-de-chia",
       "custom": true,
       "source": "750g",
@@ -2985,32 +2957,32 @@
       "sourceUrl": "https://www.750g.com/smoothie-au-chocolat-banane-et-graines-de-chia-r202148.htm"
     },
     {
-      "id": "750g-smoothie-vitamine",
+      "id": "750g-smoothie-a-l-orange-banane-et-son-d-avoine",
       "custom": true,
       "source": "750g",
       "category": "petitdej",
       "categoryLabel": "Petits-déjeuners",
-      "name": "Smoothie vitaminé",
-      "description": "Un succulent smoothie coloré, pleins de vitamines et délicieux ! A siroter au petit-déjeuner.",
+      "name": "Smoothie à l'orange, banane et son d'avoine",
+      "description": "Un smoothie énergisant rapide et facile à préparer. On l'adopte pour un petit déjeuner équilibré et vitaminé ou pour un goûter sain.",
       "prepTime": 0,
       "cookTime": 0,
-      "servings": 3,
+      "servings": 4,
       "ingredients": [
-        "1 nectarine jaune",
-        "1 abricot",
-        "1 pêche jaune",
-        "1 jus d'orange",
-        "1 jus de citron",
-        "1 petit verre de lait",
-        "2 c. à s. de sucre ou jusqu'à 6",
-        "3 glaçons"
+        "2 bananes",
+        "250 g de yaourt grec nature",
+        "2 oranges bio (petites)",
+        "1 c. à c. de vanille en poudre",
+        "1 c. à c. de miel",
+        "80 g de son d'avoine",
+        "1 c. à c. de graines de tournesol"
       ],
       "steps": [
-        "Préparez tous vos fruits en les lavant, les pelant et les découpant en morceaux. Pressez votre orange et versez le jus dans le bol du blender. Versez par dessus vos fruits en morceaux et le lait.",
-        "Mixer jusqu'à ce qu'il n'y ait plus de morceaux. Ajoutez le sucre, le jus de citron et les glaçons. Mixez à pleine puissance. Versez dans vos verres et dégustez aussitôt !"
+        "Coupez les bananes en rondelles. Gardez une rondelle par personne pour la finition du smoothie et mettez le reste des rondelles dans le bol d'un blender.",
+        "Ajoutez le yaourt, le jus des oranges fraîchement pressées, la vanille et le miel. Mixez le tout, jusqu'à l'obtention d'une texture lisse. Versez le smoothie ainsi obtenu dans un récipient, ajoutez le son d'avoine et mélangez. Faites reposer au réfrigérateur 10 minutes minimum ou jusqu'au moment de le consommer.",
+        "Avant de le déguster, répartissez le smoothie dans des petits verres. Ajoutez les graines de tournesol, du zeste d'orange, une rondelle de banane et servez."
       ],
-      "image": "https://static.750g.com/images/1200-675/8f60475e65eeffb2dd1e56310661be63/smoothie-vitamine.png",
-      "sourceUrl": "https://www.750g.com/smoothie-vitamine-r39474.htm"
+      "image": "https://static.750g.com/images/1200-675/09790321c6585229997e467be0aaf6c4/smoothie-orange-img-8355.jpg",
+      "sourceUrl": "https://www.750g.com/smoothie-a-l-orange-banane-et-son-d-avoine-r207254.htm"
     },
     {
       "id": "750g-overnight-oats-au-fromage-blanc-et-fraises",
@@ -3037,6 +3009,65 @@
       ],
       "image": "https://static.750g.com/images/1200-675/2d2271b3d1f09cd36c3c4a91c9ab5dc8/adobestock-225379759.jpeg",
       "sourceUrl": "https://www.750g.com/overnight-oats-au-fromage-blanc-et-fraises-r206445.htm"
+    },
+    {
+      "id": "750g-toasts-petit-dej-aux-fruits",
+      "custom": true,
+      "source": "750g",
+      "category": "petitdej",
+      "categoryLabel": "Petits-déjeuners",
+      "name": "Toasts petit dej' aux fruits",
+      "description": "Un petit déjeuner complet et sain, avec une pointe de gourmandise, on adore.",
+      "prepTime": 0,
+      "cookTime": 0,
+      "servings": 4,
+      "ingredients": [
+        "8 tranches de pain complet 8 tranches de pain aux céréales",
+        "1 barquette de fromage à la crème ou cream cheese Philadelphia",
+        "Fruits fraises, bananes, myrtilles, kiwis, grenade",
+        "Purée d'oléagineux noix de pécan, pistaches, amandes,...",
+        "1 gousse de vanille",
+        "1 c. à s. de sucre (facultatif)"
+      ],
+      "steps": [
+        "Couper les fraises et les kiwis en tranches, les bananes en rondelles.",
+        "Concasser les noix.",
+        "Faire griller légèrement les tranches de pain au grille-pain ou au four.",
+        "Dans un bol, mélanger le Philadelphia, le sucre, la vanille et le sucre, si vous en mettez.",
+        "Etaler la préparation sur les tartines de pain et ajouter les fruits frais. Parsemer de noix concassées et de grenade."
+      ],
+      "image": "https://static.750g.com/images/1200-675/d3d376ef53ebfe247c1c8e5f11647f3b/toast-petit-dej.jpg",
+      "sourceUrl": "https://www.750g.com/toasts-petit-dej-aux-fruits-r202562.htm"
+    },
+    {
+      "id": "750g-brioche-tressee-au-yaourt",
+      "custom": true,
+      "source": "750g",
+      "category": "petitdej",
+      "categoryLabel": "Petits-déjeuners",
+      "name": "Brioche tressée au yaourt",
+      "description": "Une délicieuse recette de brioche au yaourt nature. Idéale pour les petits déjeuners gourmands ou pour le goûter.",
+      "prepTime": 0,
+      "cookTime": 0,
+      "servings": 6,
+      "ingredients": [
+        "125 g de yaourts nature Danone",
+        "1 oeuf",
+        "40 g de sucre",
+        "½ c. à c. de sel ou sel fin",
+        "250 g de farine",
+        "30 g de beurre",
+        "12 g de levure de boulanger fraîche"
+      ],
+      "steps": [
+        "Délayez la levure fraîche dans une cuillère à soupe de lait tiède. Versez le sel puis la farine dans un saladier. Faites un puits, ajoutez au centre la levure délayée, l’oeuf, le beurre, le sucre et le yaourt.",
+        "Commencez à mélangez à la cuillère. Quand le liquide est incorporé, versez le mélange sur un plan de travail légèrement fariné et pétrissez pendant 10 minutes. Vous pouvez faire cette étape dans un robot pâtissier.",
+        "Remettez la pâte dans le bol, couvrez d’un torchon et laissez reposer pendant 2 heures dans un endroit tiède. La pâte doit doubler de volume.",
+        "Versez la pâte sur votre plan de travail, dégazer-la en appuyant simplement dessus. Détaillez en 3 morceaux et roulez-les en boudins. Tressez les 3 boudins ensemble et déposez la tresse sur une plaque de cuisson recouverte de papier cuisson. Laissez reposer recouvert d’un torchon pendant 30 minutes.",
+        "Préchauffez votre four à 180°C. Badigeonnez la brioche avec un peu de lait puis enfournez pour environ 25 minutes. Démoulez sur une grille et laissez refroidir avant de déguster."
+      ],
+      "image": "https://static.750g.com/images/1200-675/6f5aa543cbae7b870e6c540e7d53d247/adobestock-255215300.jpeg",
+      "sourceUrl": "https://www.750g.com/brioche-tressee-au-yaourt-r206438.htm"
     },
     {
       "id": "750g-overnight-oats-ou-porridge-sans-cuisson-au-kiwi",
@@ -3100,63 +3131,6 @@
       "sourceUrl": "https://www.750g.com/miam-o-fruits-r205279.htm"
     },
     {
-      "id": "750g-smoothie-a-l-orange-banane-et-son-d-avoine",
-      "custom": true,
-      "source": "750g",
-      "category": "petitdej",
-      "categoryLabel": "Petits-déjeuners",
-      "name": "Smoothie à l'orange, banane et son d'avoine",
-      "description": "Un smoothie énergisant rapide et facile à préparer. On l'adopte pour un petit déjeuner équilibré et vitaminé ou pour un goûter sain.",
-      "prepTime": 0,
-      "cookTime": 0,
-      "servings": 4,
-      "ingredients": [
-        "2 bananes",
-        "250 g de yaourt grec nature",
-        "2 oranges bio (petites)",
-        "1 c. à c. de vanille en poudre",
-        "1 c. à c. de miel",
-        "80 g de son d'avoine",
-        "1 c. à c. de graines de tournesol"
-      ],
-      "steps": [
-        "Coupez les bananes en rondelles. Gardez une rondelle par personne pour la finition du smoothie et mettez le reste des rondelles dans le bol d'un blender.",
-        "Ajoutez le yaourt, le jus des oranges fraîchement pressées, la vanille et le miel. Mixez le tout, jusqu'à l'obtention d'une texture lisse. Versez le smoothie ainsi obtenu dans un récipient, ajoutez le son d'avoine et mélangez. Faites reposer au réfrigérateur 10 minutes minimum ou jusqu'au moment de le consommer.",
-        "Avant de le déguster, répartissez le smoothie dans des petits verres. Ajoutez les graines de tournesol, du zeste d'orange, une rondelle de banane et servez."
-      ],
-      "image": "https://static.750g.com/images/1200-675/09790321c6585229997e467be0aaf6c4/smoothie-orange-img-8355.jpg",
-      "sourceUrl": "https://www.750g.com/smoothie-a-l-orange-banane-et-son-d-avoine-r207254.htm"
-    },
-    {
-      "id": "750g-toasts-petit-dej-aux-fruits",
-      "custom": true,
-      "source": "750g",
-      "category": "petitdej",
-      "categoryLabel": "Petits-déjeuners",
-      "name": "Toasts petit dej' aux fruits",
-      "description": "Un petit déjeuner complet et sain, avec une pointe de gourmandise, on adore.",
-      "prepTime": 0,
-      "cookTime": 0,
-      "servings": 4,
-      "ingredients": [
-        "8 tranches de pain complet 8 tranches de pain aux céréales",
-        "1 barquette de fromage à la crème ou cream cheese Philadelphia",
-        "Fruits fraises, bananes, myrtilles, kiwis, grenade",
-        "Purée d'oléagineux noix de pécan, pistaches, amandes,...",
-        "1 gousse de vanille",
-        "1 c. à s. de sucre (facultatif)"
-      ],
-      "steps": [
-        "Couper les fraises et les kiwis en tranches, les bananes en rondelles.",
-        "Concasser les noix.",
-        "Faire griller légèrement les tranches de pain au grille-pain ou au four.",
-        "Dans un bol, mélanger le Philadelphia, le sucre, la vanille et le sucre, si vous en mettez.",
-        "Etaler la préparation sur les tartines de pain et ajouter les fruits frais. Parsemer de noix concassées et de grenade."
-      ],
-      "image": "https://static.750g.com/images/1200-675/d3d376ef53ebfe247c1c8e5f11647f3b/toast-petit-dej.jpg",
-      "sourceUrl": "https://www.750g.com/toasts-petit-dej-aux-fruits-r202562.htm"
-    },
-    {
       "id": "750g-pancakes-a-la-banane-et-aux-flocons-d-avoine",
       "custom": true,
       "source": "750g",
@@ -3209,6 +3183,60 @@
       "sourceUrl": "https://www.750g.com/pancakes-r91702.htm"
     },
     {
+      "id": "750g-pancakes-moelleux-pour-le-petit-dejeuner",
+      "custom": true,
+      "source": "750g",
+      "category": "petitdej",
+      "categoryLabel": "Petits-déjeuners",
+      "name": "Pancakes moelleux pour le petit-déjeuner",
+      "description": "Rien ne vaut un bon petit déjeuner, avec de bonnes crêpes maison... et pour tenir toute la matinée, ces pancakes accompagnés de sirop d'érable, raviront vos papilles!",
+      "prepTime": 0,
+      "cookTime": 0,
+      "servings": 6,
+      "ingredients": [
+        "2 sachets de levure chimique",
+        "100 g de beurre fondu",
+        "60 cl de lait",
+        "½ c. à c. de sel ou sel fin",
+        "2 oeufs",
+        "40 g de sucre",
+        "400 g de farine"
+      ],
+      "steps": [
+        "Dans un récipient, mettre la farine, le sucre, le sel, la levure chimique, les œufs légèrement battus. Ajouter le lait puis le beurre fondu. Bien mélanger le tout à l'aide d'un fouet.",
+        "Faire chauffer une poêle beurrée. Déposer une cuillère à soupe de votre pâte sur la poêle (et ainsi de suite), et cuire sur les deux faces.",
+        "Les pancakes se dégustent avec du sirop d'érable, mais vous pouvez aussi bien les manger avec de la confiture, du miel ou encore de la pâte à tartiner."
+      ],
+      "image": "https://static.750g.com/images/1200-675/5cd29628ca6c5430e4e5dbcee83815e9/pancakes.jpg",
+      "sourceUrl": "https://www.750g.com/pancakes-r98217.htm"
+    },
+    {
+      "id": "750g-pancakes-a-la-cannelle",
+      "custom": true,
+      "source": "750g",
+      "category": "petitdej",
+      "categoryLabel": "Petits-déjeuners",
+      "name": "Pancakes à la cannelle",
+      "description": "Délicieux pancakes à faire le matin ou au goûter. Entre amis ou seul ils sauront vous satisfaire !",
+      "prepTime": 0,
+      "cookTime": 0,
+      "servings": 2,
+      "ingredients": [
+        "2 oeufs",
+        "80 g de sucre",
+        "1 sachet de sucre vanillé",
+        "60 g de beurre fondu",
+        "150 g de farine",
+        "2,5 c. à s. de cannelle"
+      ],
+      "steps": [
+        "Mettez le sucre dans un saladier. Ensuite ajoutez les oeufs. Mélangez le tout puis lorsque le mélange est bien mélangé ajoutez le beurre fondu. Mélangez le tout puis ajoutez la farine petit à petit. Lorsque le mélange est homogène ajoutez la cannelle.",
+        "A faire dans une poêle avec un fond d'huile pour ne pas coller. Ou sur une plancha. Prendre une louche, déposez et attendre environ 1 minute puis retournez. A manger chaud, patientez quelques seconde avant de déguster."
+      ],
+      "image": "https://static.750g.com/images/1200-675/e3237042ee6e15abd750917dea307cd5/pancakes-a-la-cannelle.png",
+      "sourceUrl": "https://www.750g.com/pancakes-a-la-cannelle-r200484.htm"
+    },
+    {
       "id": "750g-pancakes-aeriens",
       "custom": true,
       "source": "750g",
@@ -3235,68 +3263,8 @@
       ],
       "image": "https://static.750g.com/images/1200-675/43c499deb2b4fcf6b378bc2c0ba83207/pancakes.jpg",
       "sourceUrl": "https://www.750g.com/pancakes-r96479.htm"
-    },
-    {
-      "id": "750g-pancakes-aux-flocons-d-avoine-cottage-cheese-et-myrtilles",
-      "custom": true,
-      "source": "750g",
-      "category": "petitdej",
-      "categoryLabel": "Petits-déjeuners",
-      "name": "Pancakes aux flocons d'avoine, cottage cheese et myrtilles",
-      "description": "Cette recette est une super alternative pour le petit déjeuné, qui remplace volontiers les viennoiseries ou autres : super gourmande, protéinées, mais pas hyper riche pour autant.",
-      "prepTime": 0,
-      "cookTime": 0,
-      "servings": 4,
-      "ingredients": [
-        "½ sachet de levure chimique",
-        "1 pincée de sel ou sel fin",
-        "Myrtille",
-        "1 lait demi-écrémé",
-        "1 c. à c. de cannelle en poudre",
-        "2 c. à s. de sucre vanillé",
-        "¾ pot d'huile",
-        "¼ pot de farine de blé semi-complète (T110)",
-        "3 oeufs",
-        "1 pot de cottage cheese"
-      ],
-      "steps": [
-        "Mettre tous les ingrédients SAUF les myrtilles au blender, et mixer jusqu'à ce que la pâte soit lisse.",
-        "Ajouter un peu de lait pour ajuster la consistance de la pâte, qui doit avoir la texture d'un yaourt liquide.",
-        "Ajouter les myrtilles et mélanger délicatement à la cuillère.",
-        "Mettre une poêle à chauffer à feu moyen. Verser des petites doses de pâtes pour former les pancakes, et les retourner dès lors que le dessus fait des bulles (sous l'action de la levure)."
-      ],
-      "image": "https://static.750g.com/images/1200-675/7da110a2c2dc402fae40e012d9ac67ce/pancakes-aux-flocons-davoine-cottage-cheese-et-myrtilles.jpeg",
-      "sourceUrl": "https://www.750g.com/pancakes-aux-flocons-davoine-cottage-cheese-et-myrtilles-r82150.htm"
-    },
-    {
-      "id": "750g-pancakes-pour-petit-dejeuner-americain",
-      "custom": true,
-      "source": "750g",
-      "category": "petitdej",
-      "categoryLabel": "Petits-déjeuners",
-      "name": "Pancakes pour petit-déjeuner américain",
-      "description": "Parfaits pour un petit-déjeuner maison...",
-      "prepTime": 0,
-      "cookTime": 0,
-      "servings": 4,
-      "ingredients": [
-        "4 oeufs",
-        "250 g de farine",
-        "30 cl de lait",
-        "4 c. à s. de sucre",
-        "2 c. à c. de levure chimique",
-        "2 pincées de sel ou sel fin",
-        "Huile"
-      ],
-      "steps": [
-        "Séparez les blancs des jaunes. Mélangez les jaunes avec le lait. Ajoutez le sucre, la farine, la levure, le sel et mélangez, jusqu’à obtenir une pâte lisse. Battez les blancs en neige, puis incorporez-les à la pâte.",
-        "Faites chauffer et graissez une poêle avec un peu d’huile. Déposez 2 à 3 petites louches de pâte dans la poêle en les espaçant. Dès qu’une multitude de petites bulles apparaissent à la surface des pancakes, retournez-les. Poursuivez la cuisson pendant encore un peu moins d’1 minute.",
-        "Déposez-les sur une assiette puis poursuivez la cuisson jusqu’à épuisement de la pâte. Servez chaud avec du sirop d’érable et des noix de pécan."
-      ],
-      "image": "https://static.750g.com/images/1200-675/d63236027d0bb44dd12b809179cb7d12/snap-2016-07-12-at-15.41.12.jpg",
-      "sourceUrl": "https://www.750g.com/pancakes-r200922.htm"
     }
   ],
-  "updated": "2026-11-29",
+  "updated": "2026-12-06",
   "source": "750g"
 }
