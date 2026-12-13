@@ -1227,6 +1227,44 @@
       "sourceUrl": "https://www.cuisineaz.com/recettes/boulettes-de-viande-hachee-u-bio-aux-lentilles-blondes-epinards-et-sauce-tomate-maison-125817.aspx"
     },
     {
+      "id": "cuisineaz-soupe-de-lentilles-et-uf-poche-la-recette-elegante-pour-noel",
+      "custom": true,
+      "source": "cuisineaz",
+      "category": "repas",
+      "categoryLabel": "Repas chauds",
+      "name": "Soupe de lentilles et œuf poché : la recette élégante pour Noël",
+      "description": "Pour Noël, les lentilles vertes et les carottes de saison se glissent dans une soupe chaude, parfumée au cumin et au paprika doux. La tomate lui apporte de la couleur, le persil une touche de fraîcheur. Et au milieu de chaque bol, un œuf poché au jaune coulant : voilà de quoi rendre ce dîner d’hiver un peu plus festif ! Une recette généreuse à partager, sans compliquer les préparatifs.",
+      "prepTime": 0,
+      "cookTime": 0,
+      "servings": 4,
+      "ingredients": [
+        "250 g Lentilles vertes",
+        "3 pièce(s) Carotte(s)",
+        "400 g Tomate concassée",
+        "1 pièce(s) Oignon(s)",
+        "2 pièce(s) Ail",
+        "1 l Bouillon de légumes",
+        "2 c. à soupe Thon mariné à l’huile d’olive",
+        "1 c. à café Cumin moulu",
+        "1 c. à café Paprika doux",
+        "4 Œuf(s)",
+        "1 c. à soupe Vinaigre blanc",
+        "0.5 botte(s) Persil frais",
+        "Sel",
+        "Poivre"
+      ],
+      "steps": [
+        "Rincez les lentilles vertes sous l’eau froide, puis égouttez-les soigneusement. Épluchez les carottes, retirez leurs extrémités et coupez-les en petits dés pour faciliter leur cuisson. Pelez et émincez l’oignon. Épluchez les deux gousses d’ail, puis hachez-les finement. Lavez le persil, séchez-le délicatement et ciselez ses feuilles. Réservez chaque élément séparément.",
+        "Déposez les deux cuillères à soupe de thon mariné à l’huile d’olive, avec leur huile de marinade, dans une grande casserole. Ajoutez l’oignon et les carottes, puis faites revenir pendant 5 minutes à feu moyen en remuant régulièrement. Incorporez l’ail, le cumin moulu et le paprika doux. Mélangez pendant 30 secondes, sans laisser brûler les épices.",
+        "Ajoutez les lentilles égouttées dans la casserole, puis versez le litre de bouillon de légumes. Remuez pour bien répartir les légumes et les épices. Portez à frémissement, puis baissez le feu et couvrez partiellement. Laissez mijoter pendant environ 20 minutes, en mélangeant de temps en temps. Maintenez une petite ébullition pour que le bouillon ne réduise pas trop rapidement.",
+        "Versez les tomates concassées dans la casserole et mélangez soigneusement. Poursuivez la cuisson à petits frémissements pendant 15 à 20 minutes, jusqu’à ce que les lentilles et les carottes soient tendres. Goûtez plusieurs lentilles pour vérifier leur cuisson, puis rectifiez l’assaisonnement avec le sel et le poivre. Gardez la soupe au chaud, à feu très doux, pendant la préparation des œufs.",
+        "Faites chauffer une grande casserole d’eau avec le vinaigre blanc jusqu’à léger frémissement, sans forte ébullition. Cassez chaque œuf dans une petite tasse, puis faites-le glisser délicatement au ras de l’eau. Procédez en deux fois si nécessaire pour éviter que les blancs se collent. Laissez pocher 3 minutes environ, jusqu’à ce que les blancs soient pris et les jaunes encore coulants.",
+        "Retirez délicatement les œufs pochés avec une écumoire et laissez-les s’égoutter quelques instants, sans les écraser. Répartissez la soupe bien chaude dans quatre assiettes creuses ou quatre bols, en distribuant équitablement les lentilles et les légumes. Déposez un œuf poché au centre de chaque portion. Parsemez de persil frais ciselé et servez immédiatement pour conserver le jaune coulant."
+      ],
+      "image": "https://img.cuisineaz.com/1200x1200/2026/12/06/i212779-soupe-de-lentilles-et-oeuf-poche-la-recette-legere-de-l-hiver.jpg",
+      "sourceUrl": "https://www.cuisineaz.com/recettes/soupe-de-lentilles-et-oeuf-poche-la-recette-elegante-pour-noel-127010.aspx"
+    },
+    {
       "id": "cuisineaz-manicotti-a-la-ricotta-et-aux-epinards-les-crepes-farcies-gratinees-en-famille",
       "custom": true,
       "source": "cuisineaz",
@@ -1403,43 +1441,6 @@
       ],
       "image": "https://img.cuisineaz.com/1200x1200/2026/09/28/i210591-base-magique-de-lentilles.jpg",
       "sourceUrl": "https://www.cuisineaz.com/recettes/base-magique-de-lentilles-blondes-u-bio-125820.aspx"
-    },
-    {
-      "id": "cuisineaz-soupe-de-lentilles-vertes-recette-terroir",
-      "custom": true,
-      "source": "cuisineaz",
-      "category": "repas",
-      "categoryLabel": "Repas chauds",
-      "name": "Soupe de lentilles vertes : recette terroir",
-      "description": "Quand les jours raccourcissent, la soupe de lentilles vertes réchauffe les tables et les cœurs. Avec des légumes d’hiver et le goût authentique du terroir, elle invite petits et grands à partager un repas sain et généreux. Star des placards, la lentille verte se marie parfaitement aux carottes, poireaux et oignons de saison. Rien de compliqué, juste l’essentiel pour une recette traditionnelle qui rassemble, rassasie et met tout le monde d’accord, autour d’une belle cuillère fumante.",
-      "prepTime": 0,
-      "cookTime": 0,
-      "servings": 4,
-      "ingredients": [
-        "300 g Lentilles vertes",
-        "2 pièce(s) Carottes en rondelles surgelées U",
-        "1 pièce(s) Oignon(s)",
-        "1 pièce(s) Poireau(x)",
-        "2 gousse(s) Ail",
-        "1 l Bouillon de légumes",
-        "0.5 l Eau",
-        "1 branche(s) Thym",
-        "1 Feuille(s) Feuille(s) de laurier",
-        "2 c. à soupe Huile d'olive",
-        "Sel",
-        "Poivre"
-      ],
-      "steps": [
-        "Commencez par rincer rapidement le poireau, puis retirez la base et la partie vert foncé la plus dure si besoin. Émincez-le finement. Pelez l’oignon et coupez-le en petits morceaux. Épluchez les gousses d’ail puis hachez-les. Sortez les rondelles de carottes surgelées pour les avoir sous la main. Triez ensuite les lentilles vertes si nécessaire, puis rincez-les soigneusement à l’eau froide jusqu’à ce que l’eau soit claire.",
-        "Dans une grande cocotte ou une marmite, faites chauffer l’huile d’olive sur feu moyen. Ajoutez l’oignon, le poireau et l’ail, puis laissez cuire quelques minutes en remuant régulièrement. Les légumes doivent devenir tendres sans colorer fortement. Cette étape permet de développer une base parfumée et douce, qui donnera à la soupe son caractère terroir et une saveur réconfortante dès les premières cuillerées.",
-        "Versez les lentilles rincées dans la cocotte avec les légumes revenus. Ajoutez ensuite les rondelles de carottes, la branche de thym et la feuille de laurier. Mélangez bien pour répartir tous les ingrédients. Cette étape aide les lentilles à s’imprégner des arômes avant l’ajout du liquide, ce qui renforce le goût final de la soupe et lui donne une belle profondeur malgré une préparation simple.",
-        "Versez le bouillon de légumes puis l’eau dans la cocotte. Mélangez doucement pour décoller les sucs éventuels au fond du récipient et bien répartir les ingrédients. Portez l’ensemble à petite ébullition sur feu moyen. Lorsque le liquide commence à frémir, baissez légèrement le feu afin de conserver une cuisson régulière. N’ajoutez le sel qu’avec prudence à ce stade, surtout si le bouillon est déjà salé.",
-        "Laissez cuire la soupe à feu doux pendant environ 35 à 45 minutes, en couvrant partiellement la cocotte. Remuez de temps en temps pour vérifier que rien n’attache au fond. Les lentilles doivent devenir bien tendres, tout en gardant une texture agréable. Si vous constatez que la soupe épaissit trop pendant la cuisson, vous pouvez ajouter un petit verre d’eau pour ajuster la consistance selon votre goût.",
-        "Quand les lentilles sont bien cuites, retirez la branche de thym et la feuille de laurier. Goûtez ensuite la soupe avec attention, puis ajoutez du sel et du poivre selon vos préférences. Mélangez une dernière fois pour bien répartir l’assaisonnement. Si vous aimez les soupes plus rustiques, laissez-la telle quelle. Si vous la préférez un peu plus liée, vous pouvez écraser légèrement une petite partie des lentilles.",
-        "Servez la soupe bien chaude dans des bols ou des assiettes creuses. Veillez à répartir harmonieusement les lentilles et les légumes dans chaque portion pour un résultat généreux et appétissant. Cette soupe de lentilles vertes accompagne très bien du pain de campagne ou des tartines grillées. Juste avant de servir, vous pouvez ajouter un tour de poivre pour renforcer encore le côté simple, familial et chaleureux du plat."
-      ],
-      "image": "https://img.cuisineaz.com/667x667/2017/01/03/i115108-.jpeg",
-      "sourceUrl": "https://www.cuisineaz.com/recettes/soupe-de-lentilles-vertes-recette-terroir-125506.aspx"
     },
     {
       "id": "cuisineaz-poulet-citron-curry-et-legumes-light",
@@ -4269,6 +4270,43 @@
       "sourceUrl": "https://www.cuisineaz.com/recettes/chili-con-carne-vegetarien-101331.aspx"
     },
     {
+      "id": "cuisineaz-polenta-cremeuse-a-la-coco-et-butternut-epicee-le-plat-vegetarien-aux-pois-chiches",
+      "custom": true,
+      "source": "cuisineaz",
+      "category": "repas",
+      "categoryLabel": "Repas chauds",
+      "name": "Polenta crémeuse à la coco et butternut épicée : le plat végétarien aux pois chiches",
+      "description": "Quand la butternut est de saison, voilà une idée qui réchauffe le dîner sans compliquer la soirée ! La polenta, ce classique à base de maïs, devient toute douce avec le lait de coco. À côté, la courge épicée, les pois chiches dorés et les échalotes fondantes apportent de la couleur et du caractère. Un plat végétarien généreux, prêt en moins de 45 minutes, à partager à quatre.",
+      "prepTime": 0,
+      "cookTime": 0,
+      "servings": 4,
+      "ingredients": [
+        "200 g Polenta",
+        "40 cl Lait de coco",
+        "60 cl Eau",
+        "1 cube(s) Bouillon de légumes",
+        "800 g Courge butternut",
+        "400 g Pois chiches cuits",
+        "3 pièce(s) Échalote",
+        "3 c. à soupe Huile d'olive",
+        "1 c. à café Paprika fumé",
+        "1 c. à café Cumin moulu",
+        "1 c. à café Piment doux",
+        "Sel",
+        "Poivre"
+      ],
+      "steps": [
+        "Préchauffez le four à 200 °C. Épluchez la courge butternut, retirez les graines et coupez la chair en petits cubes d’environ 1,5 cm pour permettre une cuisson rapide et régulière. Pelez les 3 échalotes et coupez-les en quartiers. Égouttez les 400 g de pois chiches cuits, rincez-les puis séchez-les soigneusement dans un torchon propre.",
+        "Réunissez les cubes de butternut, les pois chiches et les quartiers d’échalotes sur une grande plaque de cuisson. Versez les 3 cuillères à soupe d’huile d’olive, puis ajoutez le paprika fumé, le cumin moulu et le piment doux, à raison d’une cuillère à café chacun. Salez légèrement, poivrez et mélangez soigneusement pour bien répartir l’huile et les épices.",
+        "Étalez les légumes et les pois chiches en une couche aussi régulière que possible, sans trop les entasser. Enfournez pour 30 minutes environ, en mélangeant à mi-cuisson. Les cubes de butternut doivent être tendres lorsque vous les piquez avec la pointe d’un couteau, les échalotes fondantes et les pois chiches légèrement dorés.",
+        "Pendant la cuisson des légumes, versez les 60 cl d’eau et les 40 cl de lait de coco dans une grande casserole. Ajoutez le cube de bouillon de légumes émietté, puis faites chauffer à feu moyen en remuant régulièrement. Amenez à un léger frémissement et vérifiez que le cube est complètement dissous avant d’ajouter la polenta.",
+        "Versez les 200 g de polenta en pluie dans le liquide frémissant tout en fouettant pour éviter les grumeaux. Baissez le feu et poursuivez la cuisson en remuant régulièrement avec une cuillère, selon le temps indiqué sur le paquet. Coordonnez cette cuisson avec celle des légumes pour conserver une texture souple et crémeuse au moment du service.",
+        "Goûtez la polenta et ajustez le sel et le poivre si nécessaire, en tenant compte du bouillon déjà salé. Répartissez-la immédiatement dans quatre assiettes creuses. Déposez par-dessus les cubes de butternut épicée, les pois chiches rôtis et les échalotes fondantes. Récupérez les sucs présents sur la plaque pour en napper les légumes et servez bien chaud."
+      ],
+      "image": "https://img.cuisineaz.com/1023x1023/2026/12/07/i212869-polenta-cremeuse-a-la-coco-et-butternut-epicee-le-plat-vegetarien-aux-pois-chiches.jpg",
+      "sourceUrl": "https://www.cuisineaz.com/recettes/polenta-cremeuse-a-la-coco-et-butternut-epicee-le-plat-vegetarien-aux-pois-chiches-127005.aspx"
+    },
+    {
       "id": "cuisineaz-plateau-aperitif-de-noel-vegetarien",
       "custom": true,
       "source": "cuisineaz",
@@ -4458,44 +4496,6 @@
       ],
       "image": "https://img.cuisineaz.com/662x662/2018/10/23/i143475-potimarron-farci-vegetarien.jpeg",
       "sourceUrl": "https://www.cuisineaz.com/recettes/potimarron-farci-vegetarien-recette-automne-125446.aspx"
-    },
-    {
-      "id": "cuisineaz-butternut-farcie-vegetarienne-aux-champignons",
-      "custom": true,
-      "source": "cuisineaz",
-      "category": "repas",
-      "categoryLabel": "Repas chauds",
-      "name": "Butternut farcie végétarienne aux champignons",
-      "description": "Avec sa chair douce et fondante, la butternut s’invite sur la table dès les premiers frimas d’automne. Farcie aux champignons de saison et relevée d’aromates, elle se transforme ici en plat complet, généreux et plein de saveurs. Inspirée par la cuisine familiale, cette recette facile réchauffe les cœurs lors des soirées fraîches. Simple à préparer, elle rassemble petits et grands autour d’un bon repas, dans un esprit convivial et gourmand.",
-      "prepTime": 0,
-      "cookTime": 0,
-      "servings": 4,
-      "ingredients": [
-        "2 Butternut",
-        "300 g Champignons de Paris (blond)",
-        "1 Oignon(s)",
-        "2 gousse(s) Gousse(s) d'ail",
-        "60 g Chapelure",
-        "80 g Fromage râpé",
-        "10 cl Crème fraîche",
-        "2 c. à soupe Huile d'olive",
-        "1 botte(s) Persil frais",
-        "Sel",
-        "Poivre",
-        "Muscade"
-      ],
-      "steps": [
-        "Préchauffez le four à 190°C. Pendant qu’il monte en température, lavez les butternuts puis essuyez-les. Coupez-les en deux dans la longueur avec un grand couteau bien stable. Retirez les graines à l’aide d’une cuillère, puis entaillez légèrement la chair en croisillons sans percer la peau. Déposez les moitiés sur une plaque ou dans un plat, arrosez-les avec un peu d’huile d’olive, salez, poivrez et ajoutez une légère pincée de muscade pour commencer à parfumer la chair.",
-        "Enfournez les demi-butternuts côté chair vers le haut pendant environ 35 à 45 minutes, selon leur taille. La chair doit commencer à devenir bien tendre sans s’écraser complètement, car elle devra encore passer au four une seconde fois avec la farce. Vérifiez la cuisson avec la pointe d’un couteau. Pendant cette première cuisson, profitez-en pour préparer tranquillement toute la garniture afin d’enchaîner les étapes sans perte de temps.",
-        "Pelez l’oignon et émincez-le finement. Épluchez les gousses d’ail puis hachez-les. Nettoyez les champignons de Paris en retirant les éventuelles parties terreuses, puis coupez-les en petits morceaux réguliers pour obtenir une farce homogène. Lavez le persil, séchez-le soigneusement et ciselez-le finement. Préparer tous les ingrédients à l’avance vous permettra de cuisiner plus sereinement et d’obtenir une garniture bien équilibrée en goût comme en texture.",
-        "Faites chauffer le reste d’huile d’olive dans une grande poêle. Ajoutez l’oignon et laissez-le revenir quelques minutes en remuant, jusqu’à ce qu’il devienne translucide. Incorporez ensuite l’ail haché, puis les champignons. Laissez cuire à feu moyen en mélangeant régulièrement. Les champignons vont rendre de l’eau, puis commencer à dorer. Salez modérément, poivrez et ajoutez une petite pincée de muscade. La préparation doit devenir savoureuse, souple et pas trop humide pour bien farcir les butternuts.",
-        "Lorsque les butternuts sont précuits, sortez-les du four et laissez-les tiédir quelques minutes pour pouvoir les manipuler sans vous brûler. Prélevez délicatement une partie de la chair avec une cuillère, en laissant un bord suffisant pour que la peau garde sa tenue. Écrasez grossièrement cette chair dans un saladier, puis ajoutez la poêlée de champignons, la crème fraîche, la moitié du fromage râpé, la chapelure et la majeure partie du persil. Mélangez bien pour obtenir une farce généreuse et liée.",
-        "Goûtez la farce et rectifiez l’assaisonnement si nécessaire avec un peu de sel, de poivre ou de muscade. Répartissez ensuite la préparation dans les cavités des demi-butternuts en tassant légèrement avec le dos d’une cuillère pour bien remplir chaque moitié. Parsemez le dessus avec le reste de fromage râpé, puis ajoutez un peu de chapelure si vous souhaitez une surface plus gratinée. Cette étape permet d’obtenir un résultat à la fois fondant à l’intérieur et croustillant sur le dessus.",
-        "Remettez les butternuts farcies dans le four chaud pendant environ 15 à 20 minutes. Surveillez la cuisson en fin de parcours : le dessus doit être bien doré, le fromage joliment fondu et la farce chaude jusqu’au cœur. Si vous aimez une croûte plus marquée, vous pouvez terminer par quelques minutes sous le gril, en restant vigilant pour éviter que la garniture ne colore trop vite. Cette seconde cuisson finalise les saveurs et donne tout son caractère au plat.",
-        "À la sortie du four, laissez reposer les butternuts farcies pendant 5 minutes pour que la farce se stabilise légèrement et soit plus agréable à servir. Parsemez le reste de persil frais sur le dessus pour apporter une note de couleur et de fraîcheur. Servez une demi-butternut par personne, bien chaude, telle quelle ou avec une salade verte. Vous obtiendrez un plat végétarien complet, réconfortant et très parfumé, parfait pour un repas simple et convivial."
-      ],
-      "image": "https://img.cuisineaz.com/667x667/2017/11/19/i134294-courge-butternut-vegetarienne-farcie-a-la-semoule-et-aux-champignons.jpeg",
-      "sourceUrl": "https://www.cuisineaz.com/recettes/butternut-farcie-vegetarienne-aux-champignons-125431.aspx"
     },
     {
       "id": "cuisineaz-plat-estival-ratatouille-provencale-aux-legumes-du-soleil",
@@ -7190,6 +7190,41 @@
       "sourceUrl": "https://www.cuisineaz.com/recettes/saumon-mi-cuit-a-la-tapenade-et-aux-olives-78984.aspx"
     },
     {
+      "id": "cuisineaz-rigatoni-cremeux-aux-pistaches-et-olives-vertes-a-la-sicilienne-la-recette-rapide-du-soir",
+      "custom": true,
+      "source": "cuisineaz",
+      "category": "tartinade",
+      "categoryLabel": "Tartinades & Dips",
+      "name": "Rigatoni crémeux aux pistaches et olives vertes à la sicilienne : la recette rapide du soir",
+      "description": "Un soir pressé, cap sur la Sicile avec ces rigatoni crémeux ! La mayonnaise maison au parmesan et au pesto enrobe les pâtes, les olives vertes apportent du pep’s et les pistaches grillées croquent sous la dent. Pas besoin d’attendre une saison particulière : ces ingrédients se retrouvent toute l’année. Une recette d’inspiration italienne, généreuse et facile à partager quand la question « On mange quoi ? » revient.",
+      "prepTime": 0,
+      "cookTime": 0,
+      "servings": 4,
+      "ingredients": [
+        "400 g Rigatoni(s)",
+        "1 pièce(s) Jaune d'œuf(s)",
+        "15 cl Huile neutre",
+        "1 c. à café Moutarde",
+        "1 c. à soupe Jus de citron",
+        "60 g Parmesan râpé",
+        "80 g Pesto",
+        "100 g Olives vertes dénoyautée(s)",
+        "60 g Pistache(s)",
+        "Sel",
+        "Poivre"
+      ],
+      "steps": [
+        "Égouttez les 100 g d’olives vertes dénoyautées, puis coupez-les en rondelles. Concassez grossièrement les 60 g de pistaches. Faites-les griller dans une poêle sèche, à feu moyen, pendant 2 à 3 minutes en remuant régulièrement. Dès qu’elles dégagent une bonne odeur, versez-les dans une assiette et réservez-les pour conserver leur croquant.",
+        "Dans un saladier, mélangez le jaune d’œuf avec la cuillère à café de moutarde, une petite pincée de sel et du poivre. Versez progressivement les 15 cl d’huile neutre en fouettant constamment : commencez par quelques gouttes, puis poursuivez en mince filet lorsque la mayonnaise épaissit. Incorporez ensuite la cuillère à soupe de jus de citron.",
+        "Ajoutez les 60 g de parmesan râpé et les 80 g de pesto à la mayonnaise maison. Mélangez soigneusement jusqu’à obtenir une sauce homogène et généreuse. Goûtez avant de rectifier le poivre et, si nécessaire, le sel, car le parmesan, le pesto et les olives apportent déjà une saveur salée. Réservez au réfrigérateur pendant la cuisson des pâtes.",
+        "Portez une grande casserole d’eau à ébullition, puis salez-la. Plongez-y les 400 g de rigatonis et remuez pour éviter qu’ils collent entre eux. Laissez-les cuire selon le temps indiqué sur le paquet, en les gardant légèrement fermes. Avant de les égoutter, prélevez une tasse d’eau de cuisson, qui permettra ensuite d’assouplir la sauce.",
+        "Laissez les rigatonis égouttés tiédir quelques instants, sans les rincer, afin que leur chaleur ne fasse pas tourner la mayonnaise. Sortez la sauce du réfrigérateur et détendez-la avec une à deux cuillères à soupe d’eau de cuisson légèrement tiédie. Ajoutez les pâtes et les olives, puis mélangez délicatement hors du feu pour bien les enrober.",
+        "Incorporez la moitié des pistaches grillées aux rigatonis, puis vérifiez la consistance de la sauce. Si elle semble trop épaisse, ajoutez encore un peu d’eau de cuisson tiédie, une cuillère à soupe à la fois. Répartissez immédiatement les pâtes dans quatre assiettes et parsemez-les avec les pistaches restantes. Servez sans réchauffer pour préserver l’onctuosité de la mayonnaise maison."
+      ],
+      "image": "https://img.cuisineaz.com/1200x1200/2026/12/06/i212775-rigatoni-cremeux-aux-pistaches-et-olives-a-la-sicilienne-la-recette-rapido-pour-egayer-les-soirees.jpg",
+      "sourceUrl": "https://www.cuisineaz.com/recettes/rigatoni-cremeux-aux-pistaches-et-olives-vertes-a-la-sicilienne-127003.aspx"
+    },
+    {
       "id": "cuisineaz-sapin-de-noel-en-pate-feuilletee-a-la-tapenade",
       "custom": true,
       "source": "cuisineaz",
@@ -7285,41 +7320,6 @@
       ],
       "image": "https://img.cuisineaz.com/1200x1200/2018/03/19/i136784-tapenade-maison-aux-olives-noires.jpeg",
       "sourceUrl": "https://www.cuisineaz.com/recettes/tapenade-longue-conservation-maison-125376.aspx"
-    },
-    {
-      "id": "cuisineaz-pissaladiere-a-la-tapenade",
-      "custom": true,
-      "source": "cuisineaz",
-      "category": "tartinade",
-      "categoryLabel": "Tartinades & Dips",
-      "name": "Pissaladière à la tapenade",
-      "description": "Découvrez la pissaladière à la tapenade, une recette ensoleillée de Provence ! Savourez le fondant des oignons, la profondeur des olives noires et la gourmandise du thon et des anchois. Facile à partager, ce classique méditerranéen invite à la convivialité. Profitez-en au cœur de l’été, quand les oignons sont nouveaux et les saveurs au rendez-vous. Préparée en famille ou entre amis, c’est la promesse d’un moment doux, parfumé et généreux, à croquer sans modération.",
-      "prepTime": 0,
-      "cookTime": 0,
-      "servings": 4,
-      "ingredients": [
-        "1 pièce(s) Pâte à pizza",
-        "4 pièce(s) Deux oignons",
-        "2 gousse(s) Ail",
-        "150 g Olives noires dénoyautées",
-        "2 c. à soupe Câpres",
-        "6 Filet(s) Anchois à l'huile",
-        "4 c. à soupe Thon mariné à l’huile d’olive",
-        "1 c. à café Thym",
-        "1 c. à café Sucre blanc",
-        "Poivre"
-      ],
-      "steps": [
-        "Préchauffez votre four à 200°C pour qu’il soit bien chaud au moment d’enfourner la pissaladière. Pendant ce temps, épluchez les oignons et émincez-les finement pour qu’ils fondent bien à la cuisson. Pelez aussi les gousses d’ail puis hachez-les. Égouttez les filets d’anchois si besoin, préparez les câpres et gardez les olives noires à portée de main.",
-        "Dans une grande poêle, faites cuire les oignons émincés avec l’ail haché sur feu doux, en ajoutant un petit filet d’huile prélevé dans les anchois ou le thon mariné si nécessaire. Ajoutez le sucre et le thym, puis mélangez régulièrement. Les oignons doivent devenir très tendres, légèrement compotés et surtout ne pas colorer trop fortement.",
-        "Déposez les olives noires dénoyautées, les câpres, les filets d’anchois et le thon mariné dans le bol d’un mixeur. Mixez par à-coups jusqu’à obtenir une préparation homogène mais encore un peu texturée. Poivrez légèrement selon votre goût, en gardant à l’esprit que les anchois et les câpres apportent déjà beaucoup de caractère à l’ensemble.",
-        "Déroulez ou étalez la pâte à pizza sur une plaque recouverte de papier cuisson. Donnez-lui une forme régulière, ronde ou rectangulaire selon votre préférence, en veillant à conserver une épaisseur assez fine pour retrouver l’esprit d’une pissaladière. Relevez légèrement les bords avec les doigts afin de mieux contenir la garniture pendant la cuisson.",
-        "Répartissez d’abord la tapenade sur toute la surface de la pâte en laissant un petit bord libre. Étalez ensuite les oignons compotés de manière uniforme. Veillez à bien couvrir toute la pâte pour que chaque bouchée soit généreuse et savoureuse. Si besoin, ajoutez un peu de poivre, mais évitez de saler car la garniture l’est déjà naturellement.",
-        "Enfournez la pissaladière dans le four préchauffé pendant environ 20 à 25 minutes. Surveillez la cuisson : la pâte doit devenir dorée sur les bords et bien cuite dessous, tandis que la garniture reste moelleuse. Si votre four chauffe fort, placez la plaque à mi-hauteur pour obtenir une cuisson équilibrée sans dessécher le dessus.",
-        "À la sortie du four, laissez reposer la pissaladière quelques minutes pour que la garniture se stabilise et que la découpe soit plus nette. Servez-la chaude, tiède ou même froide selon le moment. Pour un repas convivial, vous pouvez la proposer en entrée avec une salade verte ou en plat léger accompagnée de crudités."
-      ],
-      "image": "https://img.cuisineaz.com/1023x1023/2026/08/18/i210128-pissaladiere-a-la-tapenade.jpg",
-      "sourceUrl": "https://www.cuisineaz.com/recettes/pissaladiere-a-la-tapenade-125208.aspx"
     },
     {
       "id": "cuisineaz-porridge-d-avoine-sans-sucre-avec-graines-de-chia-cannelle-et-baies-fraiches",
@@ -10517,7 +10517,7 @@
       "category": "dessert",
       "categoryLabel": "Desserts",
       "name": "Leckerlis de Bâle (biscuits suisses épicés aux fruits secs et miel)",
-      "description": "",
+      "description": "Craquez pour les Leckerlis de Bâle, de savoureux biscuits suisses aux amandes, fruits confits et miel. Ces douceurs parfumées à la cannelle et aux épices invitent à un voyage gourmand au cœur des traditions suisses. Parfaits à partager en famille à l’heure du goûter ou pour les fêtes, ils réchauffent les esprits avec des saveurs authentiques, de saison et faciles à aimer. Un vrai plaisir simple venu d’ailleurs, à préparer et savourer toute l’année.",
       "prepTime": 0,
       "cookTime": 0,
       "servings": 40,
@@ -10591,6 +10591,6 @@
       "sourceUrl": "https://www.cuisineaz.com/recettes/pintade-aux-fruits-secs-miel-et-petits-oignons-75123.aspx"
     }
   ],
-  "updated": "2026-12-06",
+  "updated": "2026-12-13",
   "source": "cuisineaz"
 }
